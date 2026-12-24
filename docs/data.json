@@ -1,401 +1,401 @@
 {
-  "timestamp": "2026-12-23T01:30:53.083Z",
+  "timestamp": "2026-12-24T01:37:24.569Z",
   "stockCount": 503,
   "sectorPerformance": [
     {
       "sector": "Healthcare",
       "stockCount": 60,
-      "mcw1W": 1.9631631809374492,
-      "mcw1M": 1.392680644588738,
-      "mcw3M": 7.2802408451537515,
-      "ew1W": 3.1475666666666666,
-      "ew1M": 3.3654999999999986,
-      "ew3M": 8.462283333333337,
-      "breadth1W": 83.33333333333334,
-      "breadth1M": 73.33333333333333,
-      "breadth3M": 76.66666666666667,
+      "mcw1W": 2.251029829518323,
+      "mcw1M": 0.7105239472172389,
+      "mcw3M": 7.238709267250562,
+      "ew1W": 2.7575166666666675,
+      "ew1M": 2.1567666666666665,
+      "ew3M": 8.805566666666667,
+      "breadth1W": 91.66666666666666,
+      "breadth1M": 65,
+      "breadth3M": 75,
       "topMovers": [
         {
           "ticker": "MRNA",
-          "perf1W": 14.033
+          "perf1W": 14.169
         },
         {
-          "ticker": "ILMN",
-          "perf1W": 10.343
+          "ticker": "ZTS",
+          "perf1W": 8.564
         },
         {
-          "ticker": "CRL",
-          "perf1W": 8.455
+          "ticker": "CNC",
+          "perf1W": 7.518
         }
       ]
     },
     {
       "sector": "Technology",
       "stockCount": 89,
-      "mcw1W": 8.63956087448417,
-      "mcw1M": 10.465233909560634,
-      "mcw3M": -10.001903120556923,
-      "ew1W": 7.44756179775281,
-      "ew1M": 12.589213483146063,
-      "ew3M": -6.8394831460674155,
-      "breadth1W": 92.13483146067416,
-      "breadth1M": 78.65168539325843,
-      "breadth3M": 42.69662921348314,
+      "mcw1W": 7.381751674335182,
+      "mcw1M": 3.090599461152175,
+      "mcw3M": -8.676766534754531,
+      "ew1W": 4.46352808988764,
+      "ew1M": 5.888606741573038,
+      "ew3M": -5.398775280898877,
+      "breadth1W": 79.7752808988764,
+      "breadth1M": 65.1685393258427,
+      "breadth3M": 44.9438202247191,
       "topMovers": [
         {
-          "ticker": "P",
-          "perf1W": 26.115
-        },
-        {
-          "ticker": "JBL",
-          "perf1W": 25.669
-        },
-        {
           "ticker": "SMCI",
-          "perf1W": 23.186
+          "perf1W": 18.924
+        },
+        {
+          "ticker": "P",
+          "perf1W": 14.881
+        },
+        {
+          "ticker": "FTNT",
+          "perf1W": 14.518
         }
       ]
     },
     {
       "sector": "Consumer Cyclical",
       "stockCount": 55,
-      "mcw1W": 5.6558729149477065,
-      "mcw1M": 7.846779826282809,
-      "mcw3M": 7.9523957195102914,
-      "ew1W": 1.2092000000000003,
-      "ew1M": 0.5314727272727269,
-      "ew3M": 4.6008,
-      "breadth1W": 65.45454545454545,
-      "breadth1M": 49.09090909090909,
-      "breadth3M": 56.36363636363636,
+      "mcw1W": 6.32570313631065,
+      "mcw1M": 3.2820343336607705,
+      "mcw3M": 8.561098043574614,
+      "ew1W": 1.980290909090908,
+      "ew1M": -1.3697818181818178,
+      "ew3M": 5.938563636363639,
+      "breadth1W": 72.72727272727273,
+      "breadth1M": 36.36363636363637,
+      "breadth3M": 58.18181818181818,
       "topMovers": [
         {
-          "ticker": "GM",
-          "perf1W": 10.397
+          "ticker": "F",
+          "perf1W": 10.149
         },
         {
-          "ticker": "F",
-          "perf1W": 10.114
+          "ticker": "GM",
+          "perf1W": 9.764
         },
         {
           "ticker": "AMZN",
-          "perf1W": 8.754
+          "perf1W": 9.169
         }
       ]
     },
     {
       "sector": "Financial",
       "stockCount": 71,
-      "mcw1W": 5.027476424588299,
-      "mcw1M": 1.8642289410919939,
-      "mcw3M": 3.754512265500055,
-      "ew1W": 4.329239436619716,
-      "ew1M": -0.7309436619718309,
-      "ew3M": -0.12750704225352094,
-      "breadth1W": 95.77464788732394,
-      "breadth1M": 38.028169014084504,
-      "breadth3M": 46.478873239436616,
+      "mcw1W": 4.845759645287767,
+      "mcw1M": 0.4489489695130828,
+      "mcw3M": 4.191706904039778,
+      "ew1W": 4.3515492957746496,
+      "ew1M": -2.3265492957746474,
+      "ew3M": 0.8358732394366198,
+      "breadth1W": 98.59154929577466,
+      "breadth1M": 29.577464788732392,
+      "breadth3M": 47.88732394366197,
       "topMovers": [
         {
           "ticker": "HOOD",
-          "perf1W": 17.801
+          "perf1W": 17.276
         },
         {
-          "ticker": "IBKR",
-          "perf1W": 9.13
+          "ticker": "COIN",
+          "perf1W": 13.469
         },
         {
-          "ticker": "KKR",
-          "perf1W": 8.89
+          "ticker": "APO",
+          "perf1W": 8.764
         }
       ]
     },
     {
       "sector": "Consumer Defensive",
       "stockCount": 31,
-      "mcw1W": 1.4443284833071803,
-      "mcw1M": -2.1269094123694607,
-      "mcw3M": 9.418382384611222,
-      "ew1W": 0.07351612903225808,
-      "ew1M": -3.186516129032258,
-      "ew3M": 5.375774193548388,
-      "breadth1W": 58.06451612903226,
-      "breadth1M": 19.35483870967742,
-      "breadth3M": 77.41935483870968,
+      "mcw1W": 2.190496765275686,
+      "mcw1M": -1.7470194083458852,
+      "mcw3M": 11.217715476289916,
+      "ew1W": 1.098709677419355,
+      "ew1M": -2.3916451612903225,
+      "ew3M": 6.92148387096774,
+      "breadth1W": 74.19354838709677,
+      "breadth1M": 29.03225806451613,
+      "breadth3M": 80.64516129032258,
       "topMovers": [
         {
-          "ticker": "MO",
-          "perf1W": 3.762
+          "ticker": "PM",
+          "perf1W": 3.817
         },
         {
-          "ticker": "COST",
-          "perf1W": 3.547
+          "ticker": "SYY",
+          "perf1W": 3.462
         },
         {
-          "ticker": "DLTR",
-          "perf1W": 3.259
+          "ticker": "WMT",
+          "perf1W": 3.282
         }
       ]
     },
     {
       "sector": "Utilities",
       "stockCount": 30,
-      "mcw1W": 3.9650125723423137,
-      "mcw1M": 2.1226212086759433,
-      "mcw3M": 8.699573339886014,
-      "ew1W": 3.1721333333333326,
-      "ew1M": 1.5689333333333333,
-      "ew3M": 8.904166666666665,
-      "breadth1W": 93.33333333333333,
-      "breadth1M": 30,
-      "breadth3M": 96.66666666666667,
+      "mcw1W": 4.226636122865898,
+      "mcw1M": 0.9682108419670218,
+      "mcw3M": 10.413837261053553,
+      "ew1W": 3.6325000000000003,
+      "ew1M": 0.3503,
+      "ew3M": 10.515566666666667,
+      "breadth1W": 96.66666666666667,
+      "breadth1M": 33.33333333333333,
+      "breadth3M": 100,
       "topMovers": [
         {
-          "ticker": "CEG",
-          "perf1W": 15.49
-        },
-        {
           "ticker": "VST",
-          "perf1W": 14.526
+          "perf1W": 13.549
         },
         {
-          "ticker": "NRG",
-          "perf1W": 6.816
+          "ticker": "CEG",
+          "perf1W": 11.77
+        },
+        {
+          "ticker": "D",
+          "perf1W": 5.094
         }
       ]
     },
     {
       "sector": "Basic Materials",
       "stockCount": 19,
-      "mcw1W": 3.325151614731967,
-      "mcw1M": 2.9781804502608744,
-      "mcw3M": 0.03750826823479673,
-      "ew1W": 3.1641052631578943,
-      "ew1M": 1.4016315789473683,
-      "ew3M": -2.2427368421052627,
-      "breadth1W": 89.47368421052632,
-      "breadth1M": 52.63157894736842,
+      "mcw1W": 4.208366956306332,
+      "mcw1M": 0.17503792945749727,
+      "mcw3M": 1.6911294231978506,
+      "ew1W": 4.0022631578947365,
+      "ew1M": -1.042684210526316,
+      "ew3M": -0.6840526315789476,
+      "breadth1W": 100,
+      "breadth1M": 31.57894736842105,
       "breadth3M": 52.63157894736842,
       "topMovers": [
         {
           "ticker": "NUE",
-          "perf1W": 11.843
+          "perf1W": 12.485
         },
         {
-          "ticker": "ALB",
-          "perf1W": 7.998
+          "ticker": "FCX",
+          "perf1W": 7.109
         },
         {
           "ticker": "STLD",
-          "perf1W": 6.445
+          "perf1W": 6.31
         }
       ]
     },
     {
       "sector": "Industrials",
       "stockCount": 75,
-      "mcw1W": 4.997673573300169,
-      "mcw1M": 7.562553306238384,
-      "mcw3M": -0.22124328328900156,
-      "ew1W": 4.165853333333332,
-      "ew1M": 5.919893333333334,
-      "ew3M": 1.6566533333333333,
-      "breadth1W": 94.66666666666667,
-      "breadth1M": 77.33333333333333,
-      "breadth3M": 64,
+      "mcw1W": 5.7868048706508555,
+      "mcw1M": 4.6158265508199285,
+      "mcw3M": 1.7819634084771634,
+      "ew1W": 4.801800000000001,
+      "ew1M": 3.0575200000000002,
+      "ew3M": 3.84016,
+      "breadth1W": 98.66666666666667,
+      "breadth1M": 66.66666666666666,
+      "breadth3M": 65.33333333333333,
       "topMovers": [
         {
           "ticker": "BE",
-          "perf1W": 16.193
+          "perf1W": 13.275
         },
         {
-          "ticker": "GEV",
-          "perf1W": 13.175
+          "ticker": "GE",
+          "perf1W": 11.202
         },
         {
           "ticker": "PWR",
-          "perf1W": 13.064
+          "perf1W": 9.709
         }
       ]
     },
     {
       "sector": "Real Estate",
       "stockCount": 29,
-      "mcw1W": 2.596486721877825,
-      "mcw1M": 5.16385627340824,
-      "mcw3M": 6.629043377889706,
-      "ew1W": 2.1363793103448283,
-      "ew1M": 3.8953103448275863,
-      "ew3M": 5.423310344827588,
-      "breadth1W": 89.65517241379311,
+      "mcw1W": 3.064390143063919,
+      "mcw1M": 5.065874009388319,
+      "mcw3M": 8.009189981527241,
+      "ew1W": 2.7809310344827587,
+      "ew1M": 3.609793103448277,
+      "ew3M": 7.037241379310346,
+      "breadth1W": 96.55172413793103,
       "breadth1M": 72.41379310344827,
-      "breadth3M": 79.3103448275862,
+      "breadth3M": 86.20689655172413,
       "topMovers": [
         {
-          "ticker": "IRM",
-          "perf1W": 7.217
-        },
-        {
           "ticker": "CSGP",
-          "perf1W": 6.846
+          "perf1W": 5.094
         },
         {
-          "ticker": "CCI",
-          "perf1W": 5.216
+          "ticker": "CBRE",
+          "perf1W": 4.96
+        },
+        {
+          "ticker": "IRM",
+          "perf1W": 4.924
         }
       ]
     },
     {
       "sector": "Energy",
       "stockCount": 22,
-      "mcw1W": 8.517659484616047,
-      "mcw1M": 2.0478118503835216,
-      "mcw3M": -0.6881163492200293,
-      "ew1W": 8.271090909090908,
-      "ew1M": 3.086681818181818,
-      "ew3M": -2.663590909090909,
+      "mcw1W": 8.167275851386528,
+      "mcw1M": 3.4702591355979604,
+      "mcw3M": -0.9785725017748425,
+      "ew1W": 7.8883636363636365,
+      "ew1M": 4.113136363636364,
+      "ew3M": -3.0835454545454537,
       "breadth1W": 100,
-      "breadth1M": 59.09090909090909,
+      "breadth1M": 77.27272727272727,
       "breadth3M": 36.36363636363637,
       "topMovers": [
         {
+          "ticker": "SLB",
+          "perf1W": 10.692
+        },
+        {
           "ticker": "HAL",
-          "perf1W": 12.458
+          "perf1W": 10.224
         },
         {
           "ticker": "VLO",
-          "perf1W": 11.763
-        },
-        {
-          "ticker": "SLB",
-          "perf1W": 10.72
+          "perf1W": 10.139
         }
       ]
     },
     {
       "sector": "Communication Services",
       "stockCount": 22,
-      "mcw1W": 9.990643924406719,
-      "mcw1M": 13.517356613845548,
-      "mcw3M": -8.049076668841709,
-      "ew1W": 6.5385909090909085,
-      "ew1M": 16.269863636363638,
-      "ew3M": 7.397136363636366,
+      "mcw1W": 8.481452454956806,
+      "mcw1M": 7.565008925055038,
+      "mcw3M": -9.522878455861589,
+      "ew1W": 7.052545454545456,
+      "ew1M": 13.849363636363632,
+      "ew3M": 7.674681818181816,
       "breadth1W": 100,
       "breadth1M": 100,
       "breadth3M": 59.09090909090909,
       "topMovers": [
         {
           "ticker": "RDDT",
-          "perf1W": 18.915
-        },
-        {
-          "ticker": "APP",
-          "perf1W": 15.041
+          "perf1W": 18.009
         },
         {
           "ticker": "SKYD",
-          "perf1W": 11.34
+          "perf1W": 10.995
+        },
+        {
+          "ticker": "APP",
+          "perf1W": 10.772
         }
       ]
     }
   ],
   "rotationSignals": [
     {
+      "sector": "Energy",
+      "signal": "INFLOW",
+      "rotationScore": 54.38,
+      "rankShift": 7,
+      "momentumAccel": 3.82,
+      "institutionalSpread": -0.27,
+      "breadthDivergence": 50,
+      "rank1W": 2,
+      "rank3M": 9
+    },
+    {
       "sector": "Communication Services",
       "signal": "INFLOW",
-      "rotationScore": 59.94,
-      "rankShift": 9,
-      "momentumAccel": 6.49,
-      "institutionalSpread": -0.27,
+      "rotationScore": 48.96,
+      "rankShift": 10,
+      "momentumAccel": 5.17,
+      "institutionalSpread": -3.2,
       "breadthDivergence": 40.91,
       "rank1W": 1,
-      "rank3M": 10
+      "rank3M": 11
     },
     {
       "sector": "Technology",
       "signal": "INFLOW",
-      "rotationScore": 56.54,
-      "rankShift": 9,
-      "momentumAccel": 5.68,
-      "institutionalSpread": -0.8,
-      "breadthDivergence": 41.35,
-      "rank1W": 2,
-      "rank3M": 11
-    },
-    {
-      "sector": "Energy",
-      "signal": "INFLOW",
-      "rotationScore": 47.29,
-      "rankShift": 6,
-      "momentumAccel": 3.74,
-      "institutionalSpread": -0.52,
-      "breadthDivergence": 39.09,
+      "rotationScore": 48.25,
+      "rankShift": 7,
+      "momentumAccel": 4.05,
+      "institutionalSpread": -0.51,
+      "breadthDivergence": 26.07,
       "rank1W": 3,
-      "rank3M": 9
+      "rank3M": 10
     },
     {
       "sector": "Industrials",
       "signal": "INFLOW",
-      "rotationScore": 41.45,
+      "rotationScore": 39.69,
       "rankShift": 2,
-      "momentumAccel": 3.06,
-      "institutionalSpread": 1.32,
-      "breadthDivergence": 20.27,
-      "rank1W": 6,
-      "rank3M": 8
+      "momentumAccel": 2.82,
+      "institutionalSpread": 1.33,
+      "breadthDivergence": 14.13,
+      "rank1W": 5,
+      "rank3M": 7
     },
     {
       "sector": "Consumer Cyclical",
       "signal": "INFLOW",
-      "rotationScore": 37.99,
+      "rotationScore": 34.05,
       "rankShift": -1,
-      "momentumAccel": 2.74,
-      "institutionalSpread": 6.17,
-      "breadthDivergence": -0.73,
+      "momentumAccel": 2.33,
+      "institutionalSpread": 4.53,
+      "breadthDivergence": -7.27,
       "rank1W": 4,
       "rank3M": 3
     },
     {
       "sector": "Financial",
       "signal": "INFLOW",
-      "rotationScore": 35.96,
-      "rankShift": 1,
-      "momentumAccel": 1.98,
-      "institutionalSpread": 1.84,
-      "breadthDivergence": 14.65,
-      "rank1W": 5,
+      "rotationScore": 30.03,
+      "rankShift": 0,
+      "momentumAccel": 1.68,
+      "institutionalSpread": 1.86,
+      "breadthDivergence": 9.3,
+      "rank1W": 6,
       "rank3M": 6
     },
     {
       "sector": "Basic Materials",
       "signal": "INFLOW",
-      "rotationScore": 23.79,
-      "rankShift": -1,
-      "momentumAccel": 1.74,
-      "institutionalSpread": 1.01,
-      "breadthDivergence": 14.74,
+      "rotationScore": 23,
+      "rankShift": 0,
+      "momentumAccel": 1.58,
+      "institutionalSpread": 0.81,
+      "breadthDivergence": 6.32,
       "rank1W": 8,
-      "rank3M": 7
+      "rank3M": 8
     },
     {
       "sector": "Real Estate",
       "signal": "NEUTRAL",
-      "rotationScore": 7.19,
-      "rankShift": -4,
-      "momentumAccel": 1.24,
-      "institutionalSpread": 0.95,
-      "breadthDivergence": 0,
+      "rotationScore": 4.01,
+      "rankShift": -5,
+      "momentumAccel": 1.31,
+      "institutionalSpread": 0.99,
+      "breadthDivergence": -4.14,
       "rank1W": 9,
-      "rank3M": 5
+      "rank3M": 4
     },
     {
       "sector": "Utilities",
       "signal": "NEUTRAL",
-      "rotationScore": -6.39,
+      "rotationScore": -8.39,
       "rankShift": -5,
-      "momentumAccel": 1.21,
-      "institutionalSpread": 0.65,
+      "momentumAccel": 1.02,
+      "institutionalSpread": 0.61,
       "breadthDivergence": -41.33,
       "rank1W": 7,
       "rank3M": 2
@@ -403,22 +403,22 @@
     {
       "sector": "Healthcare",
       "signal": "OUTFLOW",
-      "rotationScore": -23.85,
-      "rankShift": -6,
-      "momentumAccel": 0.42,
-      "institutionalSpread": -1.66,
+      "rotationScore": -17.19,
+      "rankShift": -5,
+      "momentumAccel": 0.44,
+      "institutionalSpread": -1.07,
       "breadthDivergence": 0.67,
       "rank1W": 10,
-      "rank3M": 4
+      "rank3M": 5
     },
     {
       "sector": "Consumer Defensive",
       "signal": "OUTFLOW",
-      "rotationScore": -38.26,
+      "rotationScore": -36.02,
       "rankShift": -10,
-      "momentumAccel": -0.44,
-      "institutionalSpread": 1.18,
-      "breadthDivergence": -42.58,
+      "momentumAccel": -0.23,
+      "institutionalSpread": 0.82,
+      "breadthDivergence": -33.55,
       "rank1W": 11,
       "rank3M": 1
     }
@@ -427,560 +427,555 @@
     {
       "sector": "Healthcare",
       "ticker": "XLV",
-      "perf1W": 1.9631631809374492,
-      "perf1WAnnualized": 102.08448540874735,
-      "perf3MAnnualized": 29.120963380615006,
+      "perf1W": 2.251029829518323,
+      "perf1WAnnualized": 117.05355113495278,
+      "perf3MAnnualized": 28.95483706900225,
       "momentumRegime": "ACCELERATING",
-      "breadth1W": 83.33333333333334,
-      "breadth3M": 76.66666666666667,
+      "breadth1W": 91.66666666666666,
+      "breadth3M": 75,
       "breadthDirection": "BROADENING",
-      "mcw1W": 1.9631631809374492,
-      "ew1W": 3.1475666666666666,
-      "sizeSpread": -1.1844034857292174,
+      "mcw1W": 2.251029829518323,
+      "ew1W": 2.7575166666666675,
+      "sizeSpread": -0.5064868371483446,
       "sizeLeadership": "SMALL_CAP_LED",
-      "sharesPctChange": 0.0024742385523330275,
-      "priceChange": 1.9631631809374492,
+      "sharesPctChange": 0.001867273698928964,
+      "priceChange": 2.251029829518323,
       "flowPriceSignal": "NEUTRAL",
       "rank1W": 10,
-      "rank3M": 4,
-      "rankVelocity": -6,
+      "rank3M": 5,
+      "rankVelocity": -5,
       "rankSignal": "RAPID_DESCENT",
-      "darkPoolShortRatio": 0.5425405231330733,
-      "darkPoolShortRatio5d": 0.6053910262383347,
-      "darkPoolShortRatio20d": 0.6311694042344592,
+      "darkPoolShortRatio": 0.7082645794598459,
+      "darkPoolShortRatio5d": 0.6219954720368142,
+      "darkPoolShortRatio20d": 0.6392494108314183,
       "darkPoolTrend": "STABLE",
       "darkPoolSignal": "HEAVY_SHORTING",
-      "putCallRatio": 2.2706766917293235,
-      "putCallOIRatio": 1.6728682170542635,
-      "impliedVolatility": 0.22226729888916016,
-      "optionsSignal": "EXTREME_FEAR",
-      "institutionalIntent": "NONE",
-      "intentEvidence": "",
-      "phase": "CONFIRMED_UPTREND",
-      "evidence": [
-        "動量加速：1週年化 +102% 對 3個月年化 +29%",
-        "廣度擴闊：本週 83% 上升，對比 3個月 77%",
-        "小盤股領漲：等權重 +3.15% 對 市值加權 +1.96%",
-        "快速下跌：現排名 #10，3個月排名 #4",
-        "暗盤重倉沽空：5天平均 61%，20天平均 63%",
-        "期權市場極度恐慌：P/C 比率 2.27，未平倉 P/C 1.67，IV 22%"
-      ]
-    },
-    {
-      "sector": "Technology",
-      "ticker": "XLK",
-      "perf1W": 8.63956087448417,
-      "perf1WAnnualized": 449.2571654731768,
-      "perf3MAnnualized": -40.00761248222769,
-      "momentumRegime": "ACCELERATING",
-      "breadth1W": 92.13483146067416,
-      "breadth3M": 42.69662921348314,
-      "breadthDirection": "BROADENING",
-      "mcw1W": 8.63956087448417,
-      "ew1W": 7.44756179775281,
-      "sizeSpread": 1.19199907673136,
-      "sizeLeadership": "LARGE_CAP_LED",
-      "sharesPctChange": 0.002291884052035794,
-      "priceChange": 8.63956087448417,
-      "flowPriceSignal": "NEUTRAL",
-      "rank1W": 2,
-      "rank3M": 11,
-      "rankVelocity": 9,
-      "rankSignal": "RAPID_ASCENT",
-      "darkPoolShortRatio": 0.4019539595077522,
-      "darkPoolShortRatio5d": 0.4610174661198199,
-      "darkPoolShortRatio20d": 0.4335493852506154,
-      "darkPoolTrend": "STABLE",
-      "darkPoolSignal": "NEUTRAL_DP",
-      "putCallRatio": 0.3458725182863114,
-      "putCallOIRatio": 1.2862407862407863,
-      "impliedVolatility": 0.30239039901733394,
-      "optionsSignal": "CALL_HEAVY",
-      "institutionalIntent": "NONE",
-      "intentEvidence": "",
-      "phase": "CONFIRMED_UPTREND",
-      "evidence": [
-        "動量加速：1週年化 +449% 對 3個月年化 -40%",
-        "廣度擴闊：本週 92% 上升，對比 3個月 43%",
-        "大盤股領漲：市值加權 +8.64% 對 等權重 +7.45%",
-        "快速攀升：現排名 #2，3個月排名 #11",
-        "認購期權主導：P/C 比率 0.35（利好部署），IV 30%"
-      ]
-    },
-    {
-      "sector": "Consumer Cyclical",
-      "ticker": "XLY",
-      "perf1W": 5.6558729149477065,
-      "perf1WAnnualized": 294.1053915772807,
-      "perf3MAnnualized": 31.809582878041166,
-      "momentumRegime": "ACCELERATING",
-      "breadth1W": 65.45454545454545,
-      "breadth3M": 56.36363636363636,
-      "breadthDirection": "BROADENING",
-      "mcw1W": 5.6558729149477065,
-      "ew1W": 1.2092000000000003,
-      "sizeSpread": 4.4466729149477064,
-      "sizeLeadership": "LARGE_CAP_LED",
-      "sharesPctChange": -0.000007430911659396551,
-      "priceChange": 5.6558729149477065,
-      "flowPriceSignal": "NEUTRAL",
-      "rank1W": 4,
-      "rank3M": 3,
-      "rankVelocity": -1,
-      "rankSignal": "STABLE",
-      "darkPoolShortRatio": 0.4468642743289729,
-      "darkPoolShortRatio5d": 0.6189454944539301,
-      "darkPoolShortRatio20d": 0.5733982667018163,
-      "darkPoolTrend": "INCREASING",
-      "darkPoolSignal": "HEAVY_SHORTING",
-      "putCallRatio": 0.5238095238095238,
-      "putCallOIRatio": 2.4516129032258065,
-      "impliedVolatility": 0.31410249241420196,
-      "optionsSignal": "EXTREME_FEAR",
-      "institutionalIntent": "AGGRESSIVE_BREAKOUT",
-      "intentEvidence": "Gamma 逼空：暗盤沽空 62%（莊家對沖沽出嘅認購期權）＋ 認購主導 P/C 0.52 ＋ IV 31%（進取買入認購期權）",
-      "phase": "CONFIRMED_UPTREND",
-      "evidence": [
-        "動量加速：1週年化 +294% 對 3個月年化 +32%",
-        "廣度擴闊：本週 65% 上升，對比 3個月 56%",
-        "大盤股領漲：市值加權 +5.66% 對 等權重 +1.21%",
-        "暗盤重倉沽空：5天平均 62%，20天平均 57%（↑ 按週上升）",
-        "期權市場極度恐慌：P/C 比率 0.52，未平倉 P/C 2.45，IV 31%",
-        "🔍 意圖：Gamma 逼空：暗盤沽空 62%（莊家對沖沽出嘅認購期權）＋ 認購主導 P/C 0.52 ＋ IV 31%（進取買入認購期權）"
-      ]
-    },
-    {
-      "sector": "Financial",
-      "ticker": "XLF",
-      "perf1W": 5.027476424588299,
-      "perf1WAnnualized": 261.4287740785915,
-      "perf3MAnnualized": 15.01804906200022,
-      "momentumRegime": "ACCELERATING",
-      "breadth1W": 95.77464788732394,
-      "breadth3M": 46.478873239436616,
-      "breadthDirection": "BROADENING",
-      "mcw1W": 5.027476424588299,
-      "ew1W": 4.329239436619716,
-      "sizeSpread": 0.698236987968583,
-      "sizeLeadership": "LARGE_CAP_LED",
-      "sharesPctChange": 0.0014213049842898347,
-      "priceChange": 5.027476424588299,
-      "flowPriceSignal": "NEUTRAL",
-      "rank1W": 5,
-      "rank3M": 6,
-      "rankVelocity": 1,
-      "rankSignal": "STABLE",
-      "darkPoolShortRatio": 0.6739088891878914,
-      "darkPoolShortRatio5d": 0.6573756305521496,
-      "darkPoolShortRatio20d": 0.6084805454994218,
-      "darkPoolTrend": "INCREASING",
-      "darkPoolSignal": "HEAVY_SHORTING",
-      "putCallRatio": 1.1441441441441442,
-      "putCallOIRatio": 2.1856834013932263,
-      "impliedVolatility": 0.19621572021484376,
-      "optionsSignal": "EXTREME_FEAR",
-      "institutionalIntent": "NONE",
-      "intentEvidence": "",
-      "phase": "CONFIRMED_UPTREND",
-      "evidence": [
-        "動量加速：1週年化 +261% 對 3個月年化 +15%",
-        "廣度擴闊：本週 96% 上升，對比 3個月 46%",
-        "大盤股領漲：市值加權 +5.03% 對 等權重 +4.33%",
-        "暗盤重倉沽空：5天平均 66%，20天平均 61%（↑ 按週上升）",
-        "期權市場極度恐慌：P/C 比率 1.14，未平倉 P/C 2.19，IV 20%"
-      ]
-    },
-    {
-      "sector": "Basic Materials",
-      "ticker": "XLB",
-      "perf1W": 3.325151614731967,
-      "perf1WAnnualized": 172.9078839660623,
-      "perf3MAnnualized": 0.1500330729391869,
-      "momentumRegime": "ACCELERATING",
-      "breadth1W": 89.47368421052632,
-      "breadth3M": 52.63157894736842,
-      "breadthDirection": "BROADENING",
-      "mcw1W": 3.325151614731967,
-      "ew1W": 3.1641052631578943,
-      "sizeSpread": 0.16104635157407277,
-      "sizeLeadership": "BROAD_BASED",
-      "sharesPctChange": 0.002065409541091154,
-      "priceChange": 3.325151614731967,
-      "flowPriceSignal": "NEUTRAL",
-      "rank1W": 8,
-      "rank3M": 7,
-      "rankVelocity": -1,
-      "rankSignal": "STABLE",
-      "darkPoolShortRatio": 0.5647251275527321,
-      "darkPoolShortRatio5d": 0.6538141685827247,
-      "darkPoolShortRatio20d": 0.5938955181740684,
-      "darkPoolTrend": "INCREASING",
-      "darkPoolSignal": "HEAVY_SHORTING",
-      "putCallRatio": 3.0943396226415096,
-      "putCallOIRatio": 1.0165289256198347,
-      "impliedVolatility": 0.5445113908691406,
-      "optionsSignal": "EXTREME_FEAR",
-      "institutionalIntent": "HEDGED_MOMENTUM",
-      "intentEvidence": "對沖式突破：暗盤沽空 65% ＋ 動量加速 ＋ 保護性認沽 P/C 3.09 ＋ IV 54%",
-      "phase": "CONFIRMED_UPTREND",
-      "evidence": [
-        "動量加速：1週年化 +173% 對 3個月年化 +0%",
-        "廣度擴闊：本週 89% 上升，對比 3個月 53%",
-        "暗盤重倉沽空：5天平均 65%，20天平均 59%（↑ 按週上升）",
-        "期權市場極度恐慌：P/C 比率 3.09，未平倉 P/C 1.02，IV 54%",
-        "🔍 意圖：對沖式突破：暗盤沽空 65% ＋ 動量加速 ＋ 保護性認沽 P/C 3.09 ＋ IV 54%"
-      ]
-    },
-    {
-      "sector": "Industrials",
-      "ticker": "XLI",
-      "perf1W": 4.997673573300169,
-      "perf1WAnnualized": 259.8790258116088,
-      "perf3MAnnualized": -0.8849731331560062,
-      "momentumRegime": "ACCELERATING",
-      "breadth1W": 94.66666666666667,
-      "breadth3M": 64,
-      "breadthDirection": "BROADENING",
-      "mcw1W": 4.997673573300169,
-      "ew1W": 4.165853333333332,
-      "sizeSpread": 0.8318202399668371,
-      "sizeLeadership": "LARGE_CAP_LED",
-      "sharesPctChange": 0.0017846569696208059,
-      "priceChange": 4.997673573300169,
-      "flowPriceSignal": "NEUTRAL",
-      "rank1W": 6,
-      "rank3M": 8,
-      "rankVelocity": 2,
-      "rankSignal": "RISING",
-      "darkPoolShortRatio": 0.5368972330828874,
-      "darkPoolShortRatio5d": 0.5621653434366769,
-      "darkPoolShortRatio20d": 0.546007901500105,
-      "darkPoolTrend": "STABLE",
-      "darkPoolSignal": "ELEVATED_SHORTING",
-      "putCallRatio": 1.578125,
-      "putCallOIRatio": 0.3462121212121212,
-      "impliedVolatility": 0.23394397045135495,
+      "putCallRatio": 1.8604651162790697,
+      "putCallOIRatio": 1.6014814814814815,
+      "impliedVolatility": 0.2536324212911855,
       "optionsSignal": "HEAVY_PUT_BUYING",
       "institutionalIntent": "NONE",
       "intentEvidence": "",
       "phase": "CONFIRMED_UPTREND",
       "evidence": [
-        "動量加速：1週年化 +260% 對 3個月年化 -1%",
-        "廣度擴闊：本週 95% 上升，對比 3個月 64%",
-        "大盤股領漲：市值加權 +5.00% 對 等權重 +4.17%",
-        "排名上升：現 #6，3個月前 #8",
-        "暗盤沽空偏高：5天平均 56%，20天平均 55%",
-        "重倉買入認沽期權：P/C 比率 1.58，IV 23%"
+        "動量加速：1週年化 +117% 對 3個月年化 +29%",
+        "廣度擴闊：本週 92% 上升，對比 3個月 75%",
+        "小盤股領漲：等權重 +2.76% 對 市值加權 +2.25%",
+        "快速下跌：現排名 #10，3個月排名 #5",
+        "暗盤重倉沽空：5天平均 62%，20天平均 64%",
+        "重倉買入認沽期權：P/C 比率 1.86，IV 25%"
+      ]
+    },
+    {
+      "sector": "Technology",
+      "ticker": "XLK",
+      "perf1W": 7.381751674335182,
+      "perf1WAnnualized": 383.85108706542945,
+      "perf3MAnnualized": -34.707066139018124,
+      "momentumRegime": "ACCELERATING",
+      "breadth1W": 79.7752808988764,
+      "breadth3M": 44.9438202247191,
+      "breadthDirection": "BROADENING",
+      "mcw1W": 7.381751674335182,
+      "ew1W": 4.46352808988764,
+      "sizeSpread": 2.918223584447542,
+      "sizeLeadership": "LARGE_CAP_LED",
+      "sharesPctChange": 0.0012127488472319652,
+      "priceChange": 7.381751674335182,
+      "flowPriceSignal": "NEUTRAL",
+      "rank1W": 3,
+      "rank3M": 10,
+      "rankVelocity": 7,
+      "rankSignal": "RAPID_ASCENT",
+      "darkPoolShortRatio": 0.4279015777972106,
+      "darkPoolShortRatio5d": 0.4722706220566669,
+      "darkPoolShortRatio20d": 0.42945500682630017,
+      "darkPoolTrend": "INCREASING",
+      "darkPoolSignal": "NEUTRAL_DP",
+      "putCallRatio": 0.42197452229299365,
+      "putCallOIRatio": 1.291921664626683,
+      "impliedVolatility": 0.29865203308105465,
+      "optionsSignal": "CALL_HEAVY",
+      "institutionalIntent": "NONE",
+      "intentEvidence": "",
+      "phase": "CONFIRMED_UPTREND",
+      "evidence": [
+        "動量加速：1週年化 +384% 對 3個月年化 -35%",
+        "廣度擴闊：本週 80% 上升，對比 3個月 45%",
+        "大盤股領漲：市值加權 +7.38% 對 等權重 +4.46%",
+        "快速攀升：現排名 #3，3個月排名 #10",
+        "認購期權主導：P/C 比率 0.42（利好部署），IV 30%"
+      ]
+    },
+    {
+      "sector": "Consumer Cyclical",
+      "ticker": "XLY",
+      "perf1W": 6.32570313631065,
+      "perf1WAnnualized": 328.9365630881538,
+      "perf3MAnnualized": 34.244392174298454,
+      "momentumRegime": "ACCELERATING",
+      "breadth1W": 72.72727272727273,
+      "breadth3M": 58.18181818181818,
+      "breadthDirection": "BROADENING",
+      "mcw1W": 6.32570313631065,
+      "ew1W": 1.980290909090908,
+      "sizeSpread": 4.345412227219741,
+      "sizeLeadership": "LARGE_CAP_LED",
+      "sharesPctChange": -0.00022975773072135265,
+      "priceChange": 6.32570313631065,
+      "flowPriceSignal": "NEUTRAL",
+      "rank1W": 4,
+      "rank3M": 3,
+      "rankVelocity": -1,
+      "rankSignal": "STABLE",
+      "darkPoolShortRatio": 0.7386014884570733,
+      "darkPoolShortRatio5d": 0.6330011820852682,
+      "darkPoolShortRatio20d": 0.5908291348377823,
+      "darkPoolTrend": "INCREASING",
+      "darkPoolSignal": "HEAVY_SHORTING",
+      "putCallRatio": 0.5238095238095238,
+      "putCallOIRatio": 2.4516129032258065,
+      "impliedVolatility": 0.26274628165108815,
+      "optionsSignal": "EXTREME_FEAR",
+      "institutionalIntent": "NONE",
+      "intentEvidence": "",
+      "phase": "CONFIRMED_UPTREND",
+      "evidence": [
+        "動量加速：1週年化 +329% 對 3個月年化 +34%",
+        "廣度擴闊：本週 73% 上升，對比 3個月 58%",
+        "大盤股領漲：市值加權 +6.33% 對 等權重 +1.98%",
+        "暗盤重倉沽空：5天平均 63%，20天平均 59%（↑ 按週上升）",
+        "期權市場極度恐慌：P/C 比率 0.52，未平倉 P/C 2.45，IV 26%"
+      ]
+    },
+    {
+      "sector": "Financial",
+      "ticker": "XLF",
+      "perf1W": 4.845759645287767,
+      "perf1WAnnualized": 251.97950155496392,
+      "perf3MAnnualized": 16.766827616159112,
+      "momentumRegime": "ACCELERATING",
+      "breadth1W": 98.59154929577466,
+      "breadth3M": 47.88732394366197,
+      "breadthDirection": "BROADENING",
+      "mcw1W": 4.845759645287767,
+      "ew1W": 4.3515492957746496,
+      "sizeSpread": 0.4942103495131178,
+      "sizeLeadership": "BROAD_BASED",
+      "sharesPctChange": 0.0009888850863245392,
+      "priceChange": 4.845759645287767,
+      "flowPriceSignal": "NEUTRAL",
+      "rank1W": 6,
+      "rank3M": 6,
+      "rankVelocity": 0,
+      "rankSignal": "STABLE",
+      "darkPoolShortRatio": 0.585887350371182,
+      "darkPoolShortRatio5d": 0.6261398921262156,
+      "darkPoolShortRatio20d": 0.6108615143270213,
+      "darkPoolTrend": "STABLE",
+      "darkPoolSignal": "HEAVY_SHORTING",
+      "putCallRatio": 0.8847761194029851,
+      "putCallOIRatio": 2.1321771736583077,
+      "impliedVolatility": 0.19115275931222095,
+      "optionsSignal": "EXTREME_FEAR",
+      "institutionalIntent": "NONE",
+      "intentEvidence": "",
+      "phase": "CONFIRMED_UPTREND",
+      "evidence": [
+        "動量加速：1週年化 +252% 對 3個月年化 +17%",
+        "廣度擴闊：本週 99% 上升，對比 3個月 48%",
+        "暗盤重倉沽空：5天平均 63%，20天平均 61%",
+        "期權市場極度恐慌：P/C 比率 0.88，未平倉 P/C 2.13，IV 19%"
+      ]
+    },
+    {
+      "sector": "Basic Materials",
+      "ticker": "XLB",
+      "perf1W": 4.208366956306332,
+      "perf1WAnnualized": 218.83508172792926,
+      "perf3MAnnualized": 6.764517692791403,
+      "momentumRegime": "ACCELERATING",
+      "breadth1W": 100,
+      "breadth3M": 52.63157894736842,
+      "breadthDirection": "BROADENING",
+      "mcw1W": 4.208366956306332,
+      "ew1W": 4.0022631578947365,
+      "sizeSpread": 0.2061037984115952,
+      "sizeLeadership": "BROAD_BASED",
+      "sharesPctChange": 0.0013173307664202704,
+      "priceChange": 4.208366956306332,
+      "flowPriceSignal": "NEUTRAL",
+      "rank1W": 8,
+      "rank3M": 8,
+      "rankVelocity": 0,
+      "rankSignal": "STABLE",
+      "darkPoolShortRatio": 0.6811864576012964,
+      "darkPoolShortRatio5d": 0.6866500304041873,
+      "darkPoolShortRatio20d": 0.6010015765549501,
+      "darkPoolTrend": "INCREASING",
+      "darkPoolSignal": "HEAVY_SHORTING",
+      "putCallRatio": 3.8297872340425534,
+      "putCallOIRatio": 1.0165289256198347,
+      "impliedVolatility": 0.5361103247070312,
+      "optionsSignal": "EXTREME_FEAR",
+      "institutionalIntent": "HEDGED_MOMENTUM",
+      "intentEvidence": "對沖式突破：暗盤沽空 69% ＋ 動量加速 ＋ 保護性認沽 P/C 3.83 ＋ IV 54%",
+      "phase": "CONFIRMED_UPTREND",
+      "evidence": [
+        "動量加速：1週年化 +219% 對 3個月年化 +7%",
+        "廣度擴闊：本週 100% 上升，對比 3個月 53%",
+        "暗盤重倉沽空：5天平均 69%，20天平均 60%（↑ 按週上升）",
+        "期權市場極度恐慌：P/C 比率 3.83，未平倉 P/C 1.02，IV 54%",
+        "🔍 意圖：對沖式突破：暗盤沽空 69% ＋ 動量加速 ＋ 保護性認沽 P/C 3.83 ＋ IV 54%"
+      ]
+    },
+    {
+      "sector": "Industrials",
+      "ticker": "XLI",
+      "perf1W": 5.7868048706508555,
+      "perf1WAnnualized": 300.9138532738445,
+      "perf3MAnnualized": 7.127853633908654,
+      "momentumRegime": "ACCELERATING",
+      "breadth1W": 98.66666666666667,
+      "breadth3M": 65.33333333333333,
+      "breadthDirection": "BROADENING",
+      "mcw1W": 5.7868048706508555,
+      "ew1W": 4.801800000000001,
+      "sizeSpread": 0.9850048706508545,
+      "sizeLeadership": "LARGE_CAP_LED",
+      "sharesPctChange": 0.0006896444642265479,
+      "priceChange": 5.7868048706508555,
+      "flowPriceSignal": "NEUTRAL",
+      "rank1W": 5,
+      "rank3M": 7,
+      "rankVelocity": 2,
+      "rankSignal": "RISING",
+      "darkPoolShortRatio": 0.2531704638178862,
+      "darkPoolShortRatio5d": 0.49321679174212674,
+      "darkPoolShortRatio20d": 0.5335697166812057,
+      "darkPoolTrend": "DECREASING",
+      "darkPoolSignal": "NEUTRAL_DP",
+      "putCallRatio": 1.2105263157894737,
+      "putCallOIRatio": 0.3496978851963746,
+      "impliedVolatility": 0.2773473862950942,
+      "optionsSignal": "ELEVATED_PUTS",
+      "institutionalIntent": "NONE",
+      "intentEvidence": "",
+      "phase": "CONFIRMED_UPTREND",
+      "evidence": [
+        "動量加速：1週年化 +301% 對 3個月年化 +7%",
+        "廣度擴闊：本週 99% 上升，對比 3個月 65%",
+        "大盤股領漲：市值加權 +5.79% 對 等權重 +4.80%",
+        "排名上升：現 #5，3個月前 #7",
+        "認沽期權偏高：P/C 比率 1.21，IV 28%"
       ]
     },
     {
       "sector": "Real Estate",
       "ticker": "XLRE",
-      "perf1W": 2.596486721877825,
-      "perf1WAnnualized": 135.0173095376469,
-      "perf3MAnnualized": 26.516173511558826,
+      "perf1W": 3.064390143063919,
+      "perf1WAnnualized": 159.34828743932377,
+      "perf3MAnnualized": 32.036759926108964,
       "momentumRegime": "ACCELERATING",
-      "breadth1W": 89.65517241379311,
-      "breadth3M": 79.3103448275862,
+      "breadth1W": 96.55172413793103,
+      "breadth3M": 86.20689655172413,
       "breadthDirection": "BROADENING",
-      "mcw1W": 2.596486721877825,
-      "ew1W": 2.1363793103448283,
-      "sizeSpread": 0.46010741153299684,
+      "mcw1W": 3.064390143063919,
+      "ew1W": 2.7809310344827587,
+      "sizeSpread": 0.2834591085811602,
       "sizeLeadership": "BROAD_BASED",
-      "sharesPctChange": -0.0002590974091513508,
-      "priceChange": 2.596486721877825,
+      "sharesPctChange": -0.0010222659376479698,
+      "priceChange": 3.064390143063919,
       "flowPriceSignal": "NEUTRAL",
       "rank1W": 9,
-      "rank3M": 5,
-      "rankVelocity": -4,
+      "rank3M": 4,
+      "rankVelocity": -5,
       "rankSignal": "RAPID_DESCENT",
-      "darkPoolShortRatio": 0.8001113780289637,
-      "darkPoolShortRatio5d": 0.8112369092375034,
-      "darkPoolShortRatio20d": 0.7296774303951732,
+      "darkPoolShortRatio": 0.7635002033636772,
+      "darkPoolShortRatio5d": 0.8080325667793744,
+      "darkPoolShortRatio20d": 0.7424700633451531,
       "darkPoolTrend": "INCREASING",
       "darkPoolSignal": "HEAVY_SHORTING",
-      "putCallRatio": 0.017054832202457362,
-      "putCallOIRatio": 1.5071688666363223,
-      "impliedVolatility": 0.44466701171874995,
+      "putCallRatio": 0.03139013452914798,
+      "putCallOIRatio": 1.5536656891495602,
+      "impliedVolatility": 0.25397474548339843,
       "optionsSignal": "CALL_HEAVY",
-      "institutionalIntent": "AGGRESSIVE_BREAKOUT",
-      "intentEvidence": "Gamma 逼空：暗盤沽空 81%（莊家對沖沽出嘅認購期權）＋ 認購主導 P/C 0.02 ＋ IV 44%（進取買入認購期權）",
+      "institutionalIntent": "NONE",
+      "intentEvidence": "",
       "phase": "CONFIRMED_UPTREND",
       "evidence": [
-        "動量加速：1週年化 +135% 對 3個月年化 +27%",
-        "廣度擴闊：本週 90% 上升，對比 3個月 79%",
-        "快速下跌：現排名 #9，3個月排名 #5",
-        "暗盤重倉沽空：5天平均 81%，20天平均 73%（↑ 按週上升）",
-        "認購期權主導：P/C 比率 0.02（利好部署），IV 44%",
-        "🔍 意圖：Gamma 逼空：暗盤沽空 81%（莊家對沖沽出嘅認購期權）＋ 認購主導 P/C 0.02 ＋ IV 44%（進取買入認購期權）"
+        "動量加速：1週年化 +159% 對 3個月年化 +32%",
+        "廣度擴闊：本週 97% 上升，對比 3個月 86%",
+        "快速下跌：現排名 #9，3個月排名 #4",
+        "暗盤重倉沽空：5天平均 81%，20天平均 74%（↑ 按週上升）",
+        "認購期權主導：P/C 比率 0.03（利好部署），IV 25%"
       ]
     },
     {
       "sector": "Energy",
       "ticker": "XLE",
-      "perf1W": 8.517659484616047,
-      "perf1WAnnualized": 442.91829320003444,
-      "perf3MAnnualized": -2.752465396880117,
+      "perf1W": 8.167275851386528,
+      "perf1WAnnualized": 424.69834427209946,
+      "perf3MAnnualized": -3.91429000709937,
       "momentumRegime": "ACCELERATING",
       "breadth1W": 100,
       "breadth3M": 36.36363636363637,
       "breadthDirection": "BROADENING",
-      "mcw1W": 8.517659484616047,
-      "ew1W": 8.271090909090908,
-      "sizeSpread": 0.24656857552513856,
+      "mcw1W": 8.167275851386528,
+      "ew1W": 7.8883636363636365,
+      "sizeSpread": 0.2789122150228911,
       "sizeLeadership": "BROAD_BASED",
-      "sharesPctChange": 0.0002095909230761829,
-      "priceChange": 8.517659484616047,
+      "sharesPctChange": 0.00008218471630332413,
+      "priceChange": 8.167275851386528,
       "flowPriceSignal": "NEUTRAL",
-      "rank1W": 3,
+      "rank1W": 2,
       "rank3M": 9,
-      "rankVelocity": 6,
+      "rankVelocity": 7,
       "rankSignal": "RAPID_ASCENT",
-      "darkPoolShortRatio": 0.5862479536415317,
-      "darkPoolShortRatio5d": 0.5219786033546977,
-      "darkPoolShortRatio20d": 0.5697982352543166,
+      "darkPoolShortRatio": 0.4453440960237299,
+      "darkPoolShortRatio5d": 0.5022636735595944,
+      "darkPoolShortRatio20d": 0.5664804954364807,
       "darkPoolTrend": "DECREASING",
       "darkPoolSignal": "ELEVATED_SHORTING",
-      "putCallRatio": 0.2275132275132275,
-      "putCallOIRatio": 2.4958877600387033,
-      "impliedVolatility": 0.25398346470424105,
+      "putCallRatio": 0.12433581296493093,
+      "putCallOIRatio": 2.4891356832448093,
+      "impliedVolatility": 0.29602754760742184,
       "optionsSignal": "EXTREME_FEAR",
       "institutionalIntent": "NONE",
       "intentEvidence": "",
       "phase": "CONFIRMED_UPTREND",
       "evidence": [
-        "動量加速：1週年化 +443% 對 3個月年化 -3%",
+        "動量加速：1週年化 +425% 對 3個月年化 -4%",
         "廣度擴闊：本週 100% 上升，對比 3個月 36%",
-        "快速攀升：現排名 #3，3個月排名 #9",
-        "暗盤沽空偏高：5天平均 52%，20天平均 57%（↓ 回落中）",
-        "期權市場極度恐慌：P/C 比率 0.23，未平倉 P/C 2.50，IV 25%"
+        "快速攀升：現排名 #2，3個月排名 #9",
+        "暗盤沽空偏高：5天平均 50%，20天平均 57%（↓ 回落中）",
+        "期權市場極度恐慌：P/C 比率 0.12，未平倉 P/C 2.49，IV 30%"
       ]
     },
     {
       "sector": "Communication Services",
       "ticker": "XLC",
-      "perf1W": 9.990643924406719,
-      "perf1WAnnualized": 519.5134840691494,
-      "perf3MAnnualized": -32.196306675366834,
+      "perf1W": 8.481452454956806,
+      "perf1WAnnualized": 441.0355276577539,
+      "perf3MAnnualized": -38.091513823446356,
       "momentumRegime": "ACCELERATING",
       "breadth1W": 100,
       "breadth3M": 59.09090909090909,
       "breadthDirection": "BROADENING",
-      "mcw1W": 9.990643924406719,
-      "ew1W": 6.5385909090909085,
-      "sizeSpread": 3.45205301531581,
+      "mcw1W": 8.481452454956806,
+      "ew1W": 7.052545454545456,
+      "sizeSpread": 1.4289070004113498,
       "sizeLeadership": "LARGE_CAP_LED",
-      "sharesPctChange": -0.004160139040600691,
-      "priceChange": 9.990643924406719,
+      "sharesPctChange": -0.0043855321117262725,
+      "priceChange": 8.481452454956806,
       "flowPriceSignal": "NEUTRAL",
       "rank1W": 1,
-      "rank3M": 10,
-      "rankVelocity": 9,
+      "rank3M": 11,
+      "rankVelocity": 10,
       "rankSignal": "RAPID_ASCENT",
-      "darkPoolShortRatio": 0.6588579149250857,
-      "darkPoolShortRatio5d": 0.6410958810405412,
-      "darkPoolShortRatio20d": 0.5876484111167288,
+      "darkPoolShortRatio": 0.6247052269845561,
+      "darkPoolShortRatio5d": 0.6442808322656426,
+      "darkPoolShortRatio20d": 0.5951521538034343,
       "darkPoolTrend": "INCREASING",
       "darkPoolSignal": "HEAVY_SHORTING",
-      "putCallRatio": 6.431818181818182,
-      "putCallOIRatio": 1.0304878048780488,
-      "impliedVolatility": 0.361745107754794,
-      "optionsSignal": "EXTREME_FEAR",
-      "institutionalIntent": "HEDGED_MOMENTUM",
-      "intentEvidence": "對沖式突破：暗盤沽空 64% ＋ 動量加速 ＋ 保護性認沽 P/C 6.43 ＋ IV 36%",
+      "putCallRatio": 1.4883720930232558,
+      "putCallOIRatio": 1.0548780487804879,
+      "impliedVolatility": 0.24326928613281246,
+      "optionsSignal": "HEAVY_PUT_BUYING",
+      "institutionalIntent": "NONE",
+      "intentEvidence": "",
       "phase": "CONFIRMED_UPTREND",
       "evidence": [
-        "動量加速：1週年化 +520% 對 3個月年化 -32%",
+        "動量加速：1週年化 +441% 對 3個月年化 -38%",
         "廣度擴闊：本週 100% 上升，對比 3個月 59%",
-        "大盤股領漲：市值加權 +9.99% 對 等權重 +6.54%",
-        "快速攀升：現排名 #1，3個月排名 #10",
-        "暗盤重倉沽空：5天平均 64%，20天平均 59%（↑ 按週上升）",
-        "期權市場極度恐慌：P/C 比率 6.43，未平倉 P/C 1.03，IV 36%",
-        "🔍 意圖：對沖式突破：暗盤沽空 64% ＋ 動量加速 ＋ 保護性認沽 P/C 6.43 ＋ IV 36%"
+        "大盤股領漲：市值加權 +8.48% 對 等權重 +7.05%",
+        "快速攀升：現排名 #1，3個月排名 #11",
+        "暗盤重倉沽空：5天平均 64%，20天平均 60%（↑ 按週上升）",
+        "重倉買入認沽期權：P/C 比率 1.49，IV 24%"
       ]
     },
     {
       "sector": "Consumer Defensive",
       "ticker": "XLP",
-      "perf1W": 1.4443284833071803,
-      "perf1WAnnualized": 75.10508113197338,
-      "perf3MAnnualized": 37.67352953844489,
+      "perf1W": 2.190496765275686,
+      "perf1WAnnualized": 113.90583179433567,
+      "perf3MAnnualized": 44.870861905159664,
       "momentumRegime": "ACCELERATING",
-      "breadth1W": 58.06451612903226,
-      "breadth3M": 77.41935483870968,
+      "breadth1W": 74.19354838709677,
+      "breadth3M": 80.64516129032258,
       "breadthDirection": "NARROWING",
-      "mcw1W": 1.4443284833071803,
-      "ew1W": 0.07351612903225808,
-      "sizeSpread": 1.3708123542749222,
+      "mcw1W": 2.190496765275686,
+      "ew1W": 1.098709677419355,
+      "sizeSpread": 1.091787087856331,
       "sizeLeadership": "LARGE_CAP_LED",
-      "sharesPctChange": 0.007531388814877254,
-      "priceChange": 1.4443284833071803,
+      "sharesPctChange": 0.007036799728992791,
+      "priceChange": 2.190496765275686,
       "flowPriceSignal": "NEUTRAL",
       "rank1W": 11,
       "rank3M": 1,
       "rankVelocity": -10,
       "rankSignal": "RAPID_DESCENT",
-      "darkPoolShortRatio": 0.5650187297411472,
-      "darkPoolShortRatio5d": 0.6208226912960872,
-      "darkPoolShortRatio20d": 0.6312628349969196,
+      "darkPoolShortRatio": 0.5315941216673693,
+      "darkPoolShortRatio5d": 0.6021284134275902,
+      "darkPoolShortRatio20d": 0.6269729017382514,
       "darkPoolTrend": "STABLE",
       "darkPoolSignal": "HEAVY_SHORTING",
-      "putCallRatio": 2.4825581395348837,
+      "putCallRatio": 1.3174603174603174,
       "putCallOIRatio": 2.686232657417289,
-      "impliedVolatility": 0.17617197534179685,
+      "impliedVolatility": 0.17044717428768383,
       "optionsSignal": "EXTREME_FEAR",
       "institutionalIntent": "NONE",
       "intentEvidence": "",
       "phase": "LATE_STAGE",
       "evidence": [
-        "動量加速：1週年化 +75% 對 3個月年化 +38%",
-        "廣度收窄：本週 58% 上升，對比 3個月 77%",
-        "大盤股領漲：市值加權 +1.44% 對 等權重 +0.07%",
+        "動量加速：1週年化 +114% 對 3個月年化 +45%",
+        "廣度收窄：本週 74% 上升，對比 3個月 81%",
+        "大盤股領漲：市值加權 +2.19% 對 等權重 +1.10%",
         "快速下跌：現排名 #11，3個月排名 #1",
-        "暗盤重倉沽空：5天平均 62%，20天平均 63%",
-        "期權市場極度恐慌：P/C 比率 2.48，未平倉 P/C 2.69，IV 18%"
+        "暗盤重倉沽空：5天平均 60%，20天平均 63%",
+        "期權市場極度恐慌：P/C 比率 1.32，未平倉 P/C 2.69，IV 17%"
       ]
     },
     {
       "sector": "Utilities",
       "ticker": "XLU",
-      "perf1W": 3.9650125723423137,
-      "perf1WAnnualized": 206.18065376180033,
-      "perf3MAnnualized": 34.798293359544054,
+      "perf1W": 4.226636122865898,
+      "perf1WAnnualized": 219.7850783890267,
+      "perf3MAnnualized": 41.65534904421421,
       "momentumRegime": "ACCELERATING",
-      "breadth1W": 93.33333333333333,
-      "breadth3M": 96.66666666666667,
+      "breadth1W": 96.66666666666667,
+      "breadth3M": 100,
       "breadthDirection": "STABLE",
-      "mcw1W": 3.9650125723423137,
-      "ew1W": 3.1721333333333326,
-      "sizeSpread": 0.7928792390089812,
+      "mcw1W": 4.226636122865898,
+      "ew1W": 3.6325000000000003,
+      "sizeSpread": 0.5941361228658977,
       "sizeLeadership": "LARGE_CAP_LED",
-      "sharesPctChange": -0.00012164724462771448,
-      "priceChange": 3.9650125723423137,
+      "sharesPctChange": -0.0006312688566746438,
+      "priceChange": 4.226636122865898,
       "flowPriceSignal": "NEUTRAL",
       "rank1W": 7,
       "rank3M": 2,
       "rankVelocity": -5,
       "rankSignal": "RAPID_DESCENT",
-      "darkPoolShortRatio": 0.5972441589807099,
-      "darkPoolShortRatio5d": 0.6169670650673797,
-      "darkPoolShortRatio20d": 0.6049797570410093,
+      "darkPoolShortRatio": 0.5454697457464496,
+      "darkPoolShortRatio5d": 0.6179108795927012,
+      "darkPoolShortRatio20d": 0.6172540975266181,
       "darkPoolTrend": "STABLE",
       "darkPoolSignal": "HEAVY_SHORTING",
-      "putCallRatio": 3.6660617059891107,
-      "putCallOIRatio": 0.3229706390328152,
-      "impliedVolatility": 0.2468337036132812,
-      "optionsSignal": "EXTREME_FEAR",
+      "putCallRatio": 1.6153846153846154,
+      "putCallOIRatio": 0.30667765869744434,
+      "impliedVolatility": 0.19122445068359376,
+      "optionsSignal": "HEAVY_PUT_BUYING",
       "institutionalIntent": "NONE",
       "intentEvidence": "",
       "phase": "LATE_STAGE",
       "evidence": [
-        "動量加速：1週年化 +206% 對 3個月年化 +35%",
-        "大盤股領漲：市值加權 +3.97% 對 等權重 +3.17%",
+        "動量加速：1週年化 +220% 對 3個月年化 +42%",
+        "大盤股領漲：市值加權 +4.23% 對 等權重 +3.63%",
         "快速下跌：現排名 #7，3個月排名 #2",
-        "暗盤重倉沽空：5天平均 62%，20天平均 60%",
-        "期權市場極度恐慌：P/C 比率 3.67，未平倉 P/C 0.32，IV 25%"
+        "暗盤重倉沽空：5天平均 62%，20天平均 62%",
+        "重倉買入認沽期權：P/C 比率 1.62，IV 19%"
       ]
     }
   ],
   "etfValidation": [
     {
-      "etfTicker": "XLE",
-      "sector": "Energy",
-      "etfPerf1W": 7.88,
-      "stockAvg1W": 8.52,
-      "divergence": -0.64,
-      "relVolume": 0.98,
-      "volumeSignal": "NORMAL"
-    },
-    {
-      "etfTicker": "XLK",
-      "sector": "Technology",
-      "etfPerf1W": 8.38,
-      "stockAvg1W": 8.64,
-      "divergence": -0.26,
-      "relVolume": 0.92,
-      "volumeSignal": "NORMAL"
-    },
-    {
-      "etfTicker": "XLB",
-      "sector": "Basic Materials",
-      "etfPerf1W": 1.85,
-      "stockAvg1W": 3.33,
-      "divergence": -1.48,
-      "relVolume": 0.84,
-      "volumeSignal": "NORMAL"
-    },
-    {
-      "etfTicker": "XLV",
-      "sector": "Healthcare",
-      "etfPerf1W": 1.51,
-      "stockAvg1W": 1.96,
-      "divergence": -0.45,
-      "relVolume": 0.8,
-      "volumeSignal": "NORMAL"
-    },
-    {
-      "etfTicker": "XLC",
-      "sector": "Communication Services",
-      "etfPerf1W": 7.61,
-      "stockAvg1W": 9.99,
-      "divergence": -2.38,
-      "relVolume": 0.71,
-      "volumeSignal": "NORMAL"
-    },
-    {
       "etfTicker": "XLI",
       "sector": "Industrials",
-      "etfPerf1W": 4.55,
-      "stockAvg1W": 5,
-      "divergence": -0.45,
-      "relVolume": 0.67,
-      "volumeSignal": "LOW"
-    },
-    {
-      "etfTicker": "XLP",
-      "sector": "Consumer Defensive",
-      "etfPerf1W": 0.07,
-      "stockAvg1W": 1.44,
-      "divergence": -1.37,
-      "relVolume": 0.67,
-      "volumeSignal": "LOW"
-    },
-    {
-      "etfTicker": "XLF",
-      "sector": "Financial",
-      "etfPerf1W": 4.62,
-      "stockAvg1W": 5.03,
-      "divergence": -0.41,
-      "relVolume": 0.63,
+      "etfPerf1W": 5.28,
+      "stockAvg1W": 5.79,
+      "divergence": -0.51,
+      "relVolume": 0.69,
       "volumeSignal": "LOW"
     },
     {
       "etfTicker": "XLRE",
       "sector": "Real Estate",
-      "etfPerf1W": 1.68,
-      "stockAvg1W": 2.6,
-      "divergence": -0.92,
-      "relVolume": 0.56,
+      "etfPerf1W": 2.01,
+      "stockAvg1W": 3.06,
+      "divergence": -1.05,
+      "relVolume": 0.69,
       "volumeSignal": "LOW"
     },
     {
       "etfTicker": "XLY",
       "sector": "Consumer Cyclical",
-      "etfPerf1W": 3.89,
-      "stockAvg1W": 5.66,
-      "divergence": -1.77,
-      "relVolume": 0.53,
+      "etfPerf1W": 4.46,
+      "stockAvg1W": 6.33,
+      "divergence": -1.87,
+      "relVolume": 0.66,
+      "volumeSignal": "LOW"
+    },
+    {
+      "etfTicker": "XLC",
+      "sector": "Communication Services",
+      "etfPerf1W": 7.19,
+      "stockAvg1W": 8.48,
+      "divergence": -1.29,
+      "relVolume": 0.64,
+      "volumeSignal": "LOW"
+    },
+    {
+      "etfTicker": "XLE",
+      "sector": "Energy",
+      "etfPerf1W": 7.61,
+      "stockAvg1W": 8.17,
+      "divergence": -0.56,
+      "relVolume": 0.64,
+      "volumeSignal": "LOW"
+    },
+    {
+      "etfTicker": "XLV",
+      "sector": "Healthcare",
+      "etfPerf1W": 1.94,
+      "stockAvg1W": 2.25,
+      "divergence": -0.31,
+      "relVolume": 0.62,
+      "volumeSignal": "LOW"
+    },
+    {
+      "etfTicker": "XLF",
+      "sector": "Financial",
+      "etfPerf1W": 4.42,
+      "stockAvg1W": 4.85,
+      "divergence": -0.43,
+      "relVolume": 0.55,
+      "volumeSignal": "LOW"
+    },
+    {
+      "etfTicker": "XLB",
+      "sector": "Basic Materials",
+      "etfPerf1W": 2.86,
+      "stockAvg1W": 4.21,
+      "divergence": -1.35,
+      "relVolume": 0.54,
+      "volumeSignal": "LOW"
+    },
+    {
+      "etfTicker": "XLK",
+      "sector": "Technology",
+      "etfPerf1W": 6.56,
+      "stockAvg1W": 7.38,
+      "divergence": -0.82,
+      "relVolume": 0.54,
       "volumeSignal": "LOW"
     },
     {
       "etfTicker": "XLU",
       "sector": "Utilities",
-      "etfPerf1W": 2.86,
-      "stockAvg1W": 3.97,
-      "divergence": -1.11,
-      "relVolume": 0.52,
+      "etfPerf1W": 3.31,
+      "stockAvg1W": 4.23,
+      "divergence": -0.92,
+      "relVolume": 0.45,
+      "volumeSignal": "LOW"
+    },
+    {
+      "etfTicker": "XLP",
+      "sector": "Consumer Defensive",
+      "etfPerf1W": 0.74,
+      "stockAvg1W": 2.19,
+      "divergence": -1.45,
+      "relVolume": 0.44,
       "volumeSignal": "LOW"
     }
   ],
@@ -991,12 +986,26 @@
       "tickers": [
         "SPY"
       ],
-      "avgPerf1W": 5.83,
-      "avgPerf1M": 5.64,
-      "avgPerf3M": -5.09,
-      "avgRelVolume": 0.82,
-      "flowScore": 8.01,
+      "avgPerf1W": 5.5,
+      "avgPerf1M": 1.68,
+      "avgPerf3M": -4.27,
+      "avgRelVolume": 0.66,
+      "flowScore": 3.28,
       "signal": "INFLOW",
+      "trendPhase": "NEUTRAL"
+    },
+    {
+      "assetClass": "現金",
+      "label": "短債／現金",
+      "tickers": [
+        "BIL"
+      ],
+      "avgPerf1W": -0.28,
+      "avgPerf1M": -0.35,
+      "avgPerf3M": -0.33,
+      "avgRelVolume": 0.8,
+      "flowScore": -0.99,
+      "signal": "NEUTRAL",
       "trendPhase": "NEUTRAL"
     },
     {
@@ -1006,42 +1015,13 @@
         "DBC",
         "USO"
       ],
-      "avgPerf1W": 7.95,
-      "avgPerf1M": 1.41,
-      "avgPerf3M": -7.19,
-      "avgRelVolume": 0.9,
-      "flowScore": 2.36,
+      "avgPerf1W": 3.16,
+      "avgPerf1M": 1.88,
+      "avgPerf3M": -10.93,
+      "avgRelVolume": 0.71,
+      "flowScore": -1.88,
       "signal": "NEUTRAL",
       "trendPhase": "EARLY_DOWNTREND"
-    },
-    {
-      "assetClass": "國際股市",
-      "label": "新興市場, 已發展市場",
-      "tickers": [
-        "EEM",
-        "EFA"
-      ],
-      "avgPerf1W": 3.45,
-      "avgPerf1M": 4.19,
-      "avgPerf3M": -10.86,
-      "avgRelVolume": 0.79,
-      "flowScore": 0.57,
-      "signal": "NEUTRAL",
-      "trendPhase": "ESTABLISHED_DOWNTREND"
-    },
-    {
-      "assetClass": "現金",
-      "label": "短債／現金",
-      "tickers": [
-        "BIL"
-      ],
-      "avgPerf1W": -0.27,
-      "avgPerf1M": -0.34,
-      "avgPerf3M": -0.34,
-      "avgRelVolume": 1.26,
-      "flowScore": -1.42,
-      "signal": "NEUTRAL",
-      "trendPhase": "NEUTRAL"
     },
     {
       "assetClass": "債券",
@@ -1051,13 +1031,28 @@
         "SHY",
         "TLT"
       ],
-      "avgPerf1W": -1.68,
-      "avgPerf1M": -1.19,
-      "avgPerf3M": -0.05,
-      "avgRelVolume": 0.67,
-      "flowScore": -3.1,
-      "signal": "OUTFLOW",
+      "avgPerf1W": -1.26,
+      "avgPerf1M": -1.26,
+      "avgPerf3M": 0.59,
+      "avgRelVolume": 0.62,
+      "flowScore": -2.21,
+      "signal": "NEUTRAL",
       "trendPhase": "NEUTRAL"
+    },
+    {
+      "assetClass": "國際股市",
+      "label": "新興市場, 已發展市場",
+      "tickers": [
+        "EEM",
+        "EFA"
+      ],
+      "avgPerf1W": 3.11,
+      "avgPerf1M": -0.27,
+      "avgPerf3M": -9.94,
+      "avgRelVolume": 0.64,
+      "flowScore": -2.95,
+      "signal": "NEUTRAL",
+      "trendPhase": "ESTABLISHED_DOWNTREND"
     },
     {
       "assetClass": "黃金",
@@ -1066,11 +1061,11 @@
         "GDX",
         "GLD"
       ],
-      "avgPerf1W": -1.67,
-      "avgPerf1M": 6.65,
-      "avgPerf3M": -17.4,
-      "avgRelVolume": 0.6,
-      "flowScore": -5.86,
+      "avgPerf1W": 0.36,
+      "avgPerf1M": 2.76,
+      "avgPerf3M": -15.92,
+      "avgRelVolume": 0.54,
+      "flowScore": -5.72,
       "signal": "OUTFLOW",
       "trendPhase": "ESTABLISHED_DOWNTREND"
     },
@@ -1081,11 +1076,11 @@
         "BITO",
         "IBIT"
       ],
-      "avgPerf1W": 3.58,
-      "avgPerf1M": -19.57,
-      "avgPerf3M": -44.81,
-      "avgRelVolume": 1.1,
-      "flowScore": -72.3,
+      "avgPerf1W": 7.52,
+      "avgPerf1M": -23.15,
+      "avgPerf3M": -44.66,
+      "avgRelVolume": 0.81,
+      "flowScore": -54.68,
       "signal": "OUTFLOW",
       "trendPhase": "ESTABLISHED_DOWNTREND"
     }
@@ -1095,165 +1090,165 @@
       "ticker": "XLK",
       "sector": "Technology",
       "totalAssets": 110050762752,
-      "sharesOutstanding": 668026968.2651451,
-      "sharesPct5Day": 0.002291884052035794,
-      "sharesPct1Month": 0.010163487850396162,
-      "sharesPct3Month": 0.02724781257070087,
+      "sharesOutstanding": 659737202.5178347,
+      "sharesPct5Day": 0.0012127488472319652,
+      "sharesPct1Month": 0.005358188593757882,
+      "sharesPct3Month": 0.014500357549890687,
       "sharesPct1Year": 0,
-      "flow5Day": -8181679244.638077,
-      "flow1Month": -9293845165.375504,
-      "flow3Month": 2687886539.522278,
-      "flow6Month": 2905280995.2254333,
+      "flow5Day": -10722709186.559998,
+      "flow1Month": -13139783876.018677,
+      "flow3Month": 994827192.0881348,
+      "flow6Month": 1558970765.5512543,
       "flow1Year": 17574088666.42
     },
     {
       "ticker": "XLF",
       "sector": "Financial",
       "totalAssets": 53617238016,
-      "sharesOutstanding": 970447746.8959275,
-      "sharesPct5Day": 0.0014213049842898347,
-      "sharesPct1Month": 0.0062841094937694025,
-      "sharesPct3Month": 0.01673932976169637,
+      "sharesOutstanding": 965728350.4322766,
+      "sharesPct5Day": 0.0009888850863245392,
+      "sharesPct1Month": 0.004365773022457556,
+      "sharesPct3Month": 0.011794812127768813,
       "sharesPct1Year": 0,
-      "flow5Day": -2097495863.7065964,
-      "flow1Month": 1146172769.9170532,
-      "flow3Month": 1985915735.5118713,
-      "flow6Month": 692434959.9434128,
+      "flow5Day": -2751424257.2118835,
+      "flow1Month": 92864143.52212524,
+      "flow3Month": 1720878345.7206192,
+      "flow6Month": 433797913.3346176,
       "flow1Year": 511214526.69000244
     },
     {
       "ticker": "XLE",
       "sector": "Energy",
       "totalAssets": 39193612288,
-      "sharesOutstanding": 637813055.9479251,
-      "sharesPct5Day": 0.0002095909230761829,
-      "sharesPct1Month": 0.0009228576983642945,
-      "sharesPct3Month": 0.0024366681651007446,
+      "sharesOutstanding": 636880277.6730582,
+      "sharesPct5Day": 0.00008218471630332413,
+      "sharesPct1Month": 0.0003617138247183552,
+      "sharesPct3Month": 0.0009706411885837454,
       "sharesPct1Year": 0,
-      "flow5Day": -2403062584.151985,
-      "flow1Month": -7301147696.284554,
-      "flow3Month": 642582856.8731003,
-      "flow6Month": -2137141976.257309,
+      "flow5Day": -3151452673.4381943,
+      "flow1Month": -7675125967.860733,
+      "flow3Month": 724756183.9187393,
+      "flow6Month": -2197675220.9079742,
       "flow1Year": 12709415661.099998
     },
     {
       "ticker": "XLV",
       "sector": "Healthcare",
       "totalAssets": 47356424192,
-      "sharesOutstanding": 265242658.18304023,
-      "sharesPct5Day": 0.0024742385523330275,
-      "sharesPct1Month": 0.0109790095720137,
-      "sharesPct3Month": 0.02947418454220803,
+      "sharesOutstanding": 263442502.18068537,
+      "sharesPct5Day": 0.001867273698928964,
+      "sharesPct1Month": 0.00826849874609737,
+      "sharesPct3Month": 0.022487321473997658,
       "sharesPct1Year": 0,
-      "flow5Day": -409329015.38760376,
-      "flow1Month": -1033831939.8717194,
-      "flow3Month": 1459448037.6700668,
-      "flow6Month": 1670457541.3961563,
+      "flow5Day": -1041954412.5478439,
+      "flow1Month": -2383057678.916252,
+      "flow3Month": 1437751443.099617,
+      "flow6Month": 1358276073.30085,
       "flow1Year": 7644712942.230003
     },
     {
       "ticker": "XLY",
       "sector": "Consumer Cyclical",
       "totalAssets": 23077040128,
-      "sharesOutstanding": 195435637.9403794,
-      "sharesPct5Day": -0.000007430911659396551,
-      "sharesPct1Month": -0.00003269518525404858,
-      "sharesPct3Month": -0.00008619178612280707,
+      "sharesOutstanding": 194923896.68046287,
+      "sharesPct5Day": -0.00022975773072135265,
+      "sharesPct1Month": -0.0010101449139231513,
+      "sharesPct3Month": -0.0027044304933304454,
       "sharesPct1Year": 0,
-      "flow5Day": -567689780.5794601,
-      "flow1Month": 890928382.2818794,
-      "flow3Month": 376570948.9921303,
-      "flow6Month": 329488222.9686966,
+      "flow5Day": -960358963.6234398,
+      "flow1Month": 195374177.73420715,
+      "flow3Month": 246805358.14596176,
+      "flow6Month": 269768193.40771866,
       "flow1Year": -1267326380.6800003
     },
     {
       "ticker": "XLP",
       "sector": "Consumer Defensive",
       "totalAssets": 16066493440,
-      "sharesOutstanding": 182656814.91587088,
-      "sharesPct5Day": 0.007531388814877254,
-      "sharesPct1Month": 0.03400896899912693,
-      "sharesPct3Month": 0.09494372630710943,
+      "sharesOutstanding": 181809363.35860586,
+      "sharesPct5Day": 0.007036799728992791,
+      "sharesPct1Month": 0.03172084377208814,
+      "sharesPct3Month": 0.08986364338546261,
       "sharesPct1Year": 0,
-      "flow5Day": 140322673.3081665,
-      "flow1Month": 1569676116.8466797,
-      "flow3Month": 1718729118.2416077,
-      "flow6Month": 1613720535.2604675,
+      "flow5Day": -85907302.80773544,
+      "flow1Month": 1288159556.8858223,
+      "flow3Month": 1523768399.7845783,
+      "flow6Month": 1546353130.8613834,
       "flow1Year": 1371163973.7299995
     },
     {
       "ticker": "XLI",
       "sector": "Industrials",
       "totalAssets": 30358349824,
-      "sharesOutstanding": 182398160.4422014,
-      "sharesPct5Day": 0.0017846569696208059,
-      "sharesPct1Month": 0.007900429156586324,
-      "sharesPct3Month": 0.021101199924841628,
+      "sharesOutstanding": 180093431.95111823,
+      "sharesPct5Day": 0.0006896444642265479,
+      "sharesPct1Month": 0.0030415674831996693,
+      "sharesPct3Month": 0.008198871184022247,
       "sharesPct1Year": 0,
-      "flow5Day": -983918232.3629913,
-      "flow1Month": -1175064109.0868454,
-      "flow3Month": 1172190894.3666382,
-      "flow6Month": -160194436.31586075,
+      "flow5Day": -1788814129.964943,
+      "flow1Month": -2231757998.770447,
+      "flow3Month": 575641912.6674385,
+      "flow6Month": -550752591.0531387,
       "flow1Year": 4805259859.150002
     },
     {
       "ticker": "XLB",
       "sector": "Basic Materials",
       "totalAssets": 7998436864,
-      "sharesOutstanding": 163600672.20290446,
-      "sharesPct5Day": 0.002065409541091154,
-      "sharesPct1Month": 0.009152071417933803,
-      "sharesPct3Month": 0.02449502869602445,
+      "sharesOutstanding": 162207196.59298316,
+      "sharesPct5Day": 0.0013173307664202704,
+      "sharesPct1Month": 0.0058223331635182726,
+      "sharesPct3Month": 0.015768849177623948,
       "sharesPct1Year": 0,
-      "flow5Day": -34504349.65981865,
-      "flow1Month": -187517283.64011097,
-      "flow3Month": 436219669.06302357,
-      "flow6Month": 144093542.4069538,
+      "flow5Day": -218290672.7466669,
+      "flow1Month": -431586495.76689625,
+      "flow3Month": 279127127.5803757,
+      "flow6Month": 76619126.4718113,
       "flow1Year": 2640659884.4799995
     },
     {
       "ticker": "XLC",
       "sector": "Communication Services",
       "totalAssets": 22505758720,
-      "sharesOutstanding": 193631237.37417188,
-      "sharesPct5Day": -0.004160139040600691,
-      "sharesPct1Month": -0.018049313752333006,
-      "sharesPct3Month": -0.04621945180456291,
+      "sharesOutstanding": 192983696.7930029,
+      "sharesPct5Day": -0.0043855321117262725,
+      "sharesPct1Month": -0.019012844396827593,
+      "sharesPct3Month": -0.04940907977400398,
       "sharesPct1Year": 0,
-      "flow5Day": -1525884238.4345474,
-      "flow1Month": -1105292624.160637,
-      "flow3Month": -757185068.9828262,
-      "flow6Month": -1647498730.6971703,
+      "flow5Day": -1794042982.8645477,
+      "flow1Month": -1834639934.7792892,
+      "flow3Month": -543164183.8430443,
+      "flow6Month": -1728542956.8502464,
       "flow1Year": -4646983628.919998
     },
     {
       "ticker": "XLRE",
       "sector": "Real Estate",
       "totalAssets": 8250606080,
-      "sharesOutstanding": 186496520.79566002,
-      "sharesPct5Day": -0.0002590974091513508,
-      "sharesPct1Month": -0.0011390251974419238,
-      "sharesPct3Month": -0.0029972980692150853,
+      "sharesOutstanding": 184825405.01792115,
+      "sharesPct5Day": -0.0010222659376479698,
+      "sharesPct1Month": -0.0044823906616563705,
+      "sharesPct3Month": -0.011931014036336708,
       "sharesPct1Year": 0,
-      "flow5Day": -89547306.93476582,
-      "flow1Month": -72255699.98349571,
-      "flow3Month": 158842546.1093464,
-      "flow6Month": 109607516.40408802,
+      "flow5Day": -214276829.93334866,
+      "flow1Month": -292437748.5373125,
+      "flow3Month": 48646409.46472168,
+      "flow6Month": 35999934.4547596,
       "flow1Year": 866670669.4499998
     },
     {
       "ticker": "XLU",
       "sector": "Utilities",
       "totalAssets": 23268374528,
-      "sharesOutstanding": 539994767.417034,
-      "sharesPct5Day": -0.00012164724462771448,
-      "sharesPct1Month": -0.0005350265890263307,
-      "sharesPct3Month": -0.0014092908124319205,
+      "sharesOutstanding": 536756044.47520185,
+      "sharesPct5Day": -0.0006312688566746438,
+      "sharesPct1Month": -0.0027716341718302534,
+      "sharesPct3Month": -0.007398531513441401,
       "sharesPct1Year": 0,
-      "flow5Day": -476664155.51734924,
-      "flow1Month": -728244413.0461578,
-      "flow3Month": 149419309.08903885,
-      "flow6Month": 1303862847.1378899,
+      "flow5Day": -810977006.7051849,
+      "flow1Month": -1176137922.2766838,
+      "flow3Month": -221678311.58351135,
+      "flow6Month": 1171331562.9182549,
       "flow1Year": 1503126517.1100006
     }
   ],
@@ -1262,78 +1257,78 @@
       "ticker": "XLK",
       "sector": "Technology",
       "totalAssets": 110050762752,
-      "price": 164.74,
-      "date": "2026-12-23"
+      "price": 166.81,
+      "date": "2026-12-24"
     },
     {
       "ticker": "XLF",
       "sector": "Financial",
       "totalAssets": 53617238016,
-      "price": 55.25,
-      "date": "2026-12-23"
+      "price": 55.52,
+      "date": "2026-12-24"
     },
     {
       "ticker": "XLE",
       "sector": "Energy",
       "totalAssets": 39193612288,
-      "price": 61.45,
-      "date": "2026-12-23"
+      "price": 61.54,
+      "date": "2026-12-24"
     },
     {
       "ticker": "XLV",
       "sector": "Healthcare",
       "totalAssets": 47356424192,
-      "price": 178.54,
-      "date": "2026-12-23"
+      "price": 179.76,
+      "date": "2026-12-24"
     },
     {
       "ticker": "XLY",
       "sector": "Consumer Cyclical",
       "totalAssets": 23077040128,
-      "price": 118.08,
-      "date": "2026-12-23"
+      "price": 118.39,
+      "date": "2026-12-24"
     },
     {
       "ticker": "XLP",
       "sector": "Consumer Defensive",
       "totalAssets": 16066493440,
-      "price": 87.96,
-      "date": "2026-12-23"
+      "price": 88.37,
+      "date": "2026-12-24"
     },
     {
       "ticker": "XLI",
       "sector": "Industrials",
       "totalAssets": 30358349824,
-      "price": 166.44,
-      "date": "2026-12-23"
+      "price": 168.57,
+      "date": "2026-12-24"
     },
     {
       "ticker": "XLB",
       "sector": "Basic Materials",
       "totalAssets": 7998436864,
-      "price": 48.89,
-      "date": "2026-12-23"
+      "price": 49.31,
+      "date": "2026-12-24"
     },
     {
       "ticker": "XLC",
       "sector": "Communication Services",
       "totalAssets": 22505758720,
-      "price": 116.23,
-      "date": "2026-12-23"
+      "price": 116.62,
+      "date": "2026-12-24"
     },
     {
       "ticker": "XLRE",
       "sector": "Real Estate",
       "totalAssets": 8250606080,
-      "price": 44.24,
-      "date": "2026-12-23"
+      "price": 44.64,
+      "date": "2026-12-24"
     },
     {
       "ticker": "XLU",
       "sector": "Utilities",
       "totalAssets": 23268374528,
-      "price": 43.09,
-      "date": "2026-12-23"
+      "price": 43.35,
+      "date": "2026-12-24"
     }
   ],
   "nportData": [
@@ -1695,528 +1690,528 @@
       "ticker": "XLB",
       "sector": "Basic Materials",
       "source": "FINRA",
-      "shortVolume": 840507,
-      "totalVolume": 1486100,
-      "shortRatio": 0.5655790323665971,
-      "date": "2026-12-22"
+      "shortVolume": 1424568,
+      "totalVolume": 2091372,
+      "shortRatio": 0.6811643265760468,
+      "date": "2026-12-23"
     },
     {
       "ticker": "XLC",
       "sector": "Communication Services",
       "source": "FINRA",
-      "shortVolume": 895484,
-      "totalVolume": 1359287,
-      "shortRatio": 0.6587894977293243,
-      "date": "2026-12-22"
+      "shortVolume": 835964,
+      "totalVolume": 1338407,
+      "shortRatio": 0.6245962551002796,
+      "date": "2026-12-23"
     },
     {
       "ticker": "XLE",
       "sector": "Energy",
       "source": "FINRA",
-      "shortVolume": 4520318,
-      "totalVolume": 7694805,
-      "shortRatio": 0.5874506241548682,
-      "date": "2026-12-22"
+      "shortVolume": 2875147,
+      "totalVolume": 6480499,
+      "shortRatio": 0.4436613600279855,
+      "date": "2026-12-23"
     },
     {
       "ticker": "XLF",
       "sector": "Financial",
       "source": "FINRA",
-      "shortVolume": 4636771,
-      "totalVolume": 6878726,
-      "shortRatio": 0.6740740945343658,
-      "date": "2026-12-22"
+      "shortVolume": 3930947,
+      "totalVolume": 6713635,
+      "shortRatio": 0.5855169368010027,
+      "date": "2026-12-23"
     },
     {
       "ticker": "XLI",
       "sector": "Industrials",
       "source": "FINRA",
-      "shortVolume": 623487,
-      "totalVolume": 1162410,
-      "shortRatio": 0.5363744289880507,
-      "date": "2026-12-22"
+      "shortVolume": 485814,
+      "totalVolume": 1923534,
+      "shortRatio": 0.2525632507665578,
+      "date": "2026-12-23"
     },
     {
       "ticker": "XLK",
       "sector": "Technology",
       "source": "FINRA",
-      "shortVolume": 1384205,
-      "totalVolume": 3449712,
-      "shortRatio": 0.4012523364269249,
-      "date": "2026-12-22"
+      "shortVolume": 959906,
+      "totalVolume": 2238302,
+      "shortRatio": 0.428854551351873,
+      "date": "2026-12-23"
     },
     {
       "ticker": "XLP",
       "sector": "Consumer Defensive",
       "source": "FINRA",
-      "shortVolume": 1405409,
-      "totalVolume": 2480274,
-      "shortRatio": 0.5666345734382572,
-      "date": "2026-12-22"
+      "shortVolume": 1326422,
+      "totalVolume": 2496393,
+      "shortRatio": 0.5313354107306021,
+      "date": "2026-12-23"
     },
     {
       "ticker": "XLRE",
       "sector": "Real Estate",
       "source": "FINRA",
-      "shortVolume": 1485795,
-      "totalVolume": 1856133,
-      "shortRatio": 0.8004787372456608,
-      "date": "2026-12-22"
+      "shortVolume": 1818924,
+      "totalVolume": 2382727,
+      "shortRatio": 0.7633791030193555,
+      "date": "2026-12-23"
     },
     {
       "ticker": "XLU",
       "sector": "Utilities",
       "source": "FINRA",
-      "shortVolume": 2903968,
-      "totalVolume": 4871325,
-      "shortRatio": 0.5961351377705244,
-      "date": "2026-12-22"
+      "shortVolume": 2026202,
+      "totalVolume": 3712331,
+      "shortRatio": 0.5458031624873967,
+      "date": "2026-12-23"
     },
     {
       "ticker": "XLV",
       "sector": "Healthcare",
       "source": "FINRA",
-      "shortVolume": 1510669,
-      "totalVolume": 2783644,
-      "shortRatio": 0.542694755507529,
-      "date": "2026-12-22"
+      "shortVolume": 1387807,
+      "totalVolume": 1955313,
+      "shortRatio": 0.7097620687838725,
+      "date": "2026-12-23"
     },
     {
       "ticker": "XLY",
       "sector": "Consumer Cyclical",
       "source": "FINRA",
-      "shortVolume": 575050,
-      "totalVolume": 1286254,
-      "shortRatio": 0.4470734396161256,
-      "date": "2026-12-22"
+      "shortVolume": 1183608,
+      "totalVolume": 1601083,
+      "shortRatio": 0.7392546170310971,
+      "date": "2026-12-23"
     },
     {
       "ticker": "XLB",
       "sector": "Basic Materials",
       "source": "NASDAQ",
-      "shortVolume": 1139,
-      "totalVolume": 4264,
-      "shortRatio": 0.2671200750469043,
-      "date": "2026-12-22"
+      "shortVolume": 1284,
+      "totalVolume": 1817,
+      "shortRatio": 0.7066593285635663,
+      "date": "2026-12-23"
     },
     {
       "ticker": "XLC",
       "sector": "Communication Services",
       "source": "NASDAQ",
-      "shortVolume": 796,
-      "totalVolume": 1067,
-      "shortRatio": 0.7460168697282099,
-      "date": "2026-12-22"
+      "shortVolume": 620,
+      "totalVolume": 759,
+      "shortRatio": 0.8168642951251647,
+      "date": "2026-12-23"
     },
     {
       "ticker": "XLE",
       "sector": "Energy",
       "source": "NASDAQ",
-      "shortVolume": 11493,
-      "totalVolume": 35390,
-      "shortRatio": 0.32475275501554113,
-      "date": "2026-12-22"
+      "shortVolume": 28521,
+      "totalVolume": 39556,
+      "shortRatio": 0.7210284154110628,
+      "date": "2026-12-23"
     },
     {
       "ticker": "XLF",
       "sector": "Financial",
       "source": "NASDAQ",
-      "shortVolume": 11184,
-      "totalVolume": 18282,
-      "shortRatio": 0.6117492615687562,
-      "date": "2026-12-22"
+      "shortVolume": 9620,
+      "totalVolume": 12175,
+      "shortRatio": 0.7901437371663245,
+      "date": "2026-12-23"
     },
     {
       "ticker": "XLI",
       "sector": "Industrials",
       "source": "NASDAQ",
-      "shortVolume": 2278,
-      "totalVolume": 3111,
-      "shortRatio": 0.73224043715847,
-      "date": "2026-12-22"
+      "shortVolume": 1927,
+      "totalVolume": 2998,
+      "shortRatio": 0.642761841227485,
+      "date": "2026-12-23"
     },
     {
       "ticker": "XLK",
       "sector": "Technology",
       "source": "NASDAQ",
-      "shortVolume": 7358,
-      "totalVolume": 12284,
-      "shortRatio": 0.5989905568218821,
-      "date": "2026-12-22"
+      "shortVolume": 1125,
+      "totalVolume": 7614,
+      "shortRatio": 0.14775413711583923,
+      "date": "2026-12-23"
     },
     {
       "ticker": "XLP",
       "sector": "Consumer Defensive",
       "source": "NASDAQ",
-      "shortVolume": 5649,
-      "totalVolume": 17091,
-      "shortRatio": 0.3305248376338424,
-      "date": "2026-12-22"
+      "shortVolume": 5183,
+      "totalVolume": 8535,
+      "shortRatio": 0.6072642062097247,
+      "date": "2026-12-23"
     },
     {
       "ticker": "XLRE",
       "sector": "Real Estate",
       "source": "NASDAQ",
-      "shortVolume": 2677,
-      "totalVolume": 4198,
-      "shortRatio": 0.6376846117198666,
-      "date": "2026-12-22"
+      "shortVolume": 1940,
+      "totalVolume": 2163,
+      "shortRatio": 0.8969024503005085,
+      "date": "2026-12-23"
     },
     {
       "ticker": "XLU",
       "sector": "Utilities",
       "source": "NASDAQ",
-      "shortVolume": 38301,
-      "totalVolume": 55084,
-      "shortRatio": 0.6953198750998475,
-      "date": "2026-12-22"
+      "shortVolume": 6221,
+      "totalVolume": 13674,
+      "shortRatio": 0.45495100190141874,
+      "date": "2026-12-23"
     },
     {
       "ticker": "XLV",
       "sector": "Healthcare",
       "source": "NASDAQ",
-      "shortVolume": 5569,
-      "totalVolume": 11056,
-      "shortRatio": 0.5037083936324168,
-      "date": "2026-12-22"
+      "shortVolume": 7181,
+      "totalVolume": 14273,
+      "shortRatio": 0.5031177748195894,
+      "date": "2026-12-23"
     },
     {
       "ticker": "XLY",
       "sector": "Consumer Cyclical",
       "source": "NASDAQ",
-      "shortVolume": 1072,
-      "totalVolume": 3001,
-      "shortRatio": 0.3572142619126958,
-      "date": "2026-12-22"
+      "shortVolume": 1662,
+      "totalVolume": 3666,
+      "shortRatio": 0.4533551554828151,
+      "date": "2026-12-23"
     }
   ],
   "darkPoolAggregates": [
     {
       "ticker": "XLK",
       "sector": "Technology",
-      "date": "2026-12-22",
-      "finraRatio": 0.4012523364269249,
+      "date": "2026-12-23",
+      "finraRatio": 0.428854551351873,
       "arcaRatio": 0,
-      "nasdaqRatio": 0.5989905568218821,
-      "combinedShortRatio": 0.4019539595077522,
-      "combinedShortVolume": 1391563,
-      "combinedTotalVolume": 3461996,
+      "nasdaqRatio": 0.14775413711583923,
+      "combinedShortRatio": 0.4279015777972106,
+      "combinedShortVolume": 961031,
+      "combinedTotalVolume": 2245916,
       "sourcesAgree": false,
-      "maxDivergence": 0.19773822039495714
+      "maxDivergence": 0.28110041423603377
     },
     {
       "ticker": "XLF",
       "sector": "Financial",
-      "date": "2026-12-22",
-      "finraRatio": 0.6740740945343658,
+      "date": "2026-12-23",
+      "finraRatio": 0.5855169368010027,
       "arcaRatio": 0,
-      "nasdaqRatio": 0.6117492615687562,
-      "combinedShortRatio": 0.6739088891878914,
-      "combinedShortVolume": 4647955,
-      "combinedTotalVolume": 6897008,
-      "sourcesAgree": true,
-      "maxDivergence": 0.062324832965609644
+      "nasdaqRatio": 0.7901437371663245,
+      "combinedShortRatio": 0.585887350371182,
+      "combinedShortVolume": 3940567,
+      "combinedTotalVolume": 6725810,
+      "sourcesAgree": false,
+      "maxDivergence": 0.20462680036532177
     },
     {
       "ticker": "XLE",
       "sector": "Energy",
-      "date": "2026-12-22",
-      "finraRatio": 0.5874506241548682,
+      "date": "2026-12-23",
+      "finraRatio": 0.4436613600279855,
       "arcaRatio": 0,
-      "nasdaqRatio": 0.32475275501554113,
-      "combinedShortRatio": 0.5862479536415317,
-      "combinedShortVolume": 4531811,
-      "combinedTotalVolume": 7730195,
+      "nasdaqRatio": 0.7210284154110628,
+      "combinedShortRatio": 0.4453440960237299,
+      "combinedShortVolume": 2903668,
+      "combinedTotalVolume": 6520055,
       "sourcesAgree": false,
-      "maxDivergence": 0.262697869139327
+      "maxDivergence": 0.27736705538307727
     },
     {
       "ticker": "XLV",
       "sector": "Healthcare",
-      "date": "2026-12-22",
-      "finraRatio": 0.542694755507529,
+      "date": "2026-12-23",
+      "finraRatio": 0.7097620687838725,
       "arcaRatio": 0,
-      "nasdaqRatio": 0.5037083936324168,
-      "combinedShortRatio": 0.5425405231330733,
-      "combinedShortVolume": 1516238,
-      "combinedTotalVolume": 2794700,
-      "sourcesAgree": true,
-      "maxDivergence": 0.038986361875112174
+      "nasdaqRatio": 0.5031177748195894,
+      "combinedShortRatio": 0.7082645794598459,
+      "combinedShortVolume": 1394988,
+      "combinedTotalVolume": 1969586,
+      "sourcesAgree": false,
+      "maxDivergence": 0.20664429396428308
     },
     {
       "ticker": "XLY",
       "sector": "Consumer Cyclical",
-      "date": "2026-12-22",
-      "finraRatio": 0.4470734396161256,
+      "date": "2026-12-23",
+      "finraRatio": 0.7392546170310971,
       "arcaRatio": 0,
-      "nasdaqRatio": 0.3572142619126958,
-      "combinedShortRatio": 0.4468642743289729,
-      "combinedShortVolume": 576122,
-      "combinedTotalVolume": 1289255,
-      "sourcesAgree": true,
-      "maxDivergence": 0.08985917770342983
+      "nasdaqRatio": 0.4533551554828151,
+      "combinedShortRatio": 0.7386014884570733,
+      "combinedShortVolume": 1185270,
+      "combinedTotalVolume": 1604749,
+      "sourcesAgree": false,
+      "maxDivergence": 0.285899461548282
     },
     {
       "ticker": "XLP",
       "sector": "Consumer Defensive",
-      "date": "2026-12-22",
-      "finraRatio": 0.5666345734382572,
+      "date": "2026-12-23",
+      "finraRatio": 0.5313354107306021,
       "arcaRatio": 0,
-      "nasdaqRatio": 0.3305248376338424,
-      "combinedShortRatio": 0.5650187297411472,
-      "combinedShortVolume": 1411058,
-      "combinedTotalVolume": 2497365,
-      "sourcesAgree": false,
-      "maxDivergence": 0.2361097358044148
+      "nasdaqRatio": 0.6072642062097247,
+      "combinedShortRatio": 0.5315941216673693,
+      "combinedShortVolume": 1331605,
+      "combinedTotalVolume": 2504928,
+      "sourcesAgree": true,
+      "maxDivergence": 0.07592879547912257
     },
     {
       "ticker": "XLI",
       "sector": "Industrials",
-      "date": "2026-12-22",
-      "finraRatio": 0.5363744289880507,
+      "date": "2026-12-23",
+      "finraRatio": 0.2525632507665578,
       "arcaRatio": 0,
-      "nasdaqRatio": 0.73224043715847,
-      "combinedShortRatio": 0.5368972330828874,
-      "combinedShortVolume": 625765,
-      "combinedTotalVolume": 1165521,
+      "nasdaqRatio": 0.642761841227485,
+      "combinedShortRatio": 0.2531704638178862,
+      "combinedShortVolume": 487741,
+      "combinedTotalVolume": 1926532,
       "sourcesAgree": false,
-      "maxDivergence": 0.19586600817041933
+      "maxDivergence": 0.39019859046092725
     },
     {
       "ticker": "XLB",
       "sector": "Basic Materials",
-      "date": "2026-12-22",
-      "finraRatio": 0.5655790323665971,
+      "date": "2026-12-23",
+      "finraRatio": 0.6811643265760468,
       "arcaRatio": 0,
-      "nasdaqRatio": 0.2671200750469043,
-      "combinedShortRatio": 0.5647251275527321,
-      "combinedShortVolume": 841646,
-      "combinedTotalVolume": 1490364,
-      "sourcesAgree": false,
-      "maxDivergence": 0.2984589573196928
+      "nasdaqRatio": 0.7066593285635663,
+      "combinedShortRatio": 0.6811864576012964,
+      "combinedShortVolume": 1425852,
+      "combinedTotalVolume": 2093189,
+      "sourcesAgree": true,
+      "maxDivergence": 0.025495001987519528
     },
     {
       "ticker": "XLC",
       "sector": "Communication Services",
-      "date": "2026-12-22",
-      "finraRatio": 0.6587894977293243,
+      "date": "2026-12-23",
+      "finraRatio": 0.6245962551002796,
       "arcaRatio": 0,
-      "nasdaqRatio": 0.7460168697282099,
-      "combinedShortRatio": 0.6588579149250857,
-      "combinedShortVolume": 896280,
-      "combinedTotalVolume": 1360354,
-      "sourcesAgree": true,
-      "maxDivergence": 0.08722737199888564
+      "nasdaqRatio": 0.8168642951251647,
+      "combinedShortRatio": 0.6247052269845561,
+      "combinedShortVolume": 836584,
+      "combinedTotalVolume": 1339166,
+      "sourcesAgree": false,
+      "maxDivergence": 0.19226804002488507
     },
     {
       "ticker": "XLRE",
       "sector": "Real Estate",
-      "date": "2026-12-22",
-      "finraRatio": 0.8004787372456608,
+      "date": "2026-12-23",
+      "finraRatio": 0.7633791030193555,
       "arcaRatio": 0,
-      "nasdaqRatio": 0.6376846117198666,
-      "combinedShortRatio": 0.8001113780289637,
-      "combinedShortVolume": 1488472,
-      "combinedTotalVolume": 1860331,
+      "nasdaqRatio": 0.8969024503005085,
+      "combinedShortRatio": 0.7635002033636772,
+      "combinedShortVolume": 1820864,
+      "combinedTotalVolume": 2384890,
       "sourcesAgree": false,
-      "maxDivergence": 0.1627941255257942
+      "maxDivergence": 0.133523347281153
     },
     {
       "ticker": "XLU",
       "sector": "Utilities",
-      "date": "2026-12-22",
-      "finraRatio": 0.5961351377705244,
+      "date": "2026-12-23",
+      "finraRatio": 0.5458031624873967,
       "arcaRatio": 0,
-      "nasdaqRatio": 0.6953198750998475,
-      "combinedShortRatio": 0.5972441589807099,
-      "combinedShortVolume": 2942269,
-      "combinedTotalVolume": 4926409,
+      "nasdaqRatio": 0.45495100190141874,
+      "combinedShortRatio": 0.5454697457464496,
+      "combinedShortVolume": 2032423,
+      "combinedTotalVolume": 3726005,
       "sourcesAgree": true,
-      "maxDivergence": 0.09918473732932309
+      "maxDivergence": 0.09085216058597795
     }
   ],
   "darkPoolTrends": [
     {
       "ticker": "XLK",
       "sector": "Technology",
-      "shortRatio1d": 0.4019539595077522,
-      "shortRatio5d": 0.4610174661198199,
-      "shortRatio20d": 0.4335493852506154,
-      "trend": "STABLE",
-      "trendStrength": 0.027468080869204492,
+      "shortRatio1d": 0.4279015777972106,
+      "shortRatio5d": 0.4722706220566669,
+      "shortRatio20d": 0.42945500682630017,
+      "trend": "INCREASING",
+      "trendStrength": 0.042815615230366755,
       "daysOfData": 26,
       "sourcesAgree": false,
-      "maxDivergence": 0.19773822039495714
+      "maxDivergence": 0.28110041423603377
     },
     {
       "ticker": "XLF",
       "sector": "Financial",
-      "shortRatio1d": 0.6739088891878914,
-      "shortRatio5d": 0.6573756305521496,
-      "shortRatio20d": 0.6084805454994218,
-      "trend": "INCREASING",
-      "trendStrength": 0.04889508505272788,
+      "shortRatio1d": 0.585887350371182,
+      "shortRatio5d": 0.6261398921262156,
+      "shortRatio20d": 0.6108615143270213,
+      "trend": "STABLE",
+      "trendStrength": 0.015278377799194276,
       "daysOfData": 26,
-      "sourcesAgree": true,
-      "maxDivergence": 0.062324832965609644
+      "sourcesAgree": false,
+      "maxDivergence": 0.20462680036532177
     },
     {
       "ticker": "XLE",
       "sector": "Energy",
-      "shortRatio1d": 0.5862479536415317,
-      "shortRatio5d": 0.5219786033546977,
-      "shortRatio20d": 0.5697982352543166,
+      "shortRatio1d": 0.4453440960237299,
+      "shortRatio5d": 0.5022636735595944,
+      "shortRatio20d": 0.5664804954364807,
       "trend": "DECREASING",
-      "trendStrength": -0.04781963189961891,
+      "trendStrength": -0.06421682187688627,
       "daysOfData": 26,
       "sourcesAgree": false,
-      "maxDivergence": 0.262697869139327
+      "maxDivergence": 0.27736705538307727
     },
     {
       "ticker": "XLV",
       "sector": "Healthcare",
-      "shortRatio1d": 0.5425405231330733,
-      "shortRatio5d": 0.6053910262383347,
-      "shortRatio20d": 0.6311694042344592,
+      "shortRatio1d": 0.7082645794598459,
+      "shortRatio5d": 0.6219954720368142,
+      "shortRatio20d": 0.6392494108314183,
       "trend": "STABLE",
-      "trendStrength": -0.02577837799612448,
+      "trendStrength": -0.01725393879460413,
       "daysOfData": 26,
-      "sourcesAgree": true,
-      "maxDivergence": 0.038986361875112174
+      "sourcesAgree": false,
+      "maxDivergence": 0.20664429396428308
     },
     {
       "ticker": "XLY",
       "sector": "Consumer Cyclical",
-      "shortRatio1d": 0.4468642743289729,
-      "shortRatio5d": 0.6189454944539301,
-      "shortRatio20d": 0.5733982667018163,
+      "shortRatio1d": 0.7386014884570733,
+      "shortRatio5d": 0.6330011820852682,
+      "shortRatio20d": 0.5908291348377823,
       "trend": "INCREASING",
-      "trendStrength": 0.04554722775211384,
+      "trendStrength": 0.04217204724748591,
       "daysOfData": 26,
-      "sourcesAgree": true,
-      "maxDivergence": 0.08985917770342983
+      "sourcesAgree": false,
+      "maxDivergence": 0.285899461548282
     },
     {
       "ticker": "XLP",
       "sector": "Consumer Defensive",
-      "shortRatio1d": 0.5650187297411472,
-      "shortRatio5d": 0.6208226912960872,
-      "shortRatio20d": 0.6312628349969196,
+      "shortRatio1d": 0.5315941216673693,
+      "shortRatio5d": 0.6021284134275902,
+      "shortRatio20d": 0.6269729017382514,
       "trend": "STABLE",
-      "trendStrength": -0.01044014370083235,
+      "trendStrength": -0.024844488310661217,
       "daysOfData": 26,
-      "sourcesAgree": false,
-      "maxDivergence": 0.2361097358044148
+      "sourcesAgree": true,
+      "maxDivergence": 0.07592879547912257
     },
     {
       "ticker": "XLI",
       "sector": "Industrials",
-      "shortRatio1d": 0.5368972330828874,
-      "shortRatio5d": 0.5621653434366769,
-      "shortRatio20d": 0.546007901500105,
-      "trend": "STABLE",
-      "trendStrength": 0.01615744193657187,
+      "shortRatio1d": 0.2531704638178862,
+      "shortRatio5d": 0.49321679174212674,
+      "shortRatio20d": 0.5335697166812057,
+      "trend": "DECREASING",
+      "trendStrength": -0.04035292493907894,
       "daysOfData": 26,
       "sourcesAgree": false,
-      "maxDivergence": 0.19586600817041933
+      "maxDivergence": 0.39019859046092725
     },
     {
       "ticker": "XLB",
       "sector": "Basic Materials",
-      "shortRatio1d": 0.5647251275527321,
-      "shortRatio5d": 0.6538141685827247,
-      "shortRatio20d": 0.5938955181740684,
+      "shortRatio1d": 0.6811864576012964,
+      "shortRatio5d": 0.6866500304041873,
+      "shortRatio20d": 0.6010015765549501,
       "trend": "INCREASING",
-      "trendStrength": 0.05991865040865629,
+      "trendStrength": 0.08564845384923714,
       "daysOfData": 26,
-      "sourcesAgree": false,
-      "maxDivergence": 0.2984589573196928
+      "sourcesAgree": true,
+      "maxDivergence": 0.025495001987519528
     },
     {
       "ticker": "XLC",
       "sector": "Communication Services",
-      "shortRatio1d": 0.6588579149250857,
-      "shortRatio5d": 0.6410958810405412,
-      "shortRatio20d": 0.5876484111167288,
+      "shortRatio1d": 0.6247052269845561,
+      "shortRatio5d": 0.6442808322656426,
+      "shortRatio20d": 0.5951521538034343,
       "trend": "INCREASING",
-      "trendStrength": 0.05344746992381233,
+      "trendStrength": 0.04912867846220825,
       "daysOfData": 26,
-      "sourcesAgree": true,
-      "maxDivergence": 0.08722737199888564
+      "sourcesAgree": false,
+      "maxDivergence": 0.19226804002488507
     },
     {
       "ticker": "XLRE",
       "sector": "Real Estate",
-      "shortRatio1d": 0.8001113780289637,
-      "shortRatio5d": 0.8112369092375034,
-      "shortRatio20d": 0.7296774303951732,
+      "shortRatio1d": 0.7635002033636772,
+      "shortRatio5d": 0.8080325667793744,
+      "shortRatio20d": 0.7424700633451531,
       "trend": "INCREASING",
-      "trendStrength": 0.08155947884233017,
+      "trendStrength": 0.06556250343422132,
       "daysOfData": 26,
       "sourcesAgree": false,
-      "maxDivergence": 0.1627941255257942
+      "maxDivergence": 0.133523347281153
     },
     {
       "ticker": "XLU",
       "sector": "Utilities",
-      "shortRatio1d": 0.5972441589807099,
-      "shortRatio5d": 0.6169670650673797,
-      "shortRatio20d": 0.6049797570410093,
+      "shortRatio1d": 0.5454697457464496,
+      "shortRatio5d": 0.6179108795927012,
+      "shortRatio20d": 0.6172540975266181,
       "trend": "STABLE",
-      "trendStrength": 0.011987308026370491,
+      "trendStrength": 0.0006567820660831059,
       "daysOfData": 26,
       "sourcesAgree": true,
-      "maxDivergence": 0.09918473732932309
+      "maxDivergence": 0.09085216058597795
     }
   ],
   "optionsData": [
     {
       "ticker": "XLK",
       "sector": "Technology",
-      "putVolume": 331,
-      "callVolume": 957,
-      "putCallRatio": 0.3458725182863114,
-      "putOpenInterest": 2094,
-      "callOpenInterest": 1628,
-      "putCallOIRatio": 1.2862407862407863,
-      "impliedVolatility": 0.30239039901733394,
-      "date": "2026-12-23"
+      "putVolume": 265,
+      "callVolume": 628,
+      "putCallRatio": 0.42197452229299365,
+      "putOpenInterest": 2111,
+      "callOpenInterest": 1634,
+      "putCallOIRatio": 1.291921664626683,
+      "impliedVolatility": 0.29865203308105465,
+      "date": "2026-12-24"
     },
     {
       "ticker": "XLF",
       "sector": "Financial",
-      "putVolume": 508,
-      "callVolume": 444,
-      "putCallRatio": 1.1441441441441442,
-      "putOpenInterest": 9099,
-      "callOpenInterest": 4163,
-      "putCallOIRatio": 2.1856834013932263,
-      "impliedVolatility": 0.19621572021484376,
-      "date": "2026-12-23"
+      "putVolume": 1482,
+      "callVolume": 1675,
+      "putCallRatio": 0.8847761194029851,
+      "putOpenInterest": 9098,
+      "callOpenInterest": 4267,
+      "putCallOIRatio": 2.1321771736583077,
+      "impliedVolatility": 0.19115275931222095,
+      "date": "2026-12-24"
     },
     {
       "ticker": "XLE",
       "sector": "Energy",
-      "putVolume": 86,
-      "callVolume": 378,
-      "putCallRatio": 0.2275132275132275,
-      "putOpenInterest": 5159,
-      "callOpenInterest": 2067,
-      "putCallOIRatio": 2.4958877600387033,
-      "impliedVolatility": 0.25398346470424105,
-      "date": "2026-12-23"
+      "putVolume": 117,
+      "callVolume": 941,
+      "putCallRatio": 0.12433581296493093,
+      "putOpenInterest": 5155,
+      "callOpenInterest": 2071,
+      "putCallOIRatio": 2.4891356832448093,
+      "impliedVolatility": 0.29602754760742184,
+      "date": "2026-12-24"
     },
     {
       "ticker": "XLV",
       "sector": "Healthcare",
-      "putVolume": 302,
-      "callVolume": 133,
-      "putCallRatio": 2.2706766917293235,
-      "putOpenInterest": 1079,
-      "callOpenInterest": 645,
-      "putCallOIRatio": 1.6728682170542635,
-      "impliedVolatility": 0.22226729888916016,
-      "date": "2026-12-23"
+      "putVolume": 240,
+      "callVolume": 129,
+      "putCallRatio": 1.8604651162790697,
+      "putOpenInterest": 1081,
+      "callOpenInterest": 675,
+      "putCallOIRatio": 1.6014814814814815,
+      "impliedVolatility": 0.2536324212911855,
+      "date": "2026-12-24"
     },
     {
       "ticker": "XLY",
@@ -2227,180 +2222,180 @@
       "putOpenInterest": 76,
       "callOpenInterest": 31,
       "putCallOIRatio": 2.4516129032258065,
-      "impliedVolatility": 0.31410249241420196,
-      "date": "2026-12-23"
+      "impliedVolatility": 0.26274628165108815,
+      "date": "2026-12-24"
     },
     {
       "ticker": "XLP",
       "sector": "Consumer Defensive",
-      "putVolume": 427,
-      "callVolume": 172,
-      "putCallRatio": 2.4825581395348837,
+      "putVolume": 166,
+      "callVolume": 126,
+      "putCallRatio": 1.3174603174603174,
       "putOpenInterest": 2517,
       "callOpenInterest": 937,
       "putCallOIRatio": 2.686232657417289,
-      "impliedVolatility": 0.17617197534179685,
-      "date": "2026-12-23"
+      "impliedVolatility": 0.17044717428768383,
+      "date": "2026-12-24"
     },
     {
       "ticker": "XLI",
       "sector": "Industrials",
-      "putVolume": 404,
-      "callVolume": 256,
-      "putCallRatio": 1.578125,
-      "putOpenInterest": 457,
-      "callOpenInterest": 1320,
-      "putCallOIRatio": 0.3462121212121212,
-      "impliedVolatility": 0.23394397045135495,
-      "date": "2026-12-23"
+      "putVolume": 322,
+      "callVolume": 266,
+      "putCallRatio": 1.2105263157894737,
+      "putOpenInterest": 463,
+      "callOpenInterest": 1324,
+      "putCallOIRatio": 0.3496978851963746,
+      "impliedVolatility": 0.2773473862950942,
+      "date": "2026-12-24"
     },
     {
       "ticker": "XLB",
       "sector": "Basic Materials",
-      "putVolume": 164,
-      "callVolume": 53,
-      "putCallRatio": 3.0943396226415096,
+      "putVolume": 180,
+      "callVolume": 47,
+      "putCallRatio": 3.8297872340425534,
       "putOpenInterest": 246,
       "callOpenInterest": 242,
       "putCallOIRatio": 1.0165289256198347,
-      "impliedVolatility": 0.5445113908691406,
-      "date": "2026-12-23"
+      "impliedVolatility": 0.5361103247070312,
+      "date": "2026-12-24"
     },
     {
       "ticker": "XLC",
       "sector": "Communication Services",
-      "putVolume": 283,
-      "callVolume": 44,
-      "putCallRatio": 6.431818181818182,
-      "putOpenInterest": 169,
+      "putVolume": 64,
+      "callVolume": 43,
+      "putCallRatio": 1.4883720930232558,
+      "putOpenInterest": 173,
       "callOpenInterest": 164,
-      "putCallOIRatio": 1.0304878048780488,
-      "impliedVolatility": 0.361745107754794,
-      "date": "2026-12-23"
+      "putCallOIRatio": 1.0548780487804879,
+      "impliedVolatility": 0.24326928613281246,
+      "date": "2026-12-24"
     },
     {
       "ticker": "XLRE",
       "sector": "Real Estate",
-      "putVolume": 93,
-      "callVolume": 5453,
-      "putCallRatio": 0.017054832202457362,
+      "putVolume": 112,
+      "callVolume": 3568,
+      "putCallRatio": 0.03139013452914798,
       "putOpenInterest": 13245,
-      "callOpenInterest": 8788,
-      "putCallOIRatio": 1.5071688666363223,
-      "impliedVolatility": 0.44466701171874995,
-      "date": "2026-12-23"
+      "callOpenInterest": 8525,
+      "putCallOIRatio": 1.5536656891495602,
+      "impliedVolatility": 0.25397474548339843,
+      "date": "2026-12-24"
     },
     {
       "ticker": "XLU",
       "sector": "Utilities",
-      "putVolume": 2020,
-      "callVolume": 551,
-      "putCallRatio": 3.6660617059891107,
-      "putOpenInterest": 374,
-      "callOpenInterest": 1158,
-      "putCallOIRatio": 0.3229706390328152,
-      "impliedVolatility": 0.2468337036132812,
-      "date": "2026-12-23"
+      "putVolume": 105,
+      "callVolume": 65,
+      "putCallRatio": 1.6153846153846154,
+      "putOpenInterest": 372,
+      "callOpenInterest": 1213,
+      "putCallOIRatio": 0.30667765869744434,
+      "impliedVolatility": 0.19122445068359376,
+      "date": "2026-12-24"
     }
   ],
   "sectorTrends": [
     {
       "ticker": "XLC",
       "label": "Communication Services",
-      "sma20": 5.64,
-      "sma50": 8.02,
-      "sma200": 4.43,
-      "rsi": 66.6,
+      "sma20": 5.41,
+      "sma50": 8.3,
+      "sma200": 4.79,
+      "rsi": 67.25,
       "trendPhase": "ESTABLISHED_UPTREND"
     },
     {
       "ticker": "XLRE",
       "label": "Real Estate",
-      "sma20": 0.81,
-      "sma50": 1.8,
-      "sma200": 1.47,
-      "rsi": 56.08,
+      "sma20": 1.59,
+      "sma50": 2.59,
+      "sma200": 2.37,
+      "rsi": 60.28,
+      "trendPhase": "ESTABLISHED_UPTREND"
+    },
+    {
+      "ticker": "XLI",
+      "label": "Industrials",
+      "sma20": 1.54,
+      "sma50": 1.35,
+      "sma200": -2.19,
+      "rsi": 55.49,
       "trendPhase": "NEUTRAL"
     },
     {
       "ticker": "XLY",
       "label": "Consumer Cyclical",
-      "sma20": 0.46,
-      "sma50": 0.97,
-      "sma200": 2.27,
-      "rsi": 53.58,
-      "trendPhase": "NEUTRAL"
-    },
-    {
-      "ticker": "XLI",
-      "label": "Industrials",
-      "sma20": 0.46,
-      "sma50": 0.07,
-      "sma200": -3.43,
-      "rsi": 51.83,
+      "sma20": 0.69,
+      "sma50": 1.13,
+      "sma200": 2.52,
+      "rsi": 54.48,
       "trendPhase": "NEUTRAL"
     },
     {
       "ticker": "XLU",
       "label": "Utilities",
-      "sma20": -0.45,
-      "sma50": -0.01,
-      "sma200": -2.14,
-      "rsi": 50.35,
-      "trendPhase": "NEUTRAL"
-    },
-    {
-      "ticker": "XLF",
-      "label": "Financial",
-      "sma20": -0.5,
-      "sma50": -1.67,
-      "sma200": 1.58,
-      "rsi": 48.35,
+      "sma20": 0.16,
+      "sma50": 0.53,
+      "sma200": -1.51,
+      "rsi": 53.11,
       "trendPhase": "NEUTRAL"
     },
     {
       "ticker": "XLV",
       "label": "Healthcare",
-      "sma20": -1.49,
-      "sma50": -1.72,
-      "sma200": 9.25,
-      "rsi": 44.56,
+      "sma20": -0.68,
+      "sma50": -1.16,
+      "sma200": 9.9,
+      "rsi": 48.09,
       "trendPhase": "NEUTRAL"
     },
     {
-      "ticker": "XLP",
-      "label": "Consumer Defensive",
-      "sma20": -2.63,
-      "sma50": -1.98,
-      "sma200": 3.16,
-      "rsi": 42.06,
-      "trendPhase": "PULLBACK_IN_UPTREND"
+      "ticker": "XLF",
+      "label": "Financial",
+      "sma20": 0.04,
+      "sma50": -1.21,
+      "sma200": 2.02,
+      "rsi": 50.29,
+      "trendPhase": "NEUTRAL"
     },
     {
       "ticker": "XLK",
       "label": "Technology",
-      "sma20": 2.67,
-      "sma50": -3.16,
-      "sma200": -5.01,
-      "rsi": 51.15,
-      "trendPhase": "ESTABLISHED_DOWNTREND"
+      "sma20": 3.65,
+      "sma50": -1.6,
+      "sma200": -3.89,
+      "rsi": 53.19,
+      "trendPhase": "COUNTER_TREND_BOUNCE"
+    },
+    {
+      "ticker": "XLP",
+      "label": "Consumer Defensive",
+      "sma20": -1.98,
+      "sma50": -1.61,
+      "sma200": 3.62,
+      "rsi": 44.26,
+      "trendPhase": "NEUTRAL"
     },
     {
       "ticker": "XLE",
       "label": "Energy",
-      "sma20": 0.78,
-      "sma50": -3.44,
-      "sma200": 1.84,
-      "rsi": 50.77,
+      "sma20": 0.84,
+      "sma50": -3.13,
+      "sma200": 1.93,
+      "rsi": 51.17,
       "trendPhase": "EARLY_DOWNTREND"
     },
     {
       "ticker": "XLB",
       "label": "Basic Materials",
-      "sma20": -2.98,
-      "sma50": -4.28,
-      "sma200": -4.17,
-      "rsi": 41.02,
+      "sma20": -2.07,
+      "sma50": -3.44,
+      "sma200": -3.34,
+      "rsi": 44.27,
       "trendPhase": "ESTABLISHED_DOWNTREND"
     }
   ],
@@ -2408,8 +2403,8 @@
     {
       "ticker": "BIL",
       "label": "短債／現金",
-      "sma20": -0.25,
-      "sma50": -0.28,
+      "sma20": -0.23,
+      "sma50": -0.27,
       "sma200": -0.27,
       "rsi": 29.25,
       "trendPhase": "NEUTRAL"
@@ -2417,108 +2412,108 @@
     {
       "ticker": "IEF",
       "label": "7-10年期美債",
-      "sma20": -0.54,
-      "sma50": -0.3,
-      "sma200": -2.31,
-      "rsi": 44.33,
+      "sma20": -0.51,
+      "sma50": -0.34,
+      "sma200": -2.29,
+      "rsi": 44.21,
       "trendPhase": "NEUTRAL"
     },
     {
       "ticker": "SHY",
       "label": "1-3年期美債",
-      "sma20": -0.31,
-      "sma50": -0.37,
-      "sma200": -0.94,
-      "rsi": 37.73,
-      "trendPhase": "NEUTRAL"
-    },
-    {
-      "ticker": "TLT",
-      "label": "20年期以上美債",
-      "sma20": -1.33,
-      "sma50": -1.16,
-      "sma200": -4.06,
-      "rsi": 41.61,
+      "sma20": -0.27,
+      "sma50": -0.36,
+      "sma200": -0.91,
+      "rsi": 38.34,
       "trendPhase": "NEUTRAL"
     },
     {
       "ticker": "SPY",
       "label": "標普500",
-      "sma20": 1.14,
-      "sma50": -1.54,
-      "sma200": -1.05,
-      "rsi": 51.84,
+      "sma20": 1.83,
+      "sma50": -0.64,
+      "sma200": -0.31,
+      "rsi": 54.34,
+      "trendPhase": "NEUTRAL"
+    },
+    {
+      "ticker": "TLT",
+      "label": "20年期以上美債",
+      "sma20": -1.22,
+      "sma50": -1.18,
+      "sma200": -4,
+      "rsi": 41.71,
       "trendPhase": "NEUTRAL"
     },
     {
       "ticker": "EFA",
       "label": "已發展市場",
-      "sma20": -0.35,
-      "sma50": -2.34,
-      "sma200": -3.78,
-      "rsi": 47.21,
-      "trendPhase": "ESTABLISHED_DOWNTREND"
+      "sma20": 0.26,
+      "sma50": -1.63,
+      "sma200": -3.16,
+      "rsi": 50.1,
+      "trendPhase": "NEUTRAL"
     },
     {
-      "ticker": "USO",
-      "label": "石油",
-      "sma20": 4.24,
-      "sma50": -2.47,
-      "sma200": 5.84,
-      "rsi": 55.27,
-      "trendPhase": "EARLY_DOWNTREND"
-    },
-    {
-      "ticker": "DBC",
-      "label": "商品指數",
-      "sma20": 0.68,
-      "sma50": -4.68,
-      "sma200": -2.23,
-      "rsi": 47.32,
+      "ticker": "GDX",
+      "label": "金礦股",
+      "sma20": -1.69,
+      "sma50": -3.89,
+      "sma200": -10.28,
+      "rsi": 46.72,
       "trendPhase": "ESTABLISHED_DOWNTREND"
     },
     {
       "ticker": "EEM",
       "label": "新興市場",
-      "sma20": -1.98,
-      "sma50": -5.19,
-      "sma200": -10.88,
-      "rsi": 44.34,
+      "sma20": -1.57,
+      "sma50": -4.49,
+      "sma200": -10.48,
+      "rsi": 45.36,
       "trendPhase": "ESTABLISHED_DOWNTREND"
     },
     {
-      "ticker": "GDX",
-      "label": "金礦股",
-      "sma20": -2.77,
-      "sma50": -5.54,
-      "sma200": -11.73,
-      "rsi": 44,
+      "ticker": "DBC",
+      "label": "商品指數",
+      "sma20": -0.11,
+      "sma50": -5.13,
+      "sma200": -2.97,
+      "rsi": 44.47,
       "trendPhase": "ESTABLISHED_DOWNTREND"
+    },
+    {
+      "ticker": "USO",
+      "label": "石油",
+      "sma20": 0.42,
+      "sma50": -5.77,
+      "sma200": 1.92,
+      "rsi": 48.57,
+      "trendPhase": "EARLY_DOWNTREND"
     },
     {
       "ticker": "GLD",
       "label": "黃金",
-      "sma20": -2.19,
-      "sma50": -6.75,
-      "sma200": -15.9,
-      "rsi": 39.9,
+      "sma20": -1.8,
+      "sma50": -6.02,
+      "sma200": -15.33,
+      "rsi": 41.44,
       "trendPhase": "ESTABLISHED_DOWNTREND"
     },
     {
       "ticker": "IBIT",
       "label": "比特幣ETF",
-      "sma20": -7.58,
-      "sma50": -28.36,
-      "sma200": -33.31,
-      "rsi": 33.86,
+      "sma20": -6.15,
+      "sma50": -27.34,
+      "sma200": -33,
+      "rsi": 34.28,
       "trendPhase": "ESTABLISHED_DOWNTREND"
     },
     {
       "ticker": "BITO",
       "label": "比特幣期貨",
-      "sma20": -7.66,
-      "sma50": -28.65,
-      "sma200": -34.58,
+      "sma20": -6.48,
+      "sma50": -27.84,
+      "sma200": -34.47,
       "rsi": 33.61,
       "trendPhase": "ESTABLISHED_DOWNTREND"
     }
@@ -2527,27 +2522,15 @@
     "deploy_momentum": {
       "sector": [
         {
-          "ticker": "XLP",
-          "label": "Consumer Defensive",
-          "action": "BUY",
-          "confidence": 70,
-          "rationale": "升勢回調兼 RSI 偏弱 — 均值回歸入場",
-          "factors": [
-            "趨勢：升勢回調",
-            "RSI 42（中性）",
-            "輪動：OUTFLOW（排名變動：-10）"
-          ]
-        },
-        {
           "ticker": "XLC",
           "label": "Communication Services",
           "action": "HOLD",
           "confidence": 60,
-          "rationale": "升勢確立兼有資金流入，但暫未見回調（高於 SMA20 5.6%）— 等回調再加倉",
+          "rationale": "升勢確立兼有資金流入，但暫未見回調（高於 SMA20 5.4%）— 等回調再加倉",
           "factors": [
             "趨勢：升勢確立",
             "RSI 67（偏高）",
-            "輪動：INFLOW（排名變動：+9）",
+            "輪動：INFLOW（排名變動：+10）",
             "均線多頭排列（20>50>200）",
             "未見回調：價格仍高於 20 天線"
           ]
@@ -2556,13 +2539,37 @@
           "ticker": "XLRE",
           "label": "Real Estate",
           "action": "HOLD",
+          "confidence": 60,
+          "rationale": "升勢確立 — 維持倉位，無需急於加倉",
+          "factors": [
+            "趨勢：升勢確立",
+            "RSI 60（偏高）",
+            "輪動：NEUTRAL（排名變動：-5）",
+            "均線多頭排列（20>50>200）"
+          ]
+        },
+        {
+          "ticker": "XLK",
+          "label": "Technology",
+          "action": "HOLD",
+          "confidence": 40,
+          "rationale": "反彈緊但大趨勢向下 — 唔好追，等確認",
+          "factors": [
+            "趨勢：逆勢反彈",
+            "RSI 53（中性）",
+            "輪動：INFLOW（排名變動：+7）"
+          ]
+        },
+        {
+          "ticker": "XLI",
+          "label": "Industrials",
+          "action": "HOLD",
           "confidence": 35,
           "rationale": "訊號未明 — 等趨勢形成",
           "factors": [
             "趨勢：中性",
-            "RSI 56（中性）",
-            "輪動：NEUTRAL（排名變動：-4）",
-            "均線多頭排列（20>50>200）"
+            "RSI 55（中性）",
+            "輪動：INFLOW（排名變動：+2）"
           ]
         },
         {
@@ -2579,18 +2586,6 @@
           ]
         },
         {
-          "ticker": "XLI",
-          "label": "Industrials",
-          "action": "HOLD",
-          "confidence": 35,
-          "rationale": "訊號未明 — 等趨勢形成",
-          "factors": [
-            "趨勢：中性",
-            "RSI 52（中性）",
-            "輪動：INFLOW（排名變動：+2）"
-          ]
-        },
-        {
           "ticker": "XLU",
           "label": "Utilities",
           "action": "HOLD",
@@ -2598,21 +2593,8 @@
           "rationale": "訊號未明 — 等趨勢形成",
           "factors": [
             "趨勢：中性",
-            "RSI 50（中性）",
-            "輪動：NEUTRAL（排名變動：-5）",
-            "均線空頭排列（價格低於所有均線）"
-          ]
-        },
-        {
-          "ticker": "XLF",
-          "label": "Financial",
-          "action": "HOLD",
-          "confidence": 35,
-          "rationale": "訊號未明 — 等趨勢形成",
-          "factors": [
-            "趨勢：中性",
-            "RSI 48（中性）",
-            "輪動：INFLOW（排名變動：+1）"
+            "RSI 53（中性）",
+            "輪動：NEUTRAL（排名變動：-5）"
           ]
         },
         {
@@ -2623,20 +2605,32 @@
           "rationale": "訊號未明 — 等趨勢形成",
           "factors": [
             "趨勢：中性",
-            "RSI 45（中性）",
-            "輪動：OUTFLOW（排名變動：-6）"
+            "RSI 48（中性）",
+            "輪動：OUTFLOW（排名變動：-5）"
           ]
         },
         {
-          "ticker": "XLK",
-          "label": "Technology",
-          "action": "SELL",
-          "confidence": 80,
-          "rationale": "低於 SMA50 及 SMA200 — 跌勢確立，避開",
+          "ticker": "XLF",
+          "label": "Financial",
+          "action": "HOLD",
+          "confidence": 35,
+          "rationale": "訊號未明 — 等趨勢形成",
           "factors": [
-            "趨勢：跌勢確立",
-            "RSI 51（中性）",
-            "輪動：INFLOW（排名變動：+9）"
+            "趨勢：中性",
+            "RSI 50（中性）",
+            "輪動：INFLOW（排名變動：0）"
+          ]
+        },
+        {
+          "ticker": "XLP",
+          "label": "Consumer Defensive",
+          "action": "HOLD",
+          "confidence": 35,
+          "rationale": "訊號未明 — 等趨勢形成",
+          "factors": [
+            "趨勢：中性",
+            "RSI 44（中性）",
+            "輪動：OUTFLOW（排名變動：-10）"
           ]
         },
         {
@@ -2647,8 +2641,8 @@
           "rationale": "低於 SMA50 及 SMA200 — 跌勢確立，避開",
           "factors": [
             "趨勢：跌勢確立",
-            "RSI 41（中性）",
-            "輪動：INFLOW（排名變動：-1）",
+            "RSI 44（中性）",
+            "輪動：INFLOW（排名變動：0）",
             "均線空頭排列（價格低於所有均線）"
           ]
         },
@@ -2661,7 +2655,7 @@
           "factors": [
             "趨勢：早期跌勢",
             "RSI 51（中性）",
-            "輪動：INFLOW（排名變動：+6）"
+            "輪動：INFLOW（排名變動：+7）"
           ]
         }
       ],
@@ -2674,47 +2668,8 @@
           "rationale": "趨勢未明但有資金流入 — 可建小倉",
           "factors": [
             "趨勢：中性",
-            "RSI 52（中性）",
-            "資金流：INFLOW（評分 8.0）"
-          ]
-        },
-        {
-          "ticker": "IEF",
-          "label": "7-10年期美債",
-          "action": "HOLD",
-          "confidence": 40,
-          "rationale": "方向未明兼資金流出 — 保持觀望，等訊號",
-          "factors": [
-            "趨勢：中性",
-            "RSI 44（中性）",
-            "資金流：OUTFLOW（評分 -3.1）",
-            "均線空頭排列（價格低於所有均線）"
-          ]
-        },
-        {
-          "ticker": "SHY",
-          "label": "1-3年期美債",
-          "action": "HOLD",
-          "confidence": 40,
-          "rationale": "方向未明兼資金流出 — 保持觀望，等訊號",
-          "factors": [
-            "趨勢：中性",
-            "RSI 38（偏弱）",
-            "資金流：OUTFLOW（評分 -3.1）",
-            "均線空頭排列（價格低於所有均線）"
-          ]
-        },
-        {
-          "ticker": "TLT",
-          "label": "20年期以上美債",
-          "action": "HOLD",
-          "confidence": 40,
-          "rationale": "方向未明兼資金流出 — 保持觀望，等訊號",
-          "factors": [
-            "趨勢：中性",
-            "RSI 42（中性）",
-            "資金流：OUTFLOW（評分 -3.1）",
-            "均線空頭排列（價格低於所有均線）"
+            "RSI 54（中性）",
+            "資金流：INFLOW（評分 3.3）"
           ]
         },
         {
@@ -2726,20 +2681,84 @@
           "factors": [
             "趨勢：中性",
             "RSI 29（超賣）",
-            "資金流：NEUTRAL（評分 -1.4）",
+            "資金流：NEUTRAL（評分 -1.0）",
+            "均線空頭排列（價格低於所有均線）"
+          ]
+        },
+        {
+          "ticker": "IEF",
+          "label": "7-10年期美債",
+          "action": "HOLD",
+          "confidence": 35,
+          "rationale": "訊號未明 — 等趨勢形成",
+          "factors": [
+            "趨勢：中性",
+            "RSI 44（中性）",
+            "資金流：NEUTRAL（評分 -2.2）",
+            "均線空頭排列（價格低於所有均線）"
+          ]
+        },
+        {
+          "ticker": "SHY",
+          "label": "1-3年期美債",
+          "action": "HOLD",
+          "confidence": 35,
+          "rationale": "訊號未明 — 等趨勢形成",
+          "factors": [
+            "趨勢：中性",
+            "RSI 38（偏弱）",
+            "資金流：NEUTRAL（評分 -2.2）",
+            "均線空頭排列（價格低於所有均線）"
+          ]
+        },
+        {
+          "ticker": "TLT",
+          "label": "20年期以上美債",
+          "action": "HOLD",
+          "confidence": 35,
+          "rationale": "訊號未明 — 等趨勢形成",
+          "factors": [
+            "趨勢：中性",
+            "RSI 42（中性）",
+            "資金流：NEUTRAL（評分 -2.2）",
             "均線空頭排列（價格低於所有均線）"
           ]
         },
         {
           "ticker": "EFA",
           "label": "已發展市場",
+          "action": "HOLD",
+          "confidence": 35,
+          "rationale": "訊號未明 — 等趨勢形成",
+          "factors": [
+            "趨勢：中性",
+            "RSI 50（中性）",
+            "資金流：NEUTRAL（評分 -3.0）"
+          ]
+        },
+        {
+          "ticker": "GDX",
+          "label": "金礦股",
           "action": "SELL",
           "confidence": 80,
           "rationale": "低於 SMA50 及 SMA200 — 跌勢確立，避開",
           "factors": [
             "趨勢：跌勢確立",
             "RSI 47（中性）",
-            "資金流：NEUTRAL（評分 0.6）",
+            "資金流：OUTFLOW（評分 -5.7）",
+            "均線空頭排列（價格低於所有均線）"
+          ]
+        },
+        {
+          "ticker": "EEM",
+          "label": "新興市場",
+          "action": "SELL",
+          "confidence": 80,
+          "rationale": "低於 SMA50 及 SMA200 — 跌勢確立，避開",
+          "factors": [
+            "趨勢：跌勢確立",
+            "RSI 45（中性）",
+            "資金流：NEUTRAL（評分 -3.0）",
             "均線空頭排列（價格低於所有均線）"
           ]
         },
@@ -2751,33 +2770,8 @@
           "rationale": "低於 SMA50 及 SMA200 — 跌勢確立，避開",
           "factors": [
             "趨勢：跌勢確立",
-            "RSI 47（中性）",
-            "資金流：NEUTRAL（評分 2.4）"
-          ]
-        },
-        {
-          "ticker": "EEM",
-          "label": "新興市場",
-          "action": "SELL",
-          "confidence": 80,
-          "rationale": "低於 SMA50 及 SMA200 — 跌勢確立，避開",
-          "factors": [
-            "趨勢：跌勢確立",
             "RSI 44（中性）",
-            "資金流：NEUTRAL（評分 0.6）",
-            "均線空頭排列（價格低於所有均線）"
-          ]
-        },
-        {
-          "ticker": "GDX",
-          "label": "金礦股",
-          "action": "SELL",
-          "confidence": 80,
-          "rationale": "低於 SMA50 及 SMA200 — 跌勢確立，避開",
-          "factors": [
-            "趨勢：跌勢確立",
-            "RSI 44（中性）",
-            "資金流：OUTFLOW（評分 -5.9）",
+            "資金流：NEUTRAL（評分 -1.9）",
             "均線空頭排列（價格低於所有均線）"
           ]
         },
@@ -2789,8 +2783,8 @@
           "rationale": "低於 SMA50 及 SMA200 — 跌勢確立，避開",
           "factors": [
             "趨勢：跌勢確立",
-            "RSI 40（偏弱）",
-            "資金流：OUTFLOW（評分 -5.9）",
+            "RSI 41（中性）",
+            "資金流：OUTFLOW（評分 -5.7）",
             "均線空頭排列（價格低於所有均線）"
           ]
         },
@@ -2803,7 +2797,7 @@
           "factors": [
             "趨勢：跌勢確立",
             "RSI 34（偏弱）",
-            "資金流：OUTFLOW（評分 -72.3）",
+            "資金流：OUTFLOW（評分 -54.7）",
             "均線空頭排列（價格低於所有均線）"
           ]
         },
@@ -2816,7 +2810,7 @@
           "factors": [
             "趨勢：跌勢確立",
             "RSI 34（偏弱）",
-            "資金流：OUTFLOW（評分 -72.3）",
+            "資金流：OUTFLOW（評分 -54.7）",
             "均線空頭排列（價格低於所有均線）"
           ]
         },
@@ -2828,26 +2822,14 @@
           "rationale": "跌穿 SMA50 — 趨勢轉壞，趁早離場",
           "factors": [
             "趨勢：早期跌勢",
-            "RSI 55（中性）",
-            "資金流：NEUTRAL（評分 2.4）"
+            "RSI 49（中性）",
+            "資金流：NEUTRAL（評分 -1.9）"
           ]
         }
       ]
     },
     "deploy_contrarian": {
       "sector": [
-        {
-          "ticker": "XLP",
-          "label": "Consumer Defensive",
-          "action": "BUY",
-          "confidence": 55,
-          "rationale": "回調但 RSI 未洗夠 — 可作部分逆勢入場",
-          "factors": [
-            "趨勢：升勢回調",
-            "RSI 42（中性）",
-            "輪動：OUTFLOW（排名變動：-10）"
-          ]
-        },
         {
           "ticker": "XLC",
           "label": "Communication Services",
@@ -2857,20 +2839,21 @@
           "factors": [
             "趨勢：升勢確立",
             "RSI 67（偏高）",
-            "輪動：INFLOW（排名變動：+9）",
+            "輪動：INFLOW（排名變動：+10）",
             "均線多頭排列（20>50>200）"
           ]
         },
         {
-          "ticker": "XLK",
-          "label": "Technology",
+          "ticker": "XLRE",
+          "label": "Real Estate",
           "action": "HOLD",
-          "confidence": 45,
-          "rationale": "跌勢未夠超賣 — 等投降式拋售",
+          "confidence": 50,
+          "rationale": "升勢未破 — 無逆勢優勢，等極端情況",
           "factors": [
-            "趨勢：跌勢確立",
-            "RSI 51（中性）",
-            "輪動：INFLOW（排名變動：+9）"
+            "趨勢：升勢確立",
+            "RSI 60（偏高）",
+            "輪動：NEUTRAL（排名變動：-5）",
+            "均線多頭排列（20>50>200）"
           ]
         },
         {
@@ -2881,9 +2864,21 @@
           "rationale": "跌勢未夠超賣 — 等投降式拋售",
           "factors": [
             "趨勢：跌勢確立",
-            "RSI 41（中性）",
-            "輪動：INFLOW（排名變動：-1）",
+            "RSI 44（中性）",
+            "輪動：INFLOW（排名變動：0）",
             "均線空頭排列（價格低於所有均線）"
+          ]
+        },
+        {
+          "ticker": "XLK",
+          "label": "Technology",
+          "action": "HOLD",
+          "confidence": 40,
+          "rationale": "反彈緊但未夠平 — 逆勢信心不足",
+          "factors": [
+            "趨勢：逆勢反彈",
+            "RSI 53（中性）",
+            "輪動：INFLOW（排名變動：+7）"
           ]
         },
         {
@@ -2895,20 +2890,19 @@
           "factors": [
             "趨勢：早期跌勢",
             "RSI 51（中性）",
-            "輪動：INFLOW（排名變動：+6）"
+            "輪動：INFLOW（排名變動：+7）"
           ]
         },
         {
-          "ticker": "XLRE",
-          "label": "Real Estate",
+          "ticker": "XLI",
+          "label": "Industrials",
           "action": "HOLD",
           "confidence": 35,
           "rationale": "無極端情況 — 逆勢操作無優勢",
           "factors": [
             "趨勢：中性",
-            "RSI 56（中性）",
-            "輪動：NEUTRAL（排名變動：-4）",
-            "均線多頭排列（20>50>200）"
+            "RSI 55（中性）",
+            "輪動：INFLOW（排名變動：+2）"
           ]
         },
         {
@@ -2925,18 +2919,6 @@
           ]
         },
         {
-          "ticker": "XLI",
-          "label": "Industrials",
-          "action": "HOLD",
-          "confidence": 35,
-          "rationale": "無極端情況 — 逆勢操作無優勢",
-          "factors": [
-            "趨勢：中性",
-            "RSI 52（中性）",
-            "輪動：INFLOW（排名變動：+2）"
-          ]
-        },
-        {
           "ticker": "XLU",
           "label": "Utilities",
           "action": "HOLD",
@@ -2944,21 +2926,8 @@
           "rationale": "無極端情況 — 逆勢操作無優勢",
           "factors": [
             "趨勢：中性",
-            "RSI 50（中性）",
-            "輪動：NEUTRAL（排名變動：-5）",
-            "均線空頭排列（價格低於所有均線）"
-          ]
-        },
-        {
-          "ticker": "XLF",
-          "label": "Financial",
-          "action": "HOLD",
-          "confidence": 35,
-          "rationale": "無極端情況 — 逆勢操作無優勢",
-          "factors": [
-            "趨勢：中性",
-            "RSI 48（中性）",
-            "輪動：INFLOW（排名變動：+1）"
+            "RSI 53（中性）",
+            "輪動：NEUTRAL（排名變動：-5）"
           ]
         },
         {
@@ -2969,26 +2938,36 @@
           "rationale": "無極端情況 — 逆勢操作無優勢",
           "factors": [
             "趨勢：中性",
-            "RSI 45（中性）",
-            "輪動：OUTFLOW（排名變動：-6）"
+            "RSI 48（中性）",
+            "輪動：OUTFLOW（排名變動：-5）"
+          ]
+        },
+        {
+          "ticker": "XLF",
+          "label": "Financial",
+          "action": "HOLD",
+          "confidence": 35,
+          "rationale": "無極端情況 — 逆勢操作無優勢",
+          "factors": [
+            "趨勢：中性",
+            "RSI 50（中性）",
+            "輪動：INFLOW（排名變動：0）"
+          ]
+        },
+        {
+          "ticker": "XLP",
+          "label": "Consumer Defensive",
+          "action": "HOLD",
+          "confidence": 35,
+          "rationale": "無極端情況 — 逆勢操作無優勢",
+          "factors": [
+            "趨勢：中性",
+            "RSI 44（中性）",
+            "輪動：OUTFLOW（排名變動：-10）"
           ]
         }
       ],
       "assetClass": [
-        {
-          "ticker": "GLD",
-          "label": "黃金",
-          "action": "BUY",
-          "confidence": 65,
-          "rationale": "低於所有均線兼 RSI 偏弱 — 吸納區",
-          "factors": [
-            "趨勢：跌勢確立",
-            "RSI 40（偏弱）",
-            "資金流：OUTFLOW（評分 -5.9）",
-            "均線空頭排列（價格低於所有均線）",
-            "價格已洗倉 — 精明資金常喺呢度吸納"
-          ]
-        },
         {
           "ticker": "IBIT",
           "label": "比特幣ETF",
@@ -2998,7 +2977,7 @@
           "factors": [
             "趨勢：跌勢確立",
             "RSI 34（偏弱）",
-            "資金流：OUTFLOW（評分 -72.3）",
+            "資金流：OUTFLOW（評分 -54.7）",
             "均線空頭排列（價格低於所有均線）",
             "價格已洗倉 — 精明資金常喺呢度吸納"
           ]
@@ -3012,7 +2991,7 @@
           "factors": [
             "趨勢：跌勢確立",
             "RSI 34（偏弱）",
-            "資金流：OUTFLOW（評分 -72.3）",
+            "資金流：OUTFLOW（評分 -54.7）",
             "均線空頭排列（價格低於所有均線）",
             "價格已洗倉 — 精明資金常喺呢度吸納"
           ]
@@ -3026,45 +3005,7 @@
           "factors": [
             "趨勢：中性",
             "RSI 29（超賣）",
-            "資金流：NEUTRAL（評分 -1.4）",
-            "均線空頭排列（價格低於所有均線）"
-          ]
-        },
-        {
-          "ticker": "EFA",
-          "label": "已發展市場",
-          "action": "HOLD",
-          "confidence": 45,
-          "rationale": "跌勢未夠超賣 — 等投降式拋售",
-          "factors": [
-            "趨勢：跌勢確立",
-            "RSI 47（中性）",
-            "資金流：NEUTRAL（評分 0.6）",
-            "均線空頭排列（價格低於所有均線）"
-          ]
-        },
-        {
-          "ticker": "DBC",
-          "label": "商品指數",
-          "action": "HOLD",
-          "confidence": 45,
-          "rationale": "跌勢未夠超賣 — 等投降式拋售",
-          "factors": [
-            "趨勢：跌勢確立",
-            "RSI 47（中性）",
-            "資金流：NEUTRAL（評分 2.4）"
-          ]
-        },
-        {
-          "ticker": "EEM",
-          "label": "新興市場",
-          "action": "HOLD",
-          "confidence": 45,
-          "rationale": "跌勢未夠超賣 — 等投降式拋售",
-          "factors": [
-            "趨勢：跌勢確立",
-            "RSI 44（中性）",
-            "資金流：NEUTRAL（評分 0.6）",
+            "資金流：NEUTRAL（評分 -1.0）",
             "均線空頭排列（價格低於所有均線）"
           ]
         },
@@ -3076,8 +3017,47 @@
           "rationale": "跌勢未夠超賣 — 等投降式拋售",
           "factors": [
             "趨勢：跌勢確立",
+            "RSI 47（中性）",
+            "資金流：OUTFLOW（評分 -5.7）",
+            "均線空頭排列（價格低於所有均線）"
+          ]
+        },
+        {
+          "ticker": "EEM",
+          "label": "新興市場",
+          "action": "HOLD",
+          "confidence": 45,
+          "rationale": "跌勢未夠超賣 — 等投降式拋售",
+          "factors": [
+            "趨勢：跌勢確立",
+            "RSI 45（中性）",
+            "資金流：NEUTRAL（評分 -3.0）",
+            "均線空頭排列（價格低於所有均線）"
+          ]
+        },
+        {
+          "ticker": "DBC",
+          "label": "商品指數",
+          "action": "HOLD",
+          "confidence": 45,
+          "rationale": "跌勢未夠超賣 — 等投降式拋售",
+          "factors": [
+            "趨勢：跌勢確立",
             "RSI 44（中性）",
-            "資金流：OUTFLOW（評分 -5.9）",
+            "資金流：NEUTRAL（評分 -1.9）",
+            "均線空頭排列（價格低於所有均線）"
+          ]
+        },
+        {
+          "ticker": "GLD",
+          "label": "黃金",
+          "action": "HOLD",
+          "confidence": 45,
+          "rationale": "跌勢未夠超賣 — 等投降式拋售",
+          "factors": [
+            "趨勢：跌勢確立",
+            "RSI 41（中性）",
+            "資金流：OUTFLOW（評分 -5.7）",
             "均線空頭排列（價格低於所有均線）"
           ]
         },
@@ -3089,8 +3069,8 @@
           "rationale": "破位向下但未超賣 — 逆勢入場言之尚早",
           "factors": [
             "趨勢：早期跌勢",
-            "RSI 55（中性）",
-            "資金流：NEUTRAL（評分 2.4）"
+            "RSI 49（中性）",
+            "資金流：NEUTRAL（評分 -1.9）"
           ]
         },
         {
@@ -3102,7 +3082,7 @@
           "factors": [
             "趨勢：中性",
             "RSI 44（中性）",
-            "資金流：OUTFLOW（評分 -3.1）",
+            "資金流：NEUTRAL（評分 -2.2）",
             "均線空頭排列（價格低於所有均線）"
           ]
         },
@@ -3115,20 +3095,7 @@
           "factors": [
             "趨勢：中性",
             "RSI 38（偏弱）",
-            "資金流：OUTFLOW（評分 -3.1）",
-            "均線空頭排列（價格低於所有均線）"
-          ]
-        },
-        {
-          "ticker": "TLT",
-          "label": "20年期以上美債",
-          "action": "HOLD",
-          "confidence": 35,
-          "rationale": "無極端情況 — 逆勢操作無優勢",
-          "factors": [
-            "趨勢：中性",
-            "RSI 42（中性）",
-            "資金流：OUTFLOW（評分 -3.1）",
+            "資金流：NEUTRAL（評分 -2.2）",
             "均線空頭排列（價格低於所有均線）"
           ]
         },
@@ -3140,8 +3107,33 @@
           "rationale": "無極端情況 — 逆勢操作無優勢",
           "factors": [
             "趨勢：中性",
-            "RSI 52（中性）",
-            "資金流：INFLOW（評分 8.0）"
+            "RSI 54（中性）",
+            "資金流：INFLOW（評分 3.3）"
+          ]
+        },
+        {
+          "ticker": "TLT",
+          "label": "20年期以上美債",
+          "action": "HOLD",
+          "confidence": 35,
+          "rationale": "無極端情況 — 逆勢操作無優勢",
+          "factors": [
+            "趨勢：中性",
+            "RSI 42（中性）",
+            "資金流：NEUTRAL（評分 -2.2）",
+            "均線空頭排列（價格低於所有均線）"
+          ]
+        },
+        {
+          "ticker": "EFA",
+          "label": "已發展市場",
+          "action": "HOLD",
+          "confidence": 35,
+          "rationale": "無極端情況 — 逆勢操作無優勢",
+          "factors": [
+            "趨勢：中性",
+            "RSI 50（中性）",
+            "資金流：NEUTRAL（評分 -3.0）"
           ]
         }
       ]
@@ -3153,12 +3145,12 @@
           "label": "Technology",
           "action": "BUY",
           "confidence": 70,
-          "rationale": "相對排名快速改善（+9）— 正輪動成領頭板塊",
+          "rationale": "相對排名快速改善（+7）— 正輪動成領頭板塊",
           "factors": [
-            "趨勢：跌勢確立",
-            "RSI 51（中性）",
-            "輪動：INFLOW（排名變動：+9）",
-            "排名變動：+9（向榜首進發）"
+            "趨勢：逆勢反彈",
+            "RSI 53（中性）",
+            "輪動：INFLOW（排名變動：+7）",
+            "排名變動：+7（向榜首進發）"
           ]
         },
         {
@@ -3166,12 +3158,12 @@
           "label": "Energy",
           "action": "BUY",
           "confidence": 70,
-          "rationale": "相對排名快速改善（+6）— 正輪動成領頭板塊",
+          "rationale": "相對排名快速改善（+7）— 正輪動成領頭板塊",
           "factors": [
             "趨勢：早期跌勢",
             "RSI 51（中性）",
-            "輪動：INFLOW（排名變動：+6）",
-            "排名變動：+6（向榜首進發）"
+            "輪動：INFLOW（排名變動：+7）",
+            "排名變動：+7（向榜首進發）"
           ]
         },
         {
@@ -3179,26 +3171,25 @@
           "label": "Communication Services",
           "action": "BUY",
           "confidence": 55,
-          "rationale": "排名改善（+9）但 RSI 偏高 — 有回調先入場",
+          "rationale": "排名改善（+10）但 RSI 偏高 — 有回調先入場",
           "factors": [
             "趨勢：升勢確立",
             "RSI 67（偏高）",
-            "輪動：INFLOW（排名變動：+9）",
+            "輪動：INFLOW（排名變動：+10）",
             "均線多頭排列（20>50>200）",
-            "排名變動：+9（向榜首進發）"
+            "排名變動：+10（向榜首進發）"
           ]
         },
         {
-          "ticker": "XLRE",
-          "label": "Real Estate",
+          "ticker": "XLI",
+          "label": "Industrials",
           "action": "HOLD",
-          "confidence": 45,
-          "rationale": "排名輕微轉差（變動：-4）— 留意會否加速",
+          "confidence": 40,
+          "rationale": "排名無明顯變化 — 無輪動訊號",
           "factors": [
             "趨勢：中性",
-            "RSI 56（中性）",
-            "輪動：NEUTRAL（排名變動：-4）",
-            "均線多頭排列（20>50>200）"
+            "RSI 55（中性）",
+            "輪動：INFLOW（排名變動：+2）"
           ]
         },
         {
@@ -3215,18 +3206,6 @@
           ]
         },
         {
-          "ticker": "XLI",
-          "label": "Industrials",
-          "action": "HOLD",
-          "confidence": 40,
-          "rationale": "排名無明顯變化 — 無輪動訊號",
-          "factors": [
-            "趨勢：中性",
-            "RSI 52（中性）",
-            "輪動：INFLOW（排名變動：+2）"
-          ]
-        },
-        {
           "ticker": "XLF",
           "label": "Financial",
           "action": "HOLD",
@@ -3234,8 +3213,22 @@
           "rationale": "排名無明顯變化 — 無輪動訊號",
           "factors": [
             "趨勢：中性",
-            "RSI 48（中性）",
-            "輪動：INFLOW（排名變動：+1）"
+            "RSI 50（中性）",
+            "輪動：INFLOW（排名變動：0）"
+          ]
+        },
+        {
+          "ticker": "XLRE",
+          "label": "Real Estate",
+          "action": "SELL",
+          "confidence": 65,
+          "rationale": "由領頭位置跌落（排名變動：-5）— 資金輪動去其他板塊",
+          "factors": [
+            "趨勢：升勢確立",
+            "RSI 60（偏高）",
+            "輪動：NEUTRAL（排名變動：-5）",
+            "均線多頭排列（20>50>200）",
+            "排名變動：-5（由領頭位置跌落）"
           ]
         },
         {
@@ -3246,9 +3239,8 @@
           "rationale": "由領頭位置跌落（排名變動：-5）— 資金輪動去其他板塊",
           "factors": [
             "趨勢：中性",
-            "RSI 50（中性）",
+            "RSI 53（中性）",
             "輪動：NEUTRAL（排名變動：-5）",
-            "均線空頭排列（價格低於所有均線）",
             "排名變動：-5（由領頭位置跌落）"
           ]
         },
@@ -3257,12 +3249,12 @@
           "label": "Healthcare",
           "action": "SELL",
           "confidence": 65,
-          "rationale": "由領頭位置跌落（排名變動：-6）— 資金輪動去其他板塊",
+          "rationale": "由領頭位置跌落（排名變動：-5）— 資金輪動去其他板塊",
           "factors": [
             "趨勢：中性",
-            "RSI 45（中性）",
-            "輪動：OUTFLOW（排名變動：-6）",
-            "排名變動：-6（由領頭位置跌落）"
+            "RSI 48（中性）",
+            "輪動：OUTFLOW（排名變動：-5）",
+            "排名變動：-5（由領頭位置跌落）"
           ]
         },
         {
@@ -3272,8 +3264,8 @@
           "confidence": 65,
           "rationale": "由領頭位置跌落（排名變動：-10）— 資金輪動去其他板塊",
           "factors": [
-            "趨勢：升勢回調",
-            "RSI 42（中性）",
+            "趨勢：中性",
+            "RSI 44（中性）",
             "輪動：OUTFLOW（排名變動：-10）",
             "排名變動：-10（由領頭位置跌落）"
           ]
@@ -3286,8 +3278,8 @@
           "rationale": "排名穩定但包尾 — 無催化劑輪動入",
           "factors": [
             "趨勢：跌勢確立",
-            "RSI 41（中性）",
-            "輪動：INFLOW（排名變動：-1）",
+            "RSI 44（中性）",
+            "輪動：INFLOW（排名變動：0）",
             "均線空頭排列（價格低於所有均線）"
           ]
         }
@@ -3297,52 +3289,12 @@
           "ticker": "SPY",
           "label": "標普500",
           "action": "BUY",
-          "confidence": 70,
-          "rationale": "相對排名快速改善（+0）— 正輪動成領頭板塊",
+          "confidence": 60,
+          "rationale": "相對排名改善（排名變動：+0），仲有上升空間",
           "factors": [
             "趨勢：中性",
-            "RSI 52（中性）",
-            "資金流：INFLOW（評分 8.0）",
-            "排名變動：+0（向榜首進發）"
-          ]
-        },
-        {
-          "ticker": "IEF",
-          "label": "7-10年期美債",
-          "action": "HOLD",
-          "confidence": 45,
-          "rationale": "排名輕微轉差（變動：0）— 留意會否加速",
-          "factors": [
-            "趨勢：中性",
-            "RSI 44（中性）",
-            "資金流：OUTFLOW（評分 -3.1）",
-            "均線空頭排列（價格低於所有均線）"
-          ]
-        },
-        {
-          "ticker": "SHY",
-          "label": "1-3年期美債",
-          "action": "HOLD",
-          "confidence": 45,
-          "rationale": "排名輕微轉差（變動：0）— 留意會否加速",
-          "factors": [
-            "趨勢：中性",
-            "RSI 38（偏弱）",
-            "資金流：OUTFLOW（評分 -3.1）",
-            "均線空頭排列（價格低於所有均線）"
-          ]
-        },
-        {
-          "ticker": "TLT",
-          "label": "20年期以上美債",
-          "action": "HOLD",
-          "confidence": 45,
-          "rationale": "排名輕微轉差（變動：0）— 留意會否加速",
-          "factors": [
-            "趨勢：中性",
-            "RSI 42（中性）",
-            "資金流：OUTFLOW（評分 -3.1）",
-            "均線空頭排列（價格低於所有均線）"
+            "RSI 54（中性）",
+            "資金流：INFLOW（評分 3.3）"
           ]
         },
         {
@@ -3353,8 +3305,8 @@
           "rationale": "排名輕微轉差（變動：0）— 留意會否加速",
           "factors": [
             "趨勢：跌勢確立",
-            "RSI 44（中性）",
-            "資金流：OUTFLOW（評分 -5.9）",
+            "RSI 47（中性）",
+            "資金流：OUTFLOW（評分 -5.7）",
             "均線空頭排列（價格低於所有均線）"
           ]
         },
@@ -3366,8 +3318,8 @@
           "rationale": "排名輕微轉差（變動：0）— 留意會否加速",
           "factors": [
             "趨勢：跌勢確立",
-            "RSI 40（偏弱）",
-            "資金流：OUTFLOW（評分 -5.9）",
+            "RSI 41（中性）",
+            "資金流：OUTFLOW（評分 -5.7）",
             "均線空頭排列（價格低於所有均線）"
           ]
         },
@@ -3380,8 +3332,59 @@
           "factors": [
             "趨勢：中性",
             "RSI 29（超賣）",
-            "資金流：NEUTRAL（評分 -1.4）",
+            "資金流：NEUTRAL（評分 -1.0）",
             "均線空頭排列（價格低於所有均線）"
+          ]
+        },
+        {
+          "ticker": "IEF",
+          "label": "7-10年期美債",
+          "action": "HOLD",
+          "confidence": 40,
+          "rationale": "排名無明顯變化 — 無輪動訊號",
+          "factors": [
+            "趨勢：中性",
+            "RSI 44（中性）",
+            "資金流：NEUTRAL（評分 -2.2）",
+            "均線空頭排列（價格低於所有均線）"
+          ]
+        },
+        {
+          "ticker": "SHY",
+          "label": "1-3年期美債",
+          "action": "HOLD",
+          "confidence": 40,
+          "rationale": "排名無明顯變化 — 無輪動訊號",
+          "factors": [
+            "趨勢：中性",
+            "RSI 38（偏弱）",
+            "資金流：NEUTRAL（評分 -2.2）",
+            "均線空頭排列（價格低於所有均線）"
+          ]
+        },
+        {
+          "ticker": "TLT",
+          "label": "20年期以上美債",
+          "action": "HOLD",
+          "confidence": 40,
+          "rationale": "排名無明顯變化 — 無輪動訊號",
+          "factors": [
+            "趨勢：中性",
+            "RSI 42（中性）",
+            "資金流：NEUTRAL（評分 -2.2）",
+            "均線空頭排列（價格低於所有均線）"
+          ]
+        },
+        {
+          "ticker": "EFA",
+          "label": "已發展市場",
+          "action": "HOLD",
+          "confidence": 40,
+          "rationale": "排名無明顯變化 — 無輪動訊號",
+          "factors": [
+            "趨勢：中性",
+            "RSI 50（中性）",
+            "資金流：NEUTRAL（評分 -3.0）"
           ]
         },
         {
@@ -3392,8 +3395,8 @@
           "rationale": "排名無明顯變化 — 無輪動訊號",
           "factors": [
             "趨勢：早期跌勢",
-            "RSI 55（中性）",
-            "資金流：NEUTRAL（評分 2.4）"
+            "RSI 49（中性）",
+            "資金流：NEUTRAL（評分 -1.9）"
           ]
         },
         {
@@ -3405,7 +3408,7 @@
           "factors": [
             "趨勢：跌勢確立",
             "RSI 34（偏弱）",
-            "資金流：OUTFLOW（評分 -72.3）",
+            "資金流：OUTFLOW（評分 -54.7）",
             "均線空頭排列（價格低於所有均線）",
             "排名變動：0（由領頭位置跌落）"
           ]
@@ -3419,21 +3422,21 @@
           "factors": [
             "趨勢：跌勢確立",
             "RSI 34（偏弱）",
-            "資金流：OUTFLOW（評分 -72.3）",
+            "資金流：OUTFLOW（評分 -54.7）",
             "均線空頭排列（價格低於所有均線）",
             "排名變動：0（由領頭位置跌落）"
           ]
         },
         {
-          "ticker": "EFA",
-          "label": "已發展市場",
+          "ticker": "EEM",
+          "label": "新興市場",
           "action": "SELL",
           "confidence": 55,
           "rationale": "排名穩定但包尾 — 無催化劑輪動入",
           "factors": [
             "趨勢：跌勢確立",
-            "RSI 47（中性）",
-            "資金流：NEUTRAL（評分 0.6）",
+            "RSI 45（中性）",
+            "資金流：NEUTRAL（評分 -3.0）",
             "均線空頭排列（價格低於所有均線）"
           ]
         },
@@ -3445,20 +3448,8 @@
           "rationale": "排名穩定但包尾 — 無催化劑輪動入",
           "factors": [
             "趨勢：跌勢確立",
-            "RSI 47（中性）",
-            "資金流：NEUTRAL（評分 2.4）"
-          ]
-        },
-        {
-          "ticker": "EEM",
-          "label": "新興市場",
-          "action": "SELL",
-          "confidence": 55,
-          "rationale": "排名穩定但包尾 — 無催化劑輪動入",
-          "factors": [
-            "趨勢：跌勢確立",
             "RSI 44（中性）",
-            "資金流：NEUTRAL（評分 0.6）",
+            "資金流：NEUTRAL（評分 -1.9）",
             "均線空頭排列（價格低於所有均線）"
           ]
         }
@@ -3467,28 +3458,15 @@
     "rotate_momentum": {
       "sector": [
         {
-          "ticker": "XLP",
-          "label": "Consumer Defensive",
-          "action": "BUY",
-          "confidence": 65,
-          "rationale": "增持 — 升勢回調兼 RSI 偏弱 — 均值回歸入場",
-          "factors": [
-            "趨勢：升勢回調",
-            "RSI 42（中性）",
-            "輪動：OUTFLOW（排名變動：-10）",
-            "輪動模式：將比重由落後者轉入呢隻"
-          ]
-        },
-        {
           "ticker": "XLC",
           "label": "Communication Services",
           "action": "HOLD",
           "confidence": 60,
-          "rationale": "維持比重 — 升勢確立兼有資金流入，但暫未見回調（高於 SMA20 5.6%）— 等回調再加倉",
+          "rationale": "維持比重 — 升勢確立兼有資金流入，但暫未見回調（高於 SMA20 5.4%）— 等回調再加倉",
           "factors": [
             "趨勢：升勢確立",
             "RSI 67（偏高）",
-            "輪動：INFLOW（排名變動：+9）",
+            "輪動：INFLOW（排名變動：+10）",
             "均線多頭排列（20>50>200）",
             "未見回調：價格仍高於 20 天線"
           ]
@@ -3497,13 +3475,37 @@
           "ticker": "XLRE",
           "label": "Real Estate",
           "action": "HOLD",
+          "confidence": 60,
+          "rationale": "維持比重 — 升勢確立 — 維持倉位，無需急於加倉",
+          "factors": [
+            "趨勢：升勢確立",
+            "RSI 60（偏高）",
+            "輪動：NEUTRAL（排名變動：-5）",
+            "均線多頭排列（20>50>200）"
+          ]
+        },
+        {
+          "ticker": "XLK",
+          "label": "Technology",
+          "action": "HOLD",
+          "confidence": 40,
+          "rationale": "維持比重 — 反彈緊但大趨勢向下 — 唔好追，等確認",
+          "factors": [
+            "趨勢：逆勢反彈",
+            "RSI 53（中性）",
+            "輪動：INFLOW（排名變動：+7）"
+          ]
+        },
+        {
+          "ticker": "XLI",
+          "label": "Industrials",
+          "action": "HOLD",
           "confidence": 35,
           "rationale": "維持比重 — 訊號未明 — 等趨勢形成",
           "factors": [
             "趨勢：中性",
-            "RSI 56（中性）",
-            "輪動：NEUTRAL（排名變動：-4）",
-            "均線多頭排列（20>50>200）"
+            "RSI 55（中性）",
+            "輪動：INFLOW（排名變動：+2）"
           ]
         },
         {
@@ -3520,18 +3522,6 @@
           ]
         },
         {
-          "ticker": "XLI",
-          "label": "Industrials",
-          "action": "HOLD",
-          "confidence": 35,
-          "rationale": "維持比重 — 訊號未明 — 等趨勢形成",
-          "factors": [
-            "趨勢：中性",
-            "RSI 52（中性）",
-            "輪動：INFLOW（排名變動：+2）"
-          ]
-        },
-        {
           "ticker": "XLU",
           "label": "Utilities",
           "action": "HOLD",
@@ -3539,21 +3529,8 @@
           "rationale": "維持比重 — 訊號未明 — 等趨勢形成",
           "factors": [
             "趨勢：中性",
-            "RSI 50（中性）",
-            "輪動：NEUTRAL（排名變動：-5）",
-            "均線空頭排列（價格低於所有均線）"
-          ]
-        },
-        {
-          "ticker": "XLF",
-          "label": "Financial",
-          "action": "HOLD",
-          "confidence": 35,
-          "rationale": "維持比重 — 訊號未明 — 等趨勢形成",
-          "factors": [
-            "趨勢：中性",
-            "RSI 48（中性）",
-            "輪動：INFLOW（排名變動：+1）"
+            "RSI 53（中性）",
+            "輪動：NEUTRAL（排名變動：-5）"
           ]
         },
         {
@@ -3564,21 +3541,32 @@
           "rationale": "維持比重 — 訊號未明 — 等趨勢形成",
           "factors": [
             "趨勢：中性",
-            "RSI 45（中性）",
-            "輪動：OUTFLOW（排名變動：-6）"
+            "RSI 48（中性）",
+            "輪動：OUTFLOW（排名變動：-5）"
           ]
         },
         {
-          "ticker": "XLK",
-          "label": "Technology",
-          "action": "SELL",
-          "confidence": 75,
-          "rationale": "減持 — 低於 SMA50 及 SMA200 — 跌勢確立，避開",
+          "ticker": "XLF",
+          "label": "Financial",
+          "action": "HOLD",
+          "confidence": 35,
+          "rationale": "維持比重 — 訊號未明 — 等趨勢形成",
           "factors": [
-            "趨勢：跌勢確立",
-            "RSI 51（中性）",
-            "輪動：INFLOW（排名變動：+9）",
-            "輪動模式：將比重由呢隻轉去領先者"
+            "趨勢：中性",
+            "RSI 50（中性）",
+            "輪動：INFLOW（排名變動：0）"
+          ]
+        },
+        {
+          "ticker": "XLP",
+          "label": "Consumer Defensive",
+          "action": "HOLD",
+          "confidence": 35,
+          "rationale": "維持比重 — 訊號未明 — 等趨勢形成",
+          "factors": [
+            "趨勢：中性",
+            "RSI 44（中性）",
+            "輪動：OUTFLOW（排名變動：-10）"
           ]
         },
         {
@@ -3589,8 +3577,8 @@
           "rationale": "減持 — 低於 SMA50 及 SMA200 — 跌勢確立，避開",
           "factors": [
             "趨勢：跌勢確立",
-            "RSI 41（中性）",
-            "輪動：INFLOW（排名變動：-1）",
+            "RSI 44（中性）",
+            "輪動：INFLOW（排名變動：0）",
             "均線空頭排列（價格低於所有均線）",
             "輪動模式：將比重由呢隻轉去領先者"
           ]
@@ -3604,7 +3592,7 @@
           "factors": [
             "趨勢：早期跌勢",
             "RSI 51（中性）",
-            "輪動：INFLOW（排名變動：+6）",
+            "輪動：INFLOW（排名變動：+7）",
             "輪動模式：將比重由呢隻轉去領先者"
           ]
         }
@@ -3618,48 +3606,9 @@
           "rationale": "增持 — 趨勢未明但有資金流入 — 可建小倉",
           "factors": [
             "趨勢：中性",
-            "RSI 52（中性）",
-            "資金流：INFLOW（評分 8.0）",
+            "RSI 54（中性）",
+            "資金流：INFLOW（評分 3.3）",
             "輪動模式：將比重由落後者轉入呢隻"
-          ]
-        },
-        {
-          "ticker": "IEF",
-          "label": "7-10年期美債",
-          "action": "HOLD",
-          "confidence": 40,
-          "rationale": "維持比重 — 方向未明兼資金流出 — 保持觀望，等訊號",
-          "factors": [
-            "趨勢：中性",
-            "RSI 44（中性）",
-            "資金流：OUTFLOW（評分 -3.1）",
-            "均線空頭排列（價格低於所有均線）"
-          ]
-        },
-        {
-          "ticker": "SHY",
-          "label": "1-3年期美債",
-          "action": "HOLD",
-          "confidence": 40,
-          "rationale": "維持比重 — 方向未明兼資金流出 — 保持觀望，等訊號",
-          "factors": [
-            "趨勢：中性",
-            "RSI 38（偏弱）",
-            "資金流：OUTFLOW（評分 -3.1）",
-            "均線空頭排列（價格低於所有均線）"
-          ]
-        },
-        {
-          "ticker": "TLT",
-          "label": "20年期以上美債",
-          "action": "HOLD",
-          "confidence": 40,
-          "rationale": "維持比重 — 方向未明兼資金流出 — 保持觀望，等訊號",
-          "factors": [
-            "趨勢：中性",
-            "RSI 42（中性）",
-            "資金流：OUTFLOW（評分 -3.1）",
-            "均線空頭排列（價格低於所有均線）"
           ]
         },
         {
@@ -3671,20 +3620,85 @@
           "factors": [
             "趨勢：中性",
             "RSI 29（超賣）",
-            "資金流：NEUTRAL（評分 -1.4）",
+            "資金流：NEUTRAL（評分 -1.0）",
+            "均線空頭排列（價格低於所有均線）"
+          ]
+        },
+        {
+          "ticker": "IEF",
+          "label": "7-10年期美債",
+          "action": "HOLD",
+          "confidence": 35,
+          "rationale": "維持比重 — 訊號未明 — 等趨勢形成",
+          "factors": [
+            "趨勢：中性",
+            "RSI 44（中性）",
+            "資金流：NEUTRAL（評分 -2.2）",
+            "均線空頭排列（價格低於所有均線）"
+          ]
+        },
+        {
+          "ticker": "SHY",
+          "label": "1-3年期美債",
+          "action": "HOLD",
+          "confidence": 35,
+          "rationale": "維持比重 — 訊號未明 — 等趨勢形成",
+          "factors": [
+            "趨勢：中性",
+            "RSI 38（偏弱）",
+            "資金流：NEUTRAL（評分 -2.2）",
+            "均線空頭排列（價格低於所有均線）"
+          ]
+        },
+        {
+          "ticker": "TLT",
+          "label": "20年期以上美債",
+          "action": "HOLD",
+          "confidence": 35,
+          "rationale": "維持比重 — 訊號未明 — 等趨勢形成",
+          "factors": [
+            "趨勢：中性",
+            "RSI 42（中性）",
+            "資金流：NEUTRAL（評分 -2.2）",
             "均線空頭排列（價格低於所有均線）"
           ]
         },
         {
           "ticker": "EFA",
           "label": "已發展市場",
+          "action": "HOLD",
+          "confidence": 35,
+          "rationale": "維持比重 — 訊號未明 — 等趨勢形成",
+          "factors": [
+            "趨勢：中性",
+            "RSI 50（中性）",
+            "資金流：NEUTRAL（評分 -3.0）"
+          ]
+        },
+        {
+          "ticker": "GDX",
+          "label": "金礦股",
           "action": "SELL",
           "confidence": 75,
           "rationale": "減持 — 低於 SMA50 及 SMA200 — 跌勢確立，避開",
           "factors": [
             "趨勢：跌勢確立",
             "RSI 47（中性）",
-            "資金流：NEUTRAL（評分 0.6）",
+            "資金流：OUTFLOW（評分 -5.7）",
+            "均線空頭排列（價格低於所有均線）",
+            "輪動模式：將比重由呢隻轉去領先者"
+          ]
+        },
+        {
+          "ticker": "EEM",
+          "label": "新興市場",
+          "action": "SELL",
+          "confidence": 75,
+          "rationale": "減持 — 低於 SMA50 及 SMA200 — 跌勢確立，避開",
+          "factors": [
+            "趨勢：跌勢確立",
+            "RSI 45（中性）",
+            "資金流：NEUTRAL（評分 -3.0）",
             "均線空頭排列（價格低於所有均線）",
             "輪動模式：將比重由呢隻轉去領先者"
           ]
@@ -3697,35 +3711,8 @@
           "rationale": "減持 — 低於 SMA50 及 SMA200 — 跌勢確立，避開",
           "factors": [
             "趨勢：跌勢確立",
-            "RSI 47（中性）",
-            "資金流：NEUTRAL（評分 2.4）",
-            "輪動模式：將比重由呢隻轉去領先者"
-          ]
-        },
-        {
-          "ticker": "EEM",
-          "label": "新興市場",
-          "action": "SELL",
-          "confidence": 75,
-          "rationale": "減持 — 低於 SMA50 及 SMA200 — 跌勢確立，避開",
-          "factors": [
-            "趨勢：跌勢確立",
             "RSI 44（中性）",
-            "資金流：NEUTRAL（評分 0.6）",
-            "均線空頭排列（價格低於所有均線）",
-            "輪動模式：將比重由呢隻轉去領先者"
-          ]
-        },
-        {
-          "ticker": "GDX",
-          "label": "金礦股",
-          "action": "SELL",
-          "confidence": 75,
-          "rationale": "減持 — 低於 SMA50 及 SMA200 — 跌勢確立，避開",
-          "factors": [
-            "趨勢：跌勢確立",
-            "RSI 44（中性）",
-            "資金流：OUTFLOW（評分 -5.9）",
+            "資金流：NEUTRAL（評分 -1.9）",
             "均線空頭排列（價格低於所有均線）",
             "輪動模式：將比重由呢隻轉去領先者"
           ]
@@ -3738,8 +3725,8 @@
           "rationale": "減持 — 低於 SMA50 及 SMA200 — 跌勢確立，避開",
           "factors": [
             "趨勢：跌勢確立",
-            "RSI 40（偏弱）",
-            "資金流：OUTFLOW（評分 -5.9）",
+            "RSI 41（中性）",
+            "資金流：OUTFLOW（評分 -5.7）",
             "均線空頭排列（價格低於所有均線）",
             "輪動模式：將比重由呢隻轉去領先者"
           ]
@@ -3753,7 +3740,7 @@
           "factors": [
             "趨勢：跌勢確立",
             "RSI 34（偏弱）",
-            "資金流：OUTFLOW（評分 -72.3）",
+            "資金流：OUTFLOW（評分 -54.7）",
             "均線空頭排列（價格低於所有均線）",
             "輪動模式：將比重由呢隻轉去領先者"
           ]
@@ -3767,7 +3754,7 @@
           "factors": [
             "趨勢：跌勢確立",
             "RSI 34（偏弱）",
-            "資金流：OUTFLOW（評分 -72.3）",
+            "資金流：OUTFLOW（評分 -54.7）",
             "均線空頭排列（價格低於所有均線）",
             "輪動模式：將比重由呢隻轉去領先者"
           ]
@@ -3780,8 +3767,8 @@
           "rationale": "減持 — 跌穿 SMA50 — 趨勢轉壞，趁早離場",
           "factors": [
             "趨勢：早期跌勢",
-            "RSI 55（中性）",
-            "資金流：NEUTRAL（評分 2.4）",
+            "RSI 49（中性）",
+            "資金流：NEUTRAL（評分 -1.9）",
             "輪動模式：將比重由呢隻轉去領先者"
           ]
         }
@@ -3789,19 +3776,6 @@
     },
     "rotate_contrarian": {
       "sector": [
-        {
-          "ticker": "XLP",
-          "label": "Consumer Defensive",
-          "action": "BUY",
-          "confidence": 50,
-          "rationale": "增持 — 回調但 RSI 未洗夠 — 可作部分逆勢入場",
-          "factors": [
-            "趨勢：升勢回調",
-            "RSI 42（中性）",
-            "輪動：OUTFLOW（排名變動：-10）",
-            "輪動模式：將比重由落後者轉入呢隻"
-          ]
-        },
         {
           "ticker": "XLC",
           "label": "Communication Services",
@@ -3811,20 +3785,21 @@
           "factors": [
             "趨勢：升勢確立",
             "RSI 67（偏高）",
-            "輪動：INFLOW（排名變動：+9）",
+            "輪動：INFLOW（排名變動：+10）",
             "均線多頭排列（20>50>200）"
           ]
         },
         {
-          "ticker": "XLK",
-          "label": "Technology",
+          "ticker": "XLRE",
+          "label": "Real Estate",
           "action": "HOLD",
-          "confidence": 45,
-          "rationale": "維持比重 — 跌勢未夠超賣 — 等投降式拋售",
+          "confidence": 50,
+          "rationale": "維持比重 — 升勢未破 — 無逆勢優勢，等極端情況",
           "factors": [
-            "趨勢：跌勢確立",
-            "RSI 51（中性）",
-            "輪動：INFLOW（排名變動：+9）"
+            "趨勢：升勢確立",
+            "RSI 60（偏高）",
+            "輪動：NEUTRAL（排名變動：-5）",
+            "均線多頭排列（20>50>200）"
           ]
         },
         {
@@ -3835,9 +3810,21 @@
           "rationale": "維持比重 — 跌勢未夠超賣 — 等投降式拋售",
           "factors": [
             "趨勢：跌勢確立",
-            "RSI 41（中性）",
-            "輪動：INFLOW（排名變動：-1）",
+            "RSI 44（中性）",
+            "輪動：INFLOW（排名變動：0）",
             "均線空頭排列（價格低於所有均線）"
+          ]
+        },
+        {
+          "ticker": "XLK",
+          "label": "Technology",
+          "action": "HOLD",
+          "confidence": 40,
+          "rationale": "維持比重 — 反彈緊但未夠平 — 逆勢信心不足",
+          "factors": [
+            "趨勢：逆勢反彈",
+            "RSI 53（中性）",
+            "輪動：INFLOW（排名變動：+7）"
           ]
         },
         {
@@ -3849,20 +3836,19 @@
           "factors": [
             "趨勢：早期跌勢",
             "RSI 51（中性）",
-            "輪動：INFLOW（排名變動：+6）"
+            "輪動：INFLOW（排名變動：+7）"
           ]
         },
         {
-          "ticker": "XLRE",
-          "label": "Real Estate",
+          "ticker": "XLI",
+          "label": "Industrials",
           "action": "HOLD",
           "confidence": 35,
           "rationale": "維持比重 — 無極端情況 — 逆勢操作無優勢",
           "factors": [
             "趨勢：中性",
-            "RSI 56（中性）",
-            "輪動：NEUTRAL（排名變動：-4）",
-            "均線多頭排列（20>50>200）"
+            "RSI 55（中性）",
+            "輪動：INFLOW（排名變動：+2）"
           ]
         },
         {
@@ -3879,18 +3865,6 @@
           ]
         },
         {
-          "ticker": "XLI",
-          "label": "Industrials",
-          "action": "HOLD",
-          "confidence": 35,
-          "rationale": "維持比重 — 無極端情況 — 逆勢操作無優勢",
-          "factors": [
-            "趨勢：中性",
-            "RSI 52（中性）",
-            "輪動：INFLOW（排名變動：+2）"
-          ]
-        },
-        {
           "ticker": "XLU",
           "label": "Utilities",
           "action": "HOLD",
@@ -3898,21 +3872,8 @@
           "rationale": "維持比重 — 無極端情況 — 逆勢操作無優勢",
           "factors": [
             "趨勢：中性",
-            "RSI 50（中性）",
-            "輪動：NEUTRAL（排名變動：-5）",
-            "均線空頭排列（價格低於所有均線）"
-          ]
-        },
-        {
-          "ticker": "XLF",
-          "label": "Financial",
-          "action": "HOLD",
-          "confidence": 35,
-          "rationale": "維持比重 — 無極端情況 — 逆勢操作無優勢",
-          "factors": [
-            "趨勢：中性",
-            "RSI 48（中性）",
-            "輪動：INFLOW（排名變動：+1）"
+            "RSI 53（中性）",
+            "輪動：NEUTRAL（排名變動：-5）"
           ]
         },
         {
@@ -3923,27 +3884,36 @@
           "rationale": "維持比重 — 無極端情況 — 逆勢操作無優勢",
           "factors": [
             "趨勢：中性",
-            "RSI 45（中性）",
-            "輪動：OUTFLOW（排名變動：-6）"
+            "RSI 48（中性）",
+            "輪動：OUTFLOW（排名變動：-5）"
+          ]
+        },
+        {
+          "ticker": "XLF",
+          "label": "Financial",
+          "action": "HOLD",
+          "confidence": 35,
+          "rationale": "維持比重 — 無極端情況 — 逆勢操作無優勢",
+          "factors": [
+            "趨勢：中性",
+            "RSI 50（中性）",
+            "輪動：INFLOW（排名變動：0）"
+          ]
+        },
+        {
+          "ticker": "XLP",
+          "label": "Consumer Defensive",
+          "action": "HOLD",
+          "confidence": 35,
+          "rationale": "維持比重 — 無極端情況 — 逆勢操作無優勢",
+          "factors": [
+            "趨勢：中性",
+            "RSI 44（中性）",
+            "輪動：OUTFLOW（排名變動：-10）"
           ]
         }
       ],
       "assetClass": [
-        {
-          "ticker": "GLD",
-          "label": "黃金",
-          "action": "BUY",
-          "confidence": 60,
-          "rationale": "增持 — 低於所有均線兼 RSI 偏弱 — 吸納區",
-          "factors": [
-            "趨勢：跌勢確立",
-            "RSI 40（偏弱）",
-            "資金流：OUTFLOW（評分 -5.9）",
-            "均線空頭排列（價格低於所有均線）",
-            "價格已洗倉 — 精明資金常喺呢度吸納",
-            "輪動模式：將比重由落後者轉入呢隻"
-          ]
-        },
         {
           "ticker": "IBIT",
           "label": "比特幣ETF",
@@ -3953,7 +3923,7 @@
           "factors": [
             "趨勢：跌勢確立",
             "RSI 34（偏弱）",
-            "資金流：OUTFLOW（評分 -72.3）",
+            "資金流：OUTFLOW（評分 -54.7）",
             "均線空頭排列（價格低於所有均線）",
             "價格已洗倉 — 精明資金常喺呢度吸納",
             "輪動模式：將比重由落後者轉入呢隻"
@@ -3968,7 +3938,7 @@
           "factors": [
             "趨勢：跌勢確立",
             "RSI 34（偏弱）",
-            "資金流：OUTFLOW（評分 -72.3）",
+            "資金流：OUTFLOW（評分 -54.7）",
             "均線空頭排列（價格低於所有均線）",
             "價格已洗倉 — 精明資金常喺呢度吸納",
             "輪動模式：將比重由落後者轉入呢隻"
@@ -3983,21 +3953,34 @@
           "factors": [
             "趨勢：中性",
             "RSI 29（超賣）",
-            "資金流：NEUTRAL（評分 -1.4）",
+            "資金流：NEUTRAL（評分 -1.0）",
             "均線空頭排列（價格低於所有均線）",
             "輪動模式：將比重由落後者轉入呢隻"
           ]
         },
         {
-          "ticker": "EFA",
-          "label": "已發展市場",
+          "ticker": "GDX",
+          "label": "金礦股",
           "action": "HOLD",
           "confidence": 45,
           "rationale": "維持比重 — 跌勢未夠超賣 — 等投降式拋售",
           "factors": [
             "趨勢：跌勢確立",
             "RSI 47（中性）",
-            "資金流：NEUTRAL（評分 0.6）",
+            "資金流：OUTFLOW（評分 -5.7）",
+            "均線空頭排列（價格低於所有均線）"
+          ]
+        },
+        {
+          "ticker": "EEM",
+          "label": "新興市場",
+          "action": "HOLD",
+          "confidence": 45,
+          "rationale": "維持比重 — 跌勢未夠超賣 — 等投降式拋售",
+          "factors": [
+            "趨勢：跌勢確立",
+            "RSI 45（中性）",
+            "資金流：NEUTRAL（評分 -3.0）",
             "均線空頭排列（價格低於所有均線）"
           ]
         },
@@ -4009,33 +3992,21 @@
           "rationale": "維持比重 — 跌勢未夠超賣 — 等投降式拋售",
           "factors": [
             "趨勢：跌勢確立",
-            "RSI 47（中性）",
-            "資金流：NEUTRAL（評分 2.4）"
-          ]
-        },
-        {
-          "ticker": "EEM",
-          "label": "新興市場",
-          "action": "HOLD",
-          "confidence": 45,
-          "rationale": "維持比重 — 跌勢未夠超賣 — 等投降式拋售",
-          "factors": [
-            "趨勢：跌勢確立",
             "RSI 44（中性）",
-            "資金流：NEUTRAL（評分 0.6）",
+            "資金流：NEUTRAL（評分 -1.9）",
             "均線空頭排列（價格低於所有均線）"
           ]
         },
         {
-          "ticker": "GDX",
-          "label": "金礦股",
+          "ticker": "GLD",
+          "label": "黃金",
           "action": "HOLD",
           "confidence": 45,
           "rationale": "維持比重 — 跌勢未夠超賣 — 等投降式拋售",
           "factors": [
             "趨勢：跌勢確立",
-            "RSI 44（中性）",
-            "資金流：OUTFLOW（評分 -5.9）",
+            "RSI 41（中性）",
+            "資金流：OUTFLOW（評分 -5.7）",
             "均線空頭排列（價格低於所有均線）"
           ]
         },
@@ -4047,8 +4018,8 @@
           "rationale": "維持比重 — 破位向下但未超賣 — 逆勢入場言之尚早",
           "factors": [
             "趨勢：早期跌勢",
-            "RSI 55（中性）",
-            "資金流：NEUTRAL（評分 2.4）"
+            "RSI 49（中性）",
+            "資金流：NEUTRAL（評分 -1.9）"
           ]
         },
         {
@@ -4060,7 +4031,7 @@
           "factors": [
             "趨勢：中性",
             "RSI 44（中性）",
-            "資金流：OUTFLOW（評分 -3.1）",
+            "資金流：NEUTRAL（評分 -2.2）",
             "均線空頭排列（價格低於所有均線）"
           ]
         },
@@ -4073,20 +4044,7 @@
           "factors": [
             "趨勢：中性",
             "RSI 38（偏弱）",
-            "資金流：OUTFLOW（評分 -3.1）",
-            "均線空頭排列（價格低於所有均線）"
-          ]
-        },
-        {
-          "ticker": "TLT",
-          "label": "20年期以上美債",
-          "action": "HOLD",
-          "confidence": 35,
-          "rationale": "維持比重 — 無極端情況 — 逆勢操作無優勢",
-          "factors": [
-            "趨勢：中性",
-            "RSI 42（中性）",
-            "資金流：OUTFLOW（評分 -3.1）",
+            "資金流：NEUTRAL（評分 -2.2）",
             "均線空頭排列（價格低於所有均線）"
           ]
         },
@@ -4098,8 +4056,33 @@
           "rationale": "維持比重 — 無極端情況 — 逆勢操作無優勢",
           "factors": [
             "趨勢：中性",
-            "RSI 52（中性）",
-            "資金流：INFLOW（評分 8.0）"
+            "RSI 54（中性）",
+            "資金流：INFLOW（評分 3.3）"
+          ]
+        },
+        {
+          "ticker": "TLT",
+          "label": "20年期以上美債",
+          "action": "HOLD",
+          "confidence": 35,
+          "rationale": "維持比重 — 無極端情況 — 逆勢操作無優勢",
+          "factors": [
+            "趨勢：中性",
+            "RSI 42（中性）",
+            "資金流：NEUTRAL（評分 -2.2）",
+            "均線空頭排列（價格低於所有均線）"
+          ]
+        },
+        {
+          "ticker": "EFA",
+          "label": "已發展市場",
+          "action": "HOLD",
+          "confidence": 35,
+          "rationale": "維持比重 — 無極端情況 — 逆勢操作無優勢",
+          "factors": [
+            "趨勢：中性",
+            "RSI 50（中性）",
+            "資金流：NEUTRAL（評分 -3.0）"
           ]
         }
       ]
@@ -4111,12 +4094,12 @@
           "label": "Technology",
           "action": "BUY",
           "confidence": 65,
-          "rationale": "增持 — 相對排名快速改善（+9）— 正輪動成領頭板塊",
+          "rationale": "增持 — 相對排名快速改善（+7）— 正輪動成領頭板塊",
           "factors": [
-            "趨勢：跌勢確立",
-            "RSI 51（中性）",
-            "輪動：INFLOW（排名變動：+9）",
-            "排名變動：+9（向榜首進發）",
+            "趨勢：逆勢反彈",
+            "RSI 53（中性）",
+            "輪動：INFLOW（排名變動：+7）",
+            "排名變動：+7（向榜首進發）",
             "輪動模式：將比重由落後者轉入呢隻"
           ]
         },
@@ -4125,12 +4108,12 @@
           "label": "Energy",
           "action": "BUY",
           "confidence": 65,
-          "rationale": "增持 — 相對排名快速改善（+6）— 正輪動成領頭板塊",
+          "rationale": "增持 — 相對排名快速改善（+7）— 正輪動成領頭板塊",
           "factors": [
             "趨勢：早期跌勢",
             "RSI 51（中性）",
-            "輪動：INFLOW（排名變動：+6）",
-            "排名變動：+6（向榜首進發）",
+            "輪動：INFLOW（排名變動：+7）",
+            "排名變動：+7（向榜首進發）",
             "輪動模式：將比重由落後者轉入呢隻"
           ]
         },
@@ -4139,27 +4122,26 @@
           "label": "Communication Services",
           "action": "BUY",
           "confidence": 50,
-          "rationale": "增持 — 排名改善（+9）但 RSI 偏高 — 有回調先入場",
+          "rationale": "增持 — 排名改善（+10）但 RSI 偏高 — 有回調先入場",
           "factors": [
             "趨勢：升勢確立",
             "RSI 67（偏高）",
-            "輪動：INFLOW（排名變動：+9）",
+            "輪動：INFLOW（排名變動：+10）",
             "均線多頭排列（20>50>200）",
-            "排名變動：+9（向榜首進發）",
+            "排名變動：+10（向榜首進發）",
             "輪動模式：將比重由落後者轉入呢隻"
           ]
         },
         {
-          "ticker": "XLRE",
-          "label": "Real Estate",
+          "ticker": "XLI",
+          "label": "Industrials",
           "action": "HOLD",
-          "confidence": 45,
-          "rationale": "維持比重 — 排名輕微轉差（變動：-4）— 留意會否加速",
+          "confidence": 40,
+          "rationale": "維持比重 — 排名無明顯變化 — 無輪動訊號",
           "factors": [
             "趨勢：中性",
-            "RSI 56（中性）",
-            "輪動：NEUTRAL（排名變動：-4）",
-            "均線多頭排列（20>50>200）"
+            "RSI 55（中性）",
+            "輪動：INFLOW（排名變動：+2）"
           ]
         },
         {
@@ -4176,18 +4158,6 @@
           ]
         },
         {
-          "ticker": "XLI",
-          "label": "Industrials",
-          "action": "HOLD",
-          "confidence": 40,
-          "rationale": "維持比重 — 排名無明顯變化 — 無輪動訊號",
-          "factors": [
-            "趨勢：中性",
-            "RSI 52（中性）",
-            "輪動：INFLOW（排名變動：+2）"
-          ]
-        },
-        {
           "ticker": "XLF",
           "label": "Financial",
           "action": "HOLD",
@@ -4195,8 +4165,23 @@
           "rationale": "維持比重 — 排名無明顯變化 — 無輪動訊號",
           "factors": [
             "趨勢：中性",
-            "RSI 48（中性）",
-            "輪動：INFLOW（排名變動：+1）"
+            "RSI 50（中性）",
+            "輪動：INFLOW（排名變動：0）"
+          ]
+        },
+        {
+          "ticker": "XLRE",
+          "label": "Real Estate",
+          "action": "SELL",
+          "confidence": 60,
+          "rationale": "減持 — 由領頭位置跌落（排名變動：-5）— 資金輪動去其他板塊",
+          "factors": [
+            "趨勢：升勢確立",
+            "RSI 60（偏高）",
+            "輪動：NEUTRAL（排名變動：-5）",
+            "均線多頭排列（20>50>200）",
+            "排名變動：-5（由領頭位置跌落）",
+            "輪動模式：將比重由呢隻轉去領先者"
           ]
         },
         {
@@ -4207,9 +4192,8 @@
           "rationale": "減持 — 由領頭位置跌落（排名變動：-5）— 資金輪動去其他板塊",
           "factors": [
             "趨勢：中性",
-            "RSI 50（中性）",
+            "RSI 53（中性）",
             "輪動：NEUTRAL（排名變動：-5）",
-            "均線空頭排列（價格低於所有均線）",
             "排名變動：-5（由領頭位置跌落）",
             "輪動模式：將比重由呢隻轉去領先者"
           ]
@@ -4219,12 +4203,12 @@
           "label": "Healthcare",
           "action": "SELL",
           "confidence": 60,
-          "rationale": "減持 — 由領頭位置跌落（排名變動：-6）— 資金輪動去其他板塊",
+          "rationale": "減持 — 由領頭位置跌落（排名變動：-5）— 資金輪動去其他板塊",
           "factors": [
             "趨勢：中性",
-            "RSI 45（中性）",
-            "輪動：OUTFLOW（排名變動：-6）",
-            "排名變動：-6（由領頭位置跌落）",
+            "RSI 48（中性）",
+            "輪動：OUTFLOW（排名變動：-5）",
+            "排名變動：-5（由領頭位置跌落）",
             "輪動模式：將比重由呢隻轉去領先者"
           ]
         },
@@ -4235,8 +4219,8 @@
           "confidence": 60,
           "rationale": "減持 — 由領頭位置跌落（排名變動：-10）— 資金輪動去其他板塊",
           "factors": [
-            "趨勢：升勢回調",
-            "RSI 42（中性）",
+            "趨勢：中性",
+            "RSI 44（中性）",
             "輪動：OUTFLOW（排名變動：-10）",
             "排名變動：-10（由領頭位置跌落）",
             "輪動模式：將比重由呢隻轉去領先者"
@@ -4250,8 +4234,8 @@
           "rationale": "減持 — 排名穩定但包尾 — 無催化劑輪動入",
           "factors": [
             "趨勢：跌勢確立",
-            "RSI 41（中性）",
-            "輪動：INFLOW（排名變動：-1）",
+            "RSI 44（中性）",
+            "輪動：INFLOW（排名變動：0）",
             "均線空頭排列（價格低於所有均線）",
             "輪動模式：將比重由呢隻轉去領先者"
           ]
@@ -4262,53 +4246,13 @@
           "ticker": "SPY",
           "label": "標普500",
           "action": "BUY",
-          "confidence": 65,
-          "rationale": "增持 — 相對排名快速改善（+0）— 正輪動成領頭板塊",
+          "confidence": 55,
+          "rationale": "增持 — 相對排名改善（排名變動：+0），仲有上升空間",
           "factors": [
             "趨勢：中性",
-            "RSI 52（中性）",
-            "資金流：INFLOW（評分 8.0）",
-            "排名變動：+0（向榜首進發）",
+            "RSI 54（中性）",
+            "資金流：INFLOW（評分 3.3）",
             "輪動模式：將比重由落後者轉入呢隻"
-          ]
-        },
-        {
-          "ticker": "IEF",
-          "label": "7-10年期美債",
-          "action": "HOLD",
-          "confidence": 45,
-          "rationale": "維持比重 — 排名輕微轉差（變動：0）— 留意會否加速",
-          "factors": [
-            "趨勢：中性",
-            "RSI 44（中性）",
-            "資金流：OUTFLOW（評分 -3.1）",
-            "均線空頭排列（價格低於所有均線）"
-          ]
-        },
-        {
-          "ticker": "SHY",
-          "label": "1-3年期美債",
-          "action": "HOLD",
-          "confidence": 45,
-          "rationale": "維持比重 — 排名輕微轉差（變動：0）— 留意會否加速",
-          "factors": [
-            "趨勢：中性",
-            "RSI 38（偏弱）",
-            "資金流：OUTFLOW（評分 -3.1）",
-            "均線空頭排列（價格低於所有均線）"
-          ]
-        },
-        {
-          "ticker": "TLT",
-          "label": "20年期以上美債",
-          "action": "HOLD",
-          "confidence": 45,
-          "rationale": "維持比重 — 排名輕微轉差（變動：0）— 留意會否加速",
-          "factors": [
-            "趨勢：中性",
-            "RSI 42（中性）",
-            "資金流：OUTFLOW（評分 -3.1）",
-            "均線空頭排列（價格低於所有均線）"
           ]
         },
         {
@@ -4319,8 +4263,8 @@
           "rationale": "維持比重 — 排名輕微轉差（變動：0）— 留意會否加速",
           "factors": [
             "趨勢：跌勢確立",
-            "RSI 44（中性）",
-            "資金流：OUTFLOW（評分 -5.9）",
+            "RSI 47（中性）",
+            "資金流：OUTFLOW（評分 -5.7）",
             "均線空頭排列（價格低於所有均線）"
           ]
         },
@@ -4332,8 +4276,8 @@
           "rationale": "維持比重 — 排名輕微轉差（變動：0）— 留意會否加速",
           "factors": [
             "趨勢：跌勢確立",
-            "RSI 40（偏弱）",
-            "資金流：OUTFLOW（評分 -5.9）",
+            "RSI 41（中性）",
+            "資金流：OUTFLOW（評分 -5.7）",
             "均線空頭排列（價格低於所有均線）"
           ]
         },
@@ -4346,8 +4290,59 @@
           "factors": [
             "趨勢：中性",
             "RSI 29（超賣）",
-            "資金流：NEUTRAL（評分 -1.4）",
+            "資金流：NEUTRAL（評分 -1.0）",
             "均線空頭排列（價格低於所有均線）"
+          ]
+        },
+        {
+          "ticker": "IEF",
+          "label": "7-10年期美債",
+          "action": "HOLD",
+          "confidence": 40,
+          "rationale": "維持比重 — 排名無明顯變化 — 無輪動訊號",
+          "factors": [
+            "趨勢：中性",
+            "RSI 44（中性）",
+            "資金流：NEUTRAL（評分 -2.2）",
+            "均線空頭排列（價格低於所有均線）"
+          ]
+        },
+        {
+          "ticker": "SHY",
+          "label": "1-3年期美債",
+          "action": "HOLD",
+          "confidence": 40,
+          "rationale": "維持比重 — 排名無明顯變化 — 無輪動訊號",
+          "factors": [
+            "趨勢：中性",
+            "RSI 38（偏弱）",
+            "資金流：NEUTRAL（評分 -2.2）",
+            "均線空頭排列（價格低於所有均線）"
+          ]
+        },
+        {
+          "ticker": "TLT",
+          "label": "20年期以上美債",
+          "action": "HOLD",
+          "confidence": 40,
+          "rationale": "維持比重 — 排名無明顯變化 — 無輪動訊號",
+          "factors": [
+            "趨勢：中性",
+            "RSI 42（中性）",
+            "資金流：NEUTRAL（評分 -2.2）",
+            "均線空頭排列（價格低於所有均線）"
+          ]
+        },
+        {
+          "ticker": "EFA",
+          "label": "已發展市場",
+          "action": "HOLD",
+          "confidence": 40,
+          "rationale": "維持比重 — 排名無明顯變化 — 無輪動訊號",
+          "factors": [
+            "趨勢：中性",
+            "RSI 50（中性）",
+            "資金流：NEUTRAL（評分 -3.0）"
           ]
         },
         {
@@ -4358,8 +4353,8 @@
           "rationale": "維持比重 — 排名無明顯變化 — 無輪動訊號",
           "factors": [
             "趨勢：早期跌勢",
-            "RSI 55（中性）",
-            "資金流：NEUTRAL（評分 2.4）"
+            "RSI 49（中性）",
+            "資金流：NEUTRAL（評分 -1.9）"
           ]
         },
         {
@@ -4371,7 +4366,7 @@
           "factors": [
             "趨勢：跌勢確立",
             "RSI 34（偏弱）",
-            "資金流：OUTFLOW（評分 -72.3）",
+            "資金流：OUTFLOW（評分 -54.7）",
             "均線空頭排列（價格低於所有均線）",
             "排名變動：0（由領頭位置跌落）",
             "輪動模式：將比重由呢隻轉去領先者"
@@ -4386,22 +4381,22 @@
           "factors": [
             "趨勢：跌勢確立",
             "RSI 34（偏弱）",
-            "資金流：OUTFLOW（評分 -72.3）",
+            "資金流：OUTFLOW（評分 -54.7）",
             "均線空頭排列（價格低於所有均線）",
             "排名變動：0（由領頭位置跌落）",
             "輪動模式：將比重由呢隻轉去領先者"
           ]
         },
         {
-          "ticker": "EFA",
-          "label": "已發展市場",
+          "ticker": "EEM",
+          "label": "新興市場",
           "action": "SELL",
           "confidence": 50,
           "rationale": "減持 — 排名穩定但包尾 — 無催化劑輪動入",
           "factors": [
             "趨勢：跌勢確立",
-            "RSI 47（中性）",
-            "資金流：NEUTRAL（評分 0.6）",
+            "RSI 45（中性）",
+            "資金流：NEUTRAL（評分 -3.0）",
             "均線空頭排列（價格低於所有均線）",
             "輪動模式：將比重由呢隻轉去領先者"
           ]
@@ -4414,21 +4409,8 @@
           "rationale": "減持 — 排名穩定但包尾 — 無催化劑輪動入",
           "factors": [
             "趨勢：跌勢確立",
-            "RSI 47（中性）",
-            "資金流：NEUTRAL（評分 2.4）",
-            "輪動模式：將比重由呢隻轉去領先者"
-          ]
-        },
-        {
-          "ticker": "EEM",
-          "label": "新興市場",
-          "action": "SELL",
-          "confidence": 50,
-          "rationale": "減持 — 排名穩定但包尾 — 無催化劑輪動入",
-          "factors": [
-            "趨勢：跌勢確立",
             "RSI 44（中性）",
-            "資金流：NEUTRAL（評分 0.6）",
+            "資金流：NEUTRAL（評分 -1.9）",
             "均線空頭排列（價格低於所有均線）",
             "輪動模式：將比重由呢隻轉去領先者"
           ]
